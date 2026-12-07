@@ -1,0 +1,6 @@
+<%- include('partials/header') %>
+<h2>Workspace</h2><p>Your company workspace is ready.</p>
+<% if (user.role === 'admin') { %><ol><li><a href="/questionnaire">Save company context</a>.</li><li><a href="/surveys">Upload, map and validate a CSV</a>.</li><li><a href="/analyses">Follow analyses, results and source responses</a>.</li></ol>
+<% } else if (user.role === 'analyst') { %><p><a href="/questionnaire">Review company context</a>, <a href="/surveys">upload and validate a survey</a>, then <a href="/analyses">follow your analyses</a>.</p>
+<% } else { %><p><a href="/analyses">Open a completed analysis</a> to review verified results, recommendation hypotheses and original responses.</p><% } %>
+<%- include('partials/footer') %>

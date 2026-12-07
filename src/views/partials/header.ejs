@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Everwell</title><link rel="stylesheet" href="/assets/app.css"><script src="/assets/progress.js" defer></script></head>
+<body><a href="#main-content">Skip to content</a><header><h1>Everwell</h1>
+<% if (user) { %>
+<p><%= user.email %> · <%= user.role %></p>
+<nav aria-label="Main navigation"><ul><li><a href="/">Workspace</a></li>
+<% if (user.role !== 'viewer') { %><li><a href="/questionnaire" <%= currentPath.startsWith('/questionnaire') ? 'aria-current=page' : '' %>>Questionnaire</a></li><li><a href="/surveys" <%= currentPath.startsWith('/surveys') ? 'aria-current=page' : '' %>>Upload &amp; mapping</a></li><% } %>
+<li><a href="/analyses" <%= currentPath.startsWith('/analyses') ? 'aria-current=page' : '' %>>Analyses &amp; results</a></li></ul></nav>
+<details><summary>Foundation tools</summary><a href="/documents">Documents</a> | <a href="/jobs">Jobs</a><% if (user.role === 'admin') { %> | <a href="/admin/users">Users</a><% } %></details>
+<form method="post" action="/logout"><input type="hidden" name="_csrf" value="<%= csrfToken %>"><button>Log out</button></form>
+<% } %></header><hr><main id="main-content">

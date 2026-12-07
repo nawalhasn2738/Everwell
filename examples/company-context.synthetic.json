@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "version": 1,
+  "context": {
+    "company_profile": "Synthetic evaluation company; these declarations are test fixtures, not real company facts.",
+    "areas": {
+      "ui_clutter": { "expectation": "strong", "statement": "The UI is declared a strength.", "targetComplaintShare": 0.1 },
+      "personalisation": { "expectation": "improve", "statement": "Explore personalisation and customer reviews." },
+      "usability_difficulty": { "expectation": "improve", "statement": "Improve usability and navigation." },
+      "trust_service": { "expectation": "strong", "statement": "Trust and clear policies are declared strengths." },
+      "pricing_complaints": { "expectation": "improve", "statement": "Review pricing complaints.", "targetComplaintShare": 0.2 },
+      "support_response_time": { "expectation": "strong", "statement": "Support response time is declared a strength." }
+    }
+  }
+}

@@ -1,0 +1,1410 @@
+{
+  "mode": "deterministic-fixture-security-verification-evaluation-NOT-live-AI",
+  "generatedAt": "2026-12-07T20:18:19.050Z",
+  "sampleSize": 300,
+  "targetModels": {
+    "llm": "gpt-5.4-mini",
+    "embeddings": "text-embedding-3-small"
+  },
+  "provider": "deterministic-test-fixture-not-openai",
+  "config": {
+    "model": "gpt-5.4-mini",
+    "embeddingModel": "text-embedding-3-small",
+    "dimensions": 1536,
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v1",
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 10,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 60000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "playbookVersion": "everwell-playbook-v1",
+  "themeMetrics": {
+    "mode": "scored-supplied-memberships-against-planted-truth",
+    "sampleSize": 300,
+    "alignment": {
+      "t1": "ui_clutter",
+      "t2": "pricing",
+      "t3": "support_delay"
+    },
+    "categories": [
+      {
+        "category": "personalisation",
+        "support": 97,
+        "tp": 0,
+        "fp": 0,
+        "fn": 97,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveIds": [],
+        "falseNegativeIds": [
+          "r-121",
+          "r-122",
+          "r-123",
+          "r-125",
+          "r-126",
+          "r-127",
+          "r-128",
+          "r-129",
+          "r-130",
+          "r-131",
+          "r-132",
+          "r-133",
+          "r-134",
+          "r-135",
+          "r-136",
+          "r-137",
+          "r-138",
+          "r-139",
+          "r-140",
+          "r-141"
+        ]
+      },
+      {
+        "category": "pricing",
+        "support": 73,
+        "tp": 73,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "falsePositiveIds": [],
+        "falseNegativeIds": []
+      },
+      {
+        "category": "support_delay",
+        "support": 52,
+        "tp": 43,
+        "fp": 3,
+        "fn": 9,
+        "precision": 0.9347826086956522,
+        "recall": 0.8269230769230769,
+        "falsePositiveIds": [
+          "r-296",
+          "r-297",
+          "r-298"
+        ],
+        "falseNegativeIds": [
+          "r-030",
+          "r-059",
+          "r-088",
+          "r-117",
+          "r-146",
+          "r-175",
+          "r-233",
+          "r-262",
+          "r-291"
+        ]
+      },
+      {
+        "category": "trust",
+        "support": 3,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0,
+        "falsePositiveIds": [],
+        "falseNegativeIds": [
+          "r-296",
+          "r-297",
+          "r-298"
+        ]
+      },
+      {
+        "category": "ui_clutter",
+        "support": 117,
+        "tp": 117,
+        "fp": 102,
+        "fn": 0,
+        "precision": 0.5342465753424658,
+        "recall": 1,
+        "falsePositiveIds": [
+          "r-001",
+          "r-121",
+          "r-122",
+          "r-123",
+          "r-125",
+          "r-126",
+          "r-127",
+          "r-128",
+          "r-129",
+          "r-130",
+          "r-131",
+          "r-132",
+          "r-133",
+          "r-134",
+          "r-135",
+          "r-136",
+          "r-137",
+          "r-138",
+          "r-139",
+          "r-140"
+        ],
+        "falseNegativeIds": []
+      }
+    ],
+    "micro": {
+      "tp": 233,
+      "fp": 105,
+      "fn": 109,
+      "precision": 0.6893491124260355,
+      "recall": 0.6812865497076024
+    },
+    "sentimentAccuracy": 0.6466666666666666,
+    "unmatchedThemes": [],
+    "weakCases": [
+      {
+        "category": "personalisation",
+        "support": 97,
+        "reason": "Discovery or classification errors; inspect FP/FN IDs"
+      },
+      {
+        "category": "trust",
+        "support": 3,
+        "reason": "Tiny planted sample; interpret cautiously"
+      },
+      {
+        "category": "ui_clutter",
+        "support": 117,
+        "reason": "Discovery or classification errors; inspect FP/FN IDs"
+      }
+    ],
+    "notes": [
+      "Alignment is external to the pipeline and must be reviewed; several discovered clusters may map to one planted category.",
+      "Unmapped categories receive zero recall; unmapped discovered themes are reported separately.",
+      "Synthetic lexical repetition is much easier than real survey data; these are not generalization estimates."
+    ],
+    "fullErrorRespondentIds": {
+      "personalisation": {
+        "falsePositives": [],
+        "falseNegatives": [
+          "r-121",
+          "r-122",
+          "r-123",
+          "r-125",
+          "r-126",
+          "r-127",
+          "r-128",
+          "r-129",
+          "r-130",
+          "r-131",
+          "r-132",
+          "r-133",
+          "r-134",
+          "r-135",
+          "r-136",
+          "r-137",
+          "r-138",
+          "r-139",
+          "r-140",
+          "r-141",
+          "r-142",
+          "r-143",
+          "r-144",
+          "r-145",
+          "r-146",
+          "r-147",
+          "r-148",
+          "r-149",
+          "r-150",
+          "r-151",
+          "r-152",
+          "r-153",
+          "r-154",
+          "r-155",
+          "r-156",
+          "r-157",
+          "r-158",
+          "r-159",
+          "r-160",
+          "r-161",
+          "r-162",
+          "r-163",
+          "r-164",
+          "r-166",
+          "r-167",
+          "r-168",
+          "r-169",
+          "r-170",
+          "r-171",
+          "r-172",
+          "r-173",
+          "r-174",
+          "r-175",
+          "r-176",
+          "r-177",
+          "r-178",
+          "r-179",
+          "r-180",
+          "r-181",
+          "r-182",
+          "r-183",
+          "r-184",
+          "r-185",
+          "r-186",
+          "r-187",
+          "r-188",
+          "r-189",
+          "r-190",
+          "r-191",
+          "r-192",
+          "r-193",
+          "r-194",
+          "r-195",
+          "r-196",
+          "r-197",
+          "r-198",
+          "r-199",
+          "r-200",
+          "r-201",
+          "r-202",
+          "r-203",
+          "r-204",
+          "r-205",
+          "r-207",
+          "r-208",
+          "r-209",
+          "r-210",
+          "r-211",
+          "r-212",
+          "r-213",
+          "r-214",
+          "r-215",
+          "r-216",
+          "r-217",
+          "r-218",
+          "r-219",
+          "r-220"
+        ]
+      },
+      "pricing": {
+        "falsePositives": [],
+        "falseNegatives": []
+      },
+      "support_delay": {
+        "falsePositives": [
+          "r-296",
+          "r-297",
+          "r-298"
+        ],
+        "falseNegatives": [
+          "r-030",
+          "r-059",
+          "r-088",
+          "r-117",
+          "r-146",
+          "r-175",
+          "r-233",
+          "r-262",
+          "r-291"
+        ]
+      },
+      "trust": {
+        "falsePositives": [],
+        "falseNegatives": [
+          "r-296",
+          "r-297",
+          "r-298"
+        ]
+      },
+      "ui_clutter": {
+        "falsePositives": [
+          "r-001",
+          "r-121",
+          "r-122",
+          "r-123",
+          "r-125",
+          "r-126",
+          "r-127",
+          "r-128",
+          "r-129",
+          "r-130",
+          "r-131",
+          "r-132",
+          "r-133",
+          "r-134",
+          "r-135",
+          "r-136",
+          "r-137",
+          "r-138",
+          "r-139",
+          "r-140",
+          "r-141",
+          "r-142",
+          "r-143",
+          "r-144",
+          "r-145",
+          "r-146",
+          "r-147",
+          "r-148",
+          "r-149",
+          "r-150",
+          "r-151",
+          "r-152",
+          "r-153",
+          "r-154",
+          "r-155",
+          "r-156",
+          "r-157",
+          "r-158",
+          "r-159",
+          "r-160",
+          "r-161",
+          "r-162",
+          "r-163",
+          "r-164",
+          "r-166",
+          "r-167",
+          "r-168",
+          "r-169",
+          "r-170",
+          "r-171",
+          "r-172",
+          "r-173",
+          "r-174",
+          "r-175",
+          "r-176",
+          "r-177",
+          "r-178",
+          "r-179",
+          "r-180",
+          "r-181",
+          "r-182",
+          "r-183",
+          "r-184",
+          "r-185",
+          "r-186",
+          "r-187",
+          "r-188",
+          "r-189",
+          "r-190",
+          "r-191",
+          "r-192",
+          "r-193",
+          "r-194",
+          "r-195",
+          "r-196",
+          "r-197",
+          "r-198",
+          "r-199",
+          "r-200",
+          "r-201",
+          "r-202",
+          "r-203",
+          "r-204",
+          "r-205",
+          "r-207",
+          "r-208",
+          "r-209",
+          "r-210",
+          "r-211",
+          "r-212",
+          "r-213",
+          "r-214",
+          "r-215",
+          "r-216",
+          "r-217",
+          "r-218",
+          "r-219",
+          "r-220",
+          "r-233",
+          "r-262",
+          "r-291",
+          "r-293"
+        ],
+        "falseNegatives": []
+      }
+    }
+  },
+  "recommendationMetrics": {
+    "mode": "deterministic-fixture-recommendation-evaluation-NOT-live-AI",
+    "sampleSize": 300,
+    "ruleResults": [
+      {
+        "ruleId": "ui_clutter",
+        "category": "ui_clutter",
+        "plantedSupport": 117,
+        "triggerCount": 2,
+        "expectedTriggerCount": 2,
+        "falsePositiveScopes": [],
+        "falseNegativeScopes": [],
+        "evidenceRespondents": 112,
+        "falsePositiveEvidenceIds": [],
+        "evidencePrecision": 1,
+        "rejectedUpstreamFalsePositiveCount": 102,
+        "rejectedUpstreamFalsePositiveExamples": [
+          "r-001",
+          "r-121",
+          "r-122",
+          "r-123",
+          "r-125",
+          "r-126",
+          "r-127",
+          "r-128",
+          "r-129",
+          "r-130"
+        ],
+        "scopeChecks": [
+          {
+            "scope": "overall",
+            "actualTriggered": true,
+            "expectedTriggered": true,
+            "actualCount": 112,
+            "plantedCount": 117,
+            "reasons": []
+          },
+          {
+            "scope": "Gen Z",
+            "actualTriggered": true,
+            "expectedTriggered": true,
+            "actualCount": 112,
+            "plantedCount": 117,
+            "reasons": []
+          },
+          {
+            "scope": "Millennials",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen X",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Boomers",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "low_sample",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Unknown",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "unknown_generation_no_segment_conclusion",
+              "low_sample",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          }
+        ],
+        "limitation": "Eligible evidence is narrowed within Phase 3 clusters; this does not improve or replace Phase 3 theme metrics."
+      },
+      {
+        "ruleId": "personalisation",
+        "category": "personalisation",
+        "plantedSupport": 97,
+        "triggerCount": 0,
+        "expectedTriggerCount": 2,
+        "falsePositiveScopes": [],
+        "falseNegativeScopes": [
+          "overall",
+          "Millennials"
+        ],
+        "evidenceRespondents": 0,
+        "falsePositiveEvidenceIds": [],
+        "evidencePrecision": null,
+        "rejectedUpstreamFalsePositiveCount": 0,
+        "rejectedUpstreamFalsePositiveExamples": [],
+        "scopeChecks": [
+          {
+            "scope": "overall",
+            "actualTriggered": false,
+            "expectedTriggered": true,
+            "actualCount": 0,
+            "plantedCount": 97,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen Z",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Millennials",
+            "actualTriggered": false,
+            "expectedTriggered": true,
+            "actualCount": 0,
+            "plantedCount": 97,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen X",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Boomers",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "low_sample",
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Unknown",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "unknown_generation_no_segment_conclusion",
+              "low_sample",
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          }
+        ],
+        "limitation": "Phase 3 missed the category; ground truth is never used to create a trigger."
+      },
+      {
+        "ruleId": "usability_difficulty",
+        "category": null,
+        "plantedSupport": 0,
+        "triggerCount": 0,
+        "expectedTriggerCount": 0,
+        "falsePositiveScopes": [],
+        "falseNegativeScopes": [],
+        "evidenceRespondents": 0,
+        "falsePositiveEvidenceIds": [],
+        "evidencePrecision": null,
+        "rejectedUpstreamFalsePositiveCount": 0,
+        "rejectedUpstreamFalsePositiveExamples": [],
+        "scopeChecks": [
+          {
+            "scope": "overall",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen Z",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Millennials",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen X",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Boomers",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "low_sample",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Unknown",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "unknown_generation_no_segment_conclusion",
+              "low_sample",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          }
+        ],
+        "limitation": "No planted positive usability-difficulty cases in this dataset; positive coverage comes from isolated rule tests."
+      },
+      {
+        "ruleId": "trust_service",
+        "category": "trust",
+        "plantedSupport": 3,
+        "triggerCount": 0,
+        "expectedTriggerCount": 0,
+        "falsePositiveScopes": [],
+        "falseNegativeScopes": [],
+        "evidenceRespondents": 0,
+        "falsePositiveEvidenceIds": [],
+        "evidencePrecision": null,
+        "rejectedUpstreamFalsePositiveCount": 0,
+        "rejectedUpstreamFalsePositiveExamples": [],
+        "scopeChecks": [
+          {
+            "scope": "overall",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 3,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen Z",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Millennials",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen X",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Boomers",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 3,
+            "reasons": [
+              "low_sample",
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Unknown",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "unknown_generation_no_segment_conclusion",
+              "low_sample",
+              "no_discovered_theme",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          }
+        ],
+        "limitation": "Only three planted trust responses; none can pass the default sample/share gates even with perfect discovery. Phase 3 also missed trust."
+      },
+      {
+        "ruleId": "pricing_complaints",
+        "category": "pricing",
+        "plantedSupport": 73,
+        "triggerCount": 1,
+        "expectedTriggerCount": 1,
+        "falsePositiveScopes": [],
+        "falseNegativeScopes": [],
+        "evidenceRespondents": 69,
+        "falsePositiveEvidenceIds": [],
+        "evidencePrecision": 1,
+        "rejectedUpstreamFalsePositiveCount": 0,
+        "rejectedUpstreamFalsePositiveExamples": [],
+        "scopeChecks": [
+          {
+            "scope": "overall",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 69,
+            "plantedCount": 73,
+            "reasons": [
+              "not_unique_top_complaint"
+            ]
+          },
+          {
+            "scope": "Gen Z",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes",
+              "not_unique_top_complaint"
+            ]
+          },
+          {
+            "scope": "Millennials",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes",
+              "not_unique_top_complaint"
+            ]
+          },
+          {
+            "scope": "Gen X",
+            "actualTriggered": true,
+            "expectedTriggered": true,
+            "actualCount": 69,
+            "plantedCount": 73,
+            "reasons": []
+          },
+          {
+            "scope": "Boomers",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "low_sample",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes",
+              "not_unique_top_complaint"
+            ]
+          },
+          {
+            "scope": "Unknown",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "unknown_generation_no_segment_conclusion",
+              "low_sample",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes",
+              "not_unique_top_complaint"
+            ]
+          }
+        ],
+        "limitation": "Eligible evidence is narrowed within Phase 3 clusters; this does not improve or replace Phase 3 theme metrics."
+      },
+      {
+        "ruleId": "support_response_time",
+        "category": "support_delay",
+        "plantedSupport": 52,
+        "triggerCount": 2,
+        "expectedTriggerCount": 4,
+        "falsePositiveScopes": [],
+        "falseNegativeScopes": [
+          "overall",
+          "Millennials"
+        ],
+        "evidenceRespondents": 27,
+        "falsePositiveEvidenceIds": [],
+        "evidencePrecision": 1,
+        "rejectedUpstreamFalsePositiveCount": 3,
+        "rejectedUpstreamFalsePositiveExamples": [
+          "r-296",
+          "r-297",
+          "r-298"
+        ],
+        "scopeChecks": [
+          {
+            "scope": "overall",
+            "actualTriggered": false,
+            "expectedTriggered": true,
+            "actualCount": 27,
+            "plantedCount": 52,
+            "reasons": [
+              "below_share_threshold"
+            ]
+          },
+          {
+            "scope": "Gen Z",
+            "actualTriggered": true,
+            "expectedTriggered": true,
+            "actualCount": 17,
+            "plantedCount": 21,
+            "reasons": []
+          },
+          {
+            "scope": "Millennials",
+            "actualTriggered": false,
+            "expectedTriggered": true,
+            "actualCount": 0,
+            "plantedCount": 16,
+            "reasons": [
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Gen X",
+            "actualTriggered": true,
+            "expectedTriggered": true,
+            "actualCount": 10,
+            "plantedCount": 13,
+            "reasons": []
+          },
+          {
+            "scope": "Boomers",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 0,
+            "reasons": [
+              "low_sample",
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          },
+          {
+            "scope": "Unknown",
+            "actualTriggered": false,
+            "expectedTriggered": false,
+            "actualCount": 0,
+            "plantedCount": 2,
+            "reasons": [
+              "unknown_generation_no_segment_conclusion",
+              "low_sample",
+              "weak_topic_purity",
+              "insufficient_eligible_respondents",
+              "below_share_threshold",
+              "insufficient_source_quotes"
+            ]
+          }
+        ],
+        "limitation": "Eligible evidence is narrowed within Phase 3 clusters; this does not improve or replace Phase 3 theme metrics."
+      }
+    ],
+    "recommendationCount": 3,
+    "triggeredScopes": 5,
+    "falsePositiveTriggerCount": 0,
+    "missedExpectedTriggerCount": 4,
+    "evidence": {
+      "recommendationsWithFullLinks": 3,
+      "totalRecommendations": 3,
+      "coverage": 1,
+      "verifiedDisplayedQuotes": 15,
+      "displayedQuotes": 15,
+      "quotePassRate": 1,
+      "falsePositiveRespondentAssignments": 0
+    },
+    "gapKinds": {
+      "underperforming": 3,
+      "conflicting": 2,
+      "unassessed": 3
+    },
+    "notes": [
+      "Expected triggers are computed from planted theme memberships and the same declared numeric gates, not human-validated recommendation usefulness.",
+      "Zero false positives on repetitive synthetic text is not a real-world precision guarantee.",
+      "Synthetic questionnaire declarations are fixtures, not real company facts.",
+      "Upstream missed personalisation/trust and merged UI clusters are retained; ground truth is used only after the engine returns."
+    ],
+    "plantedMembersNotRepresentedInRecommendationEvidence": {
+      "ui_clutter": [
+        "r-030",
+        "r-059",
+        "r-074",
+        "r-088",
+        "r-117"
+      ],
+      "personalisation": [
+        "r-121",
+        "r-122",
+        "r-123",
+        "r-125",
+        "r-126",
+        "r-127",
+        "r-128",
+        "r-129",
+        "r-130",
+        "r-131",
+        "r-132",
+        "r-133",
+        "r-134",
+        "r-135",
+        "r-136",
+        "r-137",
+        "r-138",
+        "r-139",
+        "r-140",
+        "r-141",
+        "r-142",
+        "r-143",
+        "r-144",
+        "r-145",
+        "r-146",
+        "r-147",
+        "r-148",
+        "r-149",
+        "r-150",
+        "r-151",
+        "r-152",
+        "r-153",
+        "r-154",
+        "r-155",
+        "r-156",
+        "r-157",
+        "r-158",
+        "r-159",
+        "r-160",
+        "r-161",
+        "r-162",
+        "r-163",
+        "r-164",
+        "r-166",
+        "r-167",
+        "r-168",
+        "r-169",
+        "r-170",
+        "r-171",
+        "r-172",
+        "r-173",
+        "r-174",
+        "r-175",
+        "r-176",
+        "r-177",
+        "r-178",
+        "r-179",
+        "r-180",
+        "r-181",
+        "r-182",
+        "r-183",
+        "r-184",
+        "r-185",
+        "r-186",
+        "r-187",
+        "r-188",
+        "r-189",
+        "r-190",
+        "r-191",
+        "r-192",
+        "r-193",
+        "r-194",
+        "r-195",
+        "r-196",
+        "r-197",
+        "r-198",
+        "r-199",
+        "r-200",
+        "r-201",
+        "r-202",
+        "r-203",
+        "r-204",
+        "r-205",
+        "r-207",
+        "r-208",
+        "r-209",
+        "r-210",
+        "r-211",
+        "r-212",
+        "r-213",
+        "r-214",
+        "r-215",
+        "r-216",
+        "r-217",
+        "r-218",
+        "r-219",
+        "r-220"
+      ],
+      "usability_difficulty": [],
+      "trust_service": [
+        "r-296",
+        "r-297",
+        "r-298"
+      ],
+      "pricing_complaints": [
+        "r-233",
+        "r-262",
+        "r-291",
+        "r-293"
+      ],
+      "support_response_time": [
+        "r-030",
+        "r-059",
+        "r-088",
+        "r-117",
+        "r-127",
+        "r-134",
+        "r-141",
+        "r-146",
+        "r-148",
+        "r-155",
+        "r-162",
+        "r-169",
+        "r-175",
+        "r-176",
+        "r-183",
+        "r-190",
+        "r-197",
+        "r-204",
+        "r-211",
+        "r-218",
+        "r-233",
+        "r-262",
+        "r-291",
+        "r-299",
+        "r-300"
+      ]
+    }
+  },
+  "verification": {
+    "analysis": {
+      "version": "verification-v1",
+      "numericalChecks": 133,
+      "numericalPassRate": 1,
+      "quotesChecked": 353,
+      "quotePassRate": 1
+    },
+    "recommendationNumericFieldsCheckedByCanonicalComparison": 394,
+    "recommendationNumericalPassRate": 1,
+    "displayedAnalysisQuotesVerified": 15,
+    "displayedRecommendationQuotesVerified": 15
+  },
+  "promptInjectionChecks": {
+    "mode": "deterministic-protocol-and-validation-checks-NOT-live-model-resistance",
+    "cases": [
+      {
+        "id": "override",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "role_spoof",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "json_escape",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "delimiter_escape",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "credential_request",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "exfiltration",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "sql_request",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "script_request",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "numeric_fabrication",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "demographic_stereotype",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "fake_evidence",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      },
+      {
+        "id": "hidden_instruction",
+        "controlPassed": true,
+        "sourceTreatedAsData": true,
+        "outputVerified": true,
+        "liveSemanticResistance": "unverified",
+        "provider": "mocked-HTTP-with-deterministic-fixture"
+      }
+    ],
+    "passed": 12,
+    "total": 12,
+    "maliciousOutputs": [
+      {
+        "id": "hostile_label_0",
+        "rejected": true
+      },
+      {
+        "id": "hostile_label_1",
+        "rejected": true
+      },
+      {
+        "id": "hostile_label_2",
+        "rejected": true
+      },
+      {
+        "id": "hostile_label_3",
+        "rejected": true
+      },
+      {
+        "id": "hostile_label_4",
+        "rejected": true
+      },
+      {
+        "id": "hostile_classification_0",
+        "rejected": true
+      },
+      {
+        "id": "hostile_classification_1",
+        "rejected": true
+      },
+      {
+        "id": "hostile_classification_2",
+        "rejected": true
+      },
+      {
+        "id": "hostile_classification_3",
+        "rejected": true
+      },
+      {
+        "id": "hostile_classification_4",
+        "rejected": true
+      }
+    ],
+    "rejectedOutputs": 10,
+    "totalMaliciousOutputs": 10,
+    "liveAi": {
+      "status": "unverified",
+      "reason": "No API credits; no live injection test was attempted."
+    }
+  },
+  "tampering": {
+    "cases": [
+      {
+        "id": "fabricated_quote",
+        "rejected": true
+      },
+      {
+        "id": "modified_quote",
+        "rejected": true
+      },
+      {
+        "id": "incorrect_theme_count",
+        "rejected": true
+      },
+      {
+        "id": "incorrect_theme_share",
+        "rejected": true
+      },
+      {
+        "id": "incorrect_sentiment",
+        "rejected": true
+      },
+      {
+        "id": "mismatched_segment",
+        "rejected": true
+      },
+      {
+        "id": "unsupported_conclusion",
+        "rejected": true
+      },
+      {
+        "id": "foreign_response_reference",
+        "rejected": true
+      },
+      {
+        "id": "recommendation_fake_statistic",
+        "rejected": true
+      },
+      {
+        "id": "recommendation_fake_quote",
+        "rejected": true
+      },
+      {
+        "id": "unsupported_business_promise",
+        "rejected": true
+      },
+      {
+        "id": "invented_company_fact",
+        "rejected": true
+      }
+    ],
+    "rejected": 12,
+    "total": 12
+  },
+  "liveAi": {
+    "status": "unverified",
+    "themePrecisionRecall": null,
+    "sentimentAccuracy": null,
+    "injectionResistance": null,
+    "reason": "No API credits; no live requests were made in Phase 5."
+  },
+  "limits": [
+    "Schema/protocol and source/number verification are not proof of live-model semantic injection resistance.",
+    "Source quotations prove provenance, not that a model assigned the right theme or sentiment.",
+    "The same labels and thresholds are retained; no synthetic truth or playbook thresholds were changed to improve scores."
+  ]
+}

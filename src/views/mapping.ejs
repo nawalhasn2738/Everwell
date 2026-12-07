@@ -1,0 +1,13 @@
+<%- include('partials/header') %>
+<h2>Map columns: <%= survey.filename %></h2>
+<p>Respondent ID and at least one text, likes or dislikes column are required. Age and birth year are optional. Missing ages become Unknown. Reference year: <%= survey.settings.referenceYear %>.</p>
+<form method="post" action="/surveys/<%= survey.id %>/mapping">
+<input type="hidden" name="_csrf" value="<%= csrfToken %>">
+<% for (const field of fields) { %>
+<p><label><%= field %> <select name="map_<%= field %>" <%= field === 'respondent_id' ? 'required' : '' %>>
+<option value="">Not mapped</option>
+<% for (const header of survey.headers) { %><option value="<%= header %>" <%= (survey.mapping_version ? survey.mapping[field] : (survey.headers.includes(field) ? field : '')) === header ? 'selected' : '' %>><%= header %></option><% } %>
+</select></label></p>
+<% } %><button>Validate and save responses</button></form>
+<p><a href="/surveys/<%= survey.id %>/validation">Validation report</a></p>
+<%- include('partials/footer') %>

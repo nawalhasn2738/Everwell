@@ -1,0 +1,49 @@
+{
+  "name": "everwell",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "worker": "node src/worker/index.js",
+    "db:migrate": "node scripts/migrate.js",
+    "db:seed": "node scripts/seed.js",
+    "db:roles": "node scripts/roles.js",
+    "db:setup": "npm run db:migrate && npm run db:roles",
+    "demo:generate": "node scripts/generate-demo.js",
+    "evaluate": "node scripts/evaluate.js",
+    "evaluate:phase4": "node scripts/evaluate-recommendations.js",
+    "evaluate:phase5": "node scripts/evaluate-verification.js",
+    "test:phase6": "node --test --test-isolation=none --test-concurrency=1 tests/frontend.test.js tests/frontend-http.test.js tests/frontend-progress.test.js",
+    "test:phase5": "node --test --test-isolation=none --test-concurrency=1 tests/verification.test.js tests/security-http.test.js",
+    "test:phase4": "node --test --test-isolation=none --test-concurrency=1 tests/recommendations.test.js tests/recommendations-http.test.js",
+    "test:phase3": "node --test --test-isolation=none --test-concurrency=1 tests/analysis.test.js tests/analysis-http.test.js",
+    "test": "node --test --test-isolation=none --test-concurrency=1",
+    "test:phase2": "node --test --test-isolation=none --test-concurrency=1 tests/ingestion.test.js tests/ingestion-http.test.js"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "bcryptjs": "^3.0.3",
+    "connect-pg-simple": "^10.0.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "multer": "^2.5.0",
+    "pg": "^8.16.3",
+    "pino": "^10.1.0",
+    "pino-http": "^11.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "@electric-sql/pglite-pgvector": "^0.1.2",
+    "supertest": "^7.1.4"
+  }
+}

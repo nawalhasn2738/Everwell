@@ -1,0 +1,15 @@
+# Phase 3 stage contracts (design)
+
+Input: an immutable, validated survey plus its ordered responses, configuration and optional questionnaire snapshot. No gap detection or recommendations.
+
+1. **Units:** split cleaned response text into exact source substrings (sentences/chunks). Ignore empty/very short units, cap units/response and unit length, and report exclusions/truncation. IDs are opaque response/unit IDs, never model-generated respondent IDs.
+2. **Embeddings:** unique unit texts -> finite normalized vectors. Cache by tenant, provider/model, dimensions and content hash. Bound request batches and timeout. No ground truth enters this stage.
+3. **Discovery:** vectors -> deterministic cosine-threshold centroid clusters, with minimum distinct respondents and a maximum theme count. Sentence-level units allow one response to participate in several clusters. No planted labels or keyword rules in production discovery.
+4. **Labels:** sampled cluster source text + questionnaire context -> strict JSON of existing cluster IDs, concise labels/descriptions and keep/discard decisions. Never ask for counts. Source and questionnaire strings are untrusted user data; no tools or external fetching.
+5. **Classification:** response text + its candidate themes + context -> strict JSON of relevance, overall positive/negative/neutral sentiment, a mixed flag, and theme-specific sentiment/evidence. Require one record per submitted response, allowed theme IDs only, unique memberships and exact nonempty evidence substrings. Mixed polarity is represented by a boolean, not an extra sentiment bucket.
+6. **Statistics:** validated memberships and all persisted responses -> distinct respondent counts, shares using all survey respondents, sentiment totals and generation/theme tables. Code alone computes numbers. Low-sample segments carry flags and no interpretive segment conclusions.
+7. **Publication:** fenced job ownership -> atomic theme/membership/response-result persistence and completed status. No partial results are presented as completed. Cache only validated responses. Preserve model IDs, prompt version, configuration, questionnaire version and method/limits.
+
+Queue: enqueue a survey-linked job transactionally; deduplicate identical survey/configuration/context runs. Use existing five-minute leases, ownership tokens, bounded API calls and checkpoints. A session advisory lock prevents simultaneous execution of the same analysis job; ownership fencing prevents stale writes. Transient failures retry at most three executions with backoff; terminal failures record sanitized errors. Provider calls are not claimed to be exactly-once across crashes.
+
+Evaluation: match discovered themes to planted categories using a separately recorded mapping, then compute per-category TP/FP/FN, precision and recall from respondent memberships. Report unmatched themes, unmapped truth categories and low-support cases. Ground truth must never be supplied to the analysis engine. Deterministic test providers prove mechanics only; live quality is unavailable until the approved APIs actually run.

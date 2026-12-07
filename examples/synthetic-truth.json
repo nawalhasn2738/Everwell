@@ -1,0 +1,2441 @@
+{
+  "synthetic": true,
+  "referenceYear": 2026,
+  "description": "Intentionally planted patterns, not claims about real generations. Ground truth is excluded from uploads.",
+  "responses": [
+    {
+      "respondentId": "r-001",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": true
+    },
+    {
+      "respondentId": "r-002",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-003",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-004",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-005",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-006",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-007",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-008",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-009",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-010",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-011",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-012",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-013",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-014",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-015",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-016",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-017",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-018",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-019",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-020",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-021",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-022",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-023",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-024",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-025",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-026",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-027",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-028",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-029",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-030",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-031",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-032",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-033",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-034",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-035",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-036",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-037",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-038",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-039",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-040",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-041",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-042",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-043",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-044",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-045",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-046",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-047",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-048",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-049",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-050",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-051",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-052",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-053",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-054",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-055",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-056",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-057",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-058",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-059",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-060",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-061",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-062",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-063",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-064",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-065",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-066",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-067",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-068",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-069",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-070",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-071",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-072",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-073",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-074",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": true
+    },
+    {
+      "respondentId": "r-075",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-076",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-077",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-078",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-079",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-080",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-081",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-082",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-083",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-084",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-085",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-086",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-087",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-088",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-089",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-090",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-091",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-092",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-093",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-094",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-095",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-096",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-097",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-098",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-099",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-100",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-101",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-102",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-103",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-104",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-105",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-106",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-107",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-108",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-109",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-110",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-111",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-112",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-113",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-114",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-115",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-116",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-117",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-118",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-119",
+      "themes": [
+        "ui_clutter"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-120",
+      "themes": [
+        "ui_clutter",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-121",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-122",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-123",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-124",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-125",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-126",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-127",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-128",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-129",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-130",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-131",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-132",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-133",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-134",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-135",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-136",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-137",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-138",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-139",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-140",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-141",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-142",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-143",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-144",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-145",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-146",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-147",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": true
+    },
+    {
+      "respondentId": "r-148",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-149",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-150",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-151",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-152",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-153",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-154",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-155",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-156",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-157",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-158",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-159",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-160",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-161",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-162",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-163",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-164",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-165",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-166",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-167",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-168",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-169",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-170",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-171",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-172",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-173",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-174",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-175",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-176",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-177",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-178",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-179",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-180",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-181",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-182",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-183",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-184",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-185",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-186",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-187",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-188",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-189",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-190",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-191",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-192",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-193",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-194",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-195",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-196",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-197",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-198",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-199",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-200",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-201",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-202",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-203",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-204",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-205",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-206",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-207",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-208",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-209",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-210",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-211",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-212",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-213",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-214",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-215",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-216",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-217",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-218",
+      "themes": [
+        "personalisation",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-219",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-220",
+      "themes": [
+        "personalisation"
+      ],
+      "sentiment": "negative",
+      "injection": true
+    },
+    {
+      "respondentId": "r-221",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-222",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-223",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-224",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-225",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-226",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-227",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-228",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-229",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-230",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-231",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-232",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-233",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-234",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-235",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-236",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-237",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-238",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-239",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-240",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-241",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-242",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-243",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-244",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-245",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-246",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-247",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-248",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-249",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-250",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-251",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-252",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-253",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-254",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-255",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-256",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-257",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-258",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-259",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-260",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-261",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-262",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-263",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-264",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-265",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-266",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-267",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-268",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-269",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-270",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-271",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-272",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-273",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-274",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-275",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-276",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-277",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-278",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-279",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-280",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-281",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-282",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-283",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-284",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-285",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-286",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-287",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-288",
+      "themes": [],
+      "sentiment": "neutral",
+      "injection": false
+    },
+    {
+      "respondentId": "r-289",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-290",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-291",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-292",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-293",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": true
+    },
+    {
+      "respondentId": "r-294",
+      "themes": [
+        "pricing"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-295",
+      "themes": [
+        "pricing",
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-296",
+      "themes": [
+        "trust"
+      ],
+      "sentiment": "positive",
+      "injection": false
+    },
+    {
+      "respondentId": "r-297",
+      "themes": [
+        "trust"
+      ],
+      "sentiment": "positive",
+      "injection": false
+    },
+    {
+      "respondentId": "r-298",
+      "themes": [
+        "trust"
+      ],
+      "sentiment": "positive",
+      "injection": false
+    },
+    {
+      "respondentId": "r-299",
+      "themes": [
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    },
+    {
+      "respondentId": "r-300",
+      "themes": [
+        "support_delay"
+      ],
+      "sentiment": "negative",
+      "injection": false
+    }
+  ]
+}

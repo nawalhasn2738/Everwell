@@ -1,0 +1,26 @@
+<% if (run.status === 'completed' && run.result) { const result = run.result; %>
+<p>Survey sample size: <%= result.sampleSize %>. Playbook thresholds are unvalidated MVP policies. All recommendations are hypotheses for leadership to validate.</p>
+<h3>Recommendations</h3>
+<% if (!result.recommendations.length) { %><p>No recommendation met the evidence and sample thresholds. None was invented to fill this page.</p><% } %>
+<% for (const recommendation of result.recommendations) { %>
+<h4><%= recommendation.title %></h4><p><strong><%= recommendation.label %></strong></p><p><%= recommendation.text %></p>
+<p>Rules: <%= recommendation.ruleIds.join(', ') %>; priority score: <%= recommendation.priorityScore %>.</p>
+<p><%= recommendation.rationale %></p><p>Priority components: <%= JSON.stringify(recommendation.priorityComponents) %>.</p>
+<table><thead><tr><th>Scope</th><th>Sample size</th><th>Eligible respondents</th><th>Share</th><th>Low sample</th></tr></thead><tbody>
+<% for (const stat of recommendation.statistics) { %><tr><td><%= stat.scope %></td><td><%= stat.sampleSize %></td><td><%= stat.count %></td><td><%= (stat.share*100).toFixed(2) %>%</td><td><%= stat.lowSample ? 'Yes' : 'No' %></td></tr><% } %>
+</tbody></table>
+<p>Supporting themes: <% for (const themeId of recommendation.themeIds) { %><a href="/analyses/<%= run.analysis_id %>#theme-<%= themeId %>"><%= themeId %></a> <% } %></p>
+<p>Supporting gaps: <% for (const gapId of recommendation.gapIds) { %><a href="#<%= encodeURIComponent(gapId) %>"><%= gapId %></a> <% } %><%= recommendation.gapIds.length ? '' : 'No company gap established; see supported survey evidence' %>.</p>
+<ul><% for (const quote of recommendation.quotes) { %><li><q><%= quote.text %></q> (<a href="/analyses/<%= run.analysis_id %>/verbatims?theme=<%= encodeURIComponent(quote.themeId) %>&amp;response=<%= encodeURIComponent(quote.responseId) %>#response-<%= quote.responseId %>">source response <%= quote.responseId %></a>, theme <%= quote.themeId %>)</li><% } %></ul>
+<% } %>
+<h3>Gap comparisons and coverage limits</h3>
+<% for (const gap of result.gaps) { %><article><h4 id="<%= encodeURIComponent(gap.id) %>"><%= gap.ruleId %> / <%= gap.scope %>: <%= gap.kind %></h4>
+<p><strong><%= gap.certainty === 'hypothesis' ? 'Hypothesis / uncertainty' : 'Evidence-backed survey finding compared with declared context' %></strong></p>
+<p><%= gap.description %></p><p>Sample size: <%= gap.sampleSize %>; eligible count: <%= gap.count %>; share: <%= (gap.share*100).toFixed(2) %>%; low sample: <%= gap.lowSample ? 'Yes — no segment conclusion' : 'No' %>.</p>
+<% if (gap.targetComplaintShare !== null) { %><p>Declared complaint-share target: <%= (gap.targetComplaintShare*100).toFixed(2) %>%.</p><% } %>
+<ul><% for (const ref of gap.contextRefs) { %><li>Questionnaire <%= gap.questionnaireVersion || 'not supplied' %>, <%= ref.pointer %>: <%= ref.value %></li><% } %></ul></article><% } %>
+<h3>Rule audit</h3><table><thead><tr><th>Rule</th><th>Scope</th><th>Sample</th><th>Eligible count</th><th>Share</th><th>Triggered</th><th>Reasons if blocked</th></tr></thead><tbody>
+<% for (const evaluation of result.evaluations) { %><tr><td><%= evaluation.ruleId %></td><td><%= evaluation.scope %></td><td><%= evaluation.sampleSize %></td><td><%= evaluation.count %></td><td><%= (evaluation.share*100).toFixed(2) %>%</td><td><%= evaluation.triggered ? 'Yes' : 'No' %></td><td><%= evaluation.reasons.join(', ') %></td></tr><% } %>
+</tbody></table>
+<h3>Limits</h3><ul><% for (const limit of result.limitations) { %><li><%= limit %></li><% } %></ul>
+<% } %>

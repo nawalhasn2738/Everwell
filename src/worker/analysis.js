@@ -1,0 +1,37 @@
+import { createAnalysisJobRepository } from '../repositories/analyses.js';
+import { createOpenAIProvider } from '../analysis/provider.js';
+import { runAnalysis } from '../analysis/engine.js';
+import { withTenant } from '../db.js';
+import { publicMessage } from '../security/errors.js';
+
+export async function processAnalysisJob(pool, job, { providerFactory = createOpenAIProvider } = {}) {
+  const client = await pool.connect();
+  let locked = false;
+  const key = `everwell-analysis:${job.id}`;
+  // Route all short transactions through this reserved connection. Its session
+  // advisory lock stays held across API calls, without a long SQL transaction.
+  const reserved = { connect: async () => ({ query: client.query.bind(client), release() {} }) };
+  try {
+    locked = (await client.query('SELECT pg_try_advisory_lock(hashtextextended($1,0)) AS locked', [key])).rows[0].locked;
+    if (!locked) {
+      await withTenant(reserved, job.company_id, db => db.query("UPDATE jobs SET status='pending',attempts=greatest(attempts-1,0),available_at=now()+interval '10 seconds' WHERE company_id=$1 AND id=$2 AND lock_token=$3", [job.company_id, job.id, job.lock_token]));
+      return;
+    }
+    const repository = createAnalysisJobRepository(reserved, job);
+    try {
+      if (job.attempts > 3) { await repository.fail('Analysis retry limit reached', false); return; }
+      const { analysis, survey, responses } = await repository.load();
+      const result = await runAnalysis({ survey, responses, questionnaire: analysis.questionnaire, config: analysis.params, provider: providerFactory(analysis.params), cache: repository.cache, checkpoint: repository.checkpoint });
+      await repository.complete(result);
+    } catch (error) {
+      // Do not persist arbitrary SDK/provider errors, source cells, credentials,
+      // prompts or stack traces. Known errors have sanitized local messages.
+      const message = publicMessage(error, 'Analysis failed due to an internal error');
+      try { await repository.fail(message, Boolean(error.retryable) || !error.status); }
+      catch (leaseError) { if (leaseError.message !== 'Job lease lost') throw leaseError; }
+    }
+  } finally {
+    try { if (locked) await client.query('SELECT pg_advisory_unlock(hashtextextended($1,0))', [key]); }
+    finally { client.release(); }
+  }
+}

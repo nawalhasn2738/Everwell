@@ -1,0 +1,25 @@
+<%- include('partials/header') %>
+<h2>Validation: <%= survey.filename %></h2>
+<p>Status: <strong><%= survey.status %></strong>. Mapping version: <%= survey.mapping_version %>.</p>
+<p><%= survey.status === 'ready' ? 'Validated data is ready for background analysis. Starting an analysis creates or reuses a recorded run.' : 'Analysis blocked. Map columns and resolve the reported errors before proceeding.' %></p>
+<% if (survey.status === 'ready') { %><form method="post" action="/analyses" data-once><input type="hidden" name="_csrf" value="<%= csrfToken %>"><input type="hidden" name="survey_id" value="<%= survey.id %>"><button>Start background analysis</button></form><p><a href="/analyses">View analyses and existing runs</a>. Repeated starts with the same data and context reuse the same run.</p><% } %>
+<p><a href="/surveys/<%= survey.id %>/mapping">Review mapping</a> | <a href="/surveys">Upload corrected CSV</a></p>
+<% const report = survey.validation; if (report.valid !== undefined) { %>
+<p>Input records: <%= report.inputRows %>; accepted respondents: <%= report.acceptedRows %>; duplicate records: <%= report.duplicateRows %>.</p>
+<p>Errors: <%= report.errorCount %>; warnings: <%= report.warningCount %>. <%= report.issuesTruncated ? 'First 100 errors and first 100 warnings shown.' : '' %></p>
+<% for (const [heading, issues] of [['Errors',report.errors],['Warnings',report.warnings]]) { %>
+<h3><%= heading %></h3><table><thead><tr><th>CSV record</th><th>Field</th><th>Code</th><th>Message</th></tr></thead><tbody>
+<% for (const issue of issues) { %><tr><td><%= issue.row || 'Mapping' %></td><td><%= issue.field || '' %></td><td><%= issue.code %></td><td><%= issue.message %></td></tr><% } %>
+</tbody></table><% } %>
+<% } %>
+<% if (survey.statistics) { const stats = survey.statistics; %>
+<h3>Deterministic sample statistics</h3>
+<p>Sample size: <%= stats.sampleSize %>. Low-sample threshold: n &lt; <%= stats.lowSampleThreshold %>. Overall low sample: <%= stats.lowSample ? 'Yes' : 'No' %>.</p>
+<p>Every share uses all accepted, deduplicated respondents as its denominator. Missing demographics remain in Unknown.</p>
+<% for (const [heading, segments] of [['Generations',stats.generations],['Regions',stats.regions]]) { %>
+<h4><%= heading %></h4><table><thead><tr><th>Segment</th><th>Count / sample size</th><th>Share</th><th>Low sample</th></tr></thead><tbody>
+<% for (const segment of segments) { %><tr><td><%= segment.name %></td><td><%= segment.sampleSize %></td><td><%= (segment.share * 100).toFixed(2) %>%</td><td><%= segment.lowSample ? 'Yes' : 'No' %></td></tr><% } %>
+</tbody></table><% } %>
+<p>Ratings present: <%= stats.ratings.present %>; missing: <%= stats.ratings.missing %>. No sentiment or themes have been inferred.</p>
+<% } %>
+<%- include('partials/footer') %>

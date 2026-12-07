@@ -1,0 +1,10 @@
+<%- include('partials/header') %>
+<h2>Analyses</h2>
+<% if (user.role !== 'viewer') { %><p>Start an analysis from a ready survey's validation report. Identical submissions reuse the same run.</p><% } %>
+<% if (!analyses.length) { %><p>No analyses yet.<% if (user.role !== 'viewer') { %> <a href="/surveys">Upload a survey</a> to begin.<% } else { %> An Admin or Analyst can start one after validating a survey.<% } %></p><% } %>
+<p><a href="/analyses">Refresh analyses</a>. Status and progress reflect persisted background jobs.</p>
+<div class="table-scroll"><table><caption>Most recent analyses</caption><thead><tr><th scope="col">Survey / run</th><th scope="col">Status</th><th scope="col">Stage</th><th scope="col">Progress</th><th scope="col">Created (UTC)</th><th scope="col">Action / failure</th></tr></thead><tbody>
+<% for (const analysis of analyses) { %><tr><td><a href="/analyses/<%= analysis.id %>"><%= analysis.filename %></a><br><small><%= analysis.id %></small></td><td><%= analysis.status %></td><td><%= analysis.stage %></td><td><%= analysis.progress %>%</td><td><time datetime="<%= analysis.created_at.toISOString() %>"><%= analysis.created_at.toISOString() %></time></td><td><% if (analysis.status === 'completed') { %><a href="/analyses/<%= analysis.id %>/results">Results</a> | <a href="/analyses/<%= analysis.id %>/verbatims">Verbatims</a><% } else { %><a href="/analyses/<%= analysis.id %>">Status<%= analysis.status === 'failed' && user.role !== 'viewer' ? ' / retry' : '' %></a><% } %><% if (analysis.last_error) { %><p><%= analysis.last_error %></p><% } %></td></tr><% } %>
+</tbody></table>
+</div>
+<%- include('partials/footer') %>

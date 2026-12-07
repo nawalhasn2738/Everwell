@@ -1,0 +1,13 @@
+<%- include('partials/header') %>
+<h2>Survey CSV uploads</h2>
+<% if (!surveys.length) { %><p>No surveys uploaded yet. Choose a CSV below, then map its columns and review the validation report.</p><% } %>
+<p>UTF-8 CSV only. Up to <%= settings.maxRows %> responses and <%= settings.maxFileBytes %> bytes per upload. Map a respondent ID and at least one text field.</p>
+<form method="post" action="/surveys" enctype="multipart/form-data">
+<input type="hidden" name="_csrf" value="<%= csrfToken %>">
+<p><label>CSV file <input type="file" name="file" accept=".csv,text/csv" required></label></p>
+<p><label>Age reference year <input type="number" name="reference_year" value="<%= referenceYear %>" min="1900" max="<%= referenceYear %>" required></label></p>
+<button>Upload and map columns</button></form>
+<table><thead><tr><th>File</th><th>Status</th><th>Validation</th></tr></thead><tbody>
+<% for (const survey of surveys) { %><tr><td><a href="/surveys/<%= survey.id %>/mapping"><%= survey.filename %></a></td><td><%= survey.status %></td><td><a href="/surveys/<%= survey.id %>/validation">Report</a></td></tr><% } %>
+</tbody></table>
+<%- include('partials/footer') %>

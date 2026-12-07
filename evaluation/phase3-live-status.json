@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "attemptedOn": "2026-12-08",
+  "provider": "openai",
+  "models": { "llm": "gpt-5.4-mini", "embeddings": "text-embedding-3-small" },
+  "reason": "OpenAI HTTP 429: credit_balance_exhausted (insufficient_quota). The first embedding request was rejected because the account has no credits remaining.",
+  "perThemePrecisionRecall": null,
+  "liveEmbeddingsProduced": false,
+  "liveLlmCallsCompleted": false,
+  "note": "No deterministic test-provider result is substituted for live quality. Add API credits and rerun the documented evaluation commands."
+}

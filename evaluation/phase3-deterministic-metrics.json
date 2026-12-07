@@ -1,0 +1,184 @@
+{
+  "mode": "deterministic-fixture-evaluation-NOT-live-AI",
+  "sampleSize": 300,
+  "alignment": {
+    "t1": "ui_clutter",
+    "t2": "pricing",
+    "t3": "support_delay"
+  },
+  "categories": [
+    {
+      "category": "personalisation",
+      "support": 97,
+      "tp": 0,
+      "fp": 0,
+      "fn": 97,
+      "precision": null,
+      "recall": 0,
+      "falsePositiveIds": [],
+      "falseNegativeIds": [
+        "r-121",
+        "r-122",
+        "r-123",
+        "r-125",
+        "r-126",
+        "r-127",
+        "r-128",
+        "r-129",
+        "r-130",
+        "r-131",
+        "r-132",
+        "r-133",
+        "r-134",
+        "r-135",
+        "r-136",
+        "r-137",
+        "r-138",
+        "r-139",
+        "r-140",
+        "r-141"
+      ]
+    },
+    {
+      "category": "pricing",
+      "support": 73,
+      "tp": 73,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "falsePositiveIds": [],
+      "falseNegativeIds": []
+    },
+    {
+      "category": "support_delay",
+      "support": 52,
+      "tp": 43,
+      "fp": 3,
+      "fn": 9,
+      "precision": 0.9347826086956522,
+      "recall": 0.8269230769230769,
+      "falsePositiveIds": [
+        "r-296",
+        "r-297",
+        "r-298"
+      ],
+      "falseNegativeIds": [
+        "r-030",
+        "r-059",
+        "r-088",
+        "r-117",
+        "r-146",
+        "r-175",
+        "r-233",
+        "r-262",
+        "r-291"
+      ]
+    },
+    {
+      "category": "trust",
+      "support": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "precision": null,
+      "recall": 0,
+      "falsePositiveIds": [],
+      "falseNegativeIds": [
+        "r-296",
+        "r-297",
+        "r-298"
+      ]
+    },
+    {
+      "category": "ui_clutter",
+      "support": 117,
+      "tp": 117,
+      "fp": 102,
+      "fn": 0,
+      "precision": 0.5342465753424658,
+      "recall": 1,
+      "falsePositiveIds": [
+        "r-001",
+        "r-121",
+        "r-122",
+        "r-123",
+        "r-125",
+        "r-126",
+        "r-127",
+        "r-128",
+        "r-129",
+        "r-130",
+        "r-131",
+        "r-132",
+        "r-133",
+        "r-134",
+        "r-135",
+        "r-136",
+        "r-137",
+        "r-138",
+        "r-139",
+        "r-140"
+      ],
+      "falseNegativeIds": []
+    }
+  ],
+  "micro": {
+    "tp": 233,
+    "fp": 105,
+    "fn": 109,
+    "precision": 0.6893491124260355,
+    "recall": 0.6812865497076024
+  },
+  "sentimentAccuracy": 0.6466666666666666,
+  "unmatchedThemes": [],
+  "weakCases": [
+    {
+      "category": "personalisation",
+      "support": 97,
+      "reason": "Discovery or classification errors; inspect FP/FN IDs"
+    },
+    {
+      "category": "trust",
+      "support": 3,
+      "reason": "Tiny planted sample; interpret cautiously"
+    },
+    {
+      "category": "ui_clutter",
+      "support": 117,
+      "reason": "Discovery or classification errors; inspect FP/FN IDs"
+    }
+  ],
+  "notes": [
+    "Alignment is external to the pipeline and must be reviewed; several discovered clusters may map to one planted category.",
+    "Unmapped categories receive zero recall; unmapped discovered themes are reported separately.",
+    "Synthetic lexical repetition is much easier than real survey data; these are not generalization estimates."
+  ],
+  "provider": "deterministic-test-fixture-not-openai",
+  "config": {
+    "model": "gpt-5.4-mini",
+    "embeddingModel": "text-embedding-3-small",
+    "dimensions": 1536,
+    "promptVersion": "everwell-analysis-v1",
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 10,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 60000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "generatedAt": "2026-12-07T19:22:39.948Z",
+  "elapsedSeconds": 0.15303560000000002,
+  "providerCalls": {
+    "embed": 1,
+    "labels": 1,
+    "classify": 30
+  },
+  "evaluationLimit": "Hand-coded three-bucket test vectors and canned labels/classification validate mechanics only. Scores are not GPT-5.4 mini or semantic embedding quality."
+}

@@ -1,0 +1,20 @@
+<% if (analysis.status === 'completed' && analysis.result) { const result = analysis.result; %>
+<% if (user.role !== 'viewer' && !analysis.hideRecommendationForm) { %><form method="post" data-once action="/analyses/<%= analysis.id %>/recommendations"><input type="hidden" name="_csrf" value="<%= csrfToken %>"><button>Generate gaps and recommendation hypotheses</button></form><% } %>
+<p>Sample size: <%= result.sampleSize %>; low sample: <%= result.lowSample ? 'Yes' : 'No' %>; relevant responses: <%= result.relevantResponses %>; unassigned: <%= result.unassignedResponses %>.</p>
+<p>Positive: <%= result.sentiment.positive %>; negative: <%= result.sentiment.negative %>; neutral: <%= result.sentiment.neutral %>; mixed flag: <%= result.sentiment.mixed %> (included in the three totals).</p>
+<p><%= result.method %></p>
+<% for (const theme of result.themes) { %>
+<p>Theme label and description are model interpretations. Verified source/count provenance does not establish semantic correctness or company facts.</p>
+<h3 id="theme-<%= theme.id %>"><%= theme.label %></h3><p><%= theme.description %></p>
+<p><a href="/analyses/<%= analysis.id %>/verbatims?theme=<%= encodeURIComponent(theme.id) %>">View original responses for this theme</a></p>
+<% if (theme.count < result.lowSampleThreshold) { %><p>Limited theme evidence: <%= theme.count %> respondents. Avoid generalising from a small evidence group.</p><% } %>
+<p>Respondent count: <%= theme.count %>; share of all respondents: <%= (theme.share*100).toFixed(2) %>%.</p>
+<p>Theme sentiment: positive <%= theme.sentiment.positive %>, negative <%= theme.sentiment.negative %>, neutral <%= theme.sentiment.neutral %>; mixed flag <%= theme.sentiment.mixed %>.</p>
+<ul><% for (const quote of theme.quotes) { %><li><q><%= quote.text %></q> (<a href="/analyses/<%= analysis.id %>/verbatims?theme=<%= encodeURIComponent(theme.id) %>&amp;response=<%= encodeURIComponent(quote.responseId) %>#response-<%= quote.responseId %>">source response <%= quote.responseId %></a>)</li><% } %></ul>
+<table><thead><tr><th>Generation</th><th>Sample</th><th>Theme count</th><th>Share within generation</th><th>Low sample</th></tr></thead><tbody>
+<% for (const segment of theme.segments) { %><tr><td><a href="/analyses/<%= analysis.id %>/verbatims?theme=<%= encodeURIComponent(theme.id) %>&amp;segment=<%= encodeURIComponent(segment.generation) %>"><%= segment.generation %></a></td><td><%= segment.sampleSize %></td><td><%= segment.count %></td><td><%= (segment.share*100).toFixed(2) %>%</td><td><%= segment.lowSample ? 'Yes — no segment conclusion' : 'No' %></td></tr><% } %>
+</tbody></table><% } %>
+<% if (!result.themes.length) { %><p>No supported themes discovered. No themes were invented to fill the page.</p><% } %>
+<h3>Method limits</h3><ul><% for (const limit of result.limitations) { %><li><%= limit %></li><% } %></ul>
+<p>Verified skipped short responses: <%= result.diagnostics.skippedResponses %>; verified truncated responses: <%= result.diagnostics.truncatedResponses %>.</p>
+<% } %>

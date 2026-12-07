@@ -1,0 +1,10 @@
+<%- include('partials/header') %>
+<h2>Documents</h2>
+<% if (user.role !== 'viewer') { %>
+<form method="post" action="/documents"><input type="hidden" name="_csrf" value="<%= csrfToken %>">
+<p><label>Title <input name="title" required maxlength="200"></label></p>
+<p><label>Content <textarea name="content" maxlength="50000"></textarea></label></p><button>Create draft</button></form>
+<% } %>
+<ul><% for (const document of documents) { %><li><a href="/documents/<%= document.id %>"><%= document.title %></a> · <%= document.status %></li><% } %></ul>
+<% if (!documents.length) { %><p>No documents yet.</p><% } %>
+<%- include('partials/footer') %>

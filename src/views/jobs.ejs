@@ -1,0 +1,8 @@
+<%- include('partials/header') %>
+<h2>Background jobs</h2>
+<p>The foundation check verifies queue processing and writes an audit event.</p>
+<% if (user.role !== 'viewer') { %><form method="post" action="/jobs"><input type="hidden" name="_csrf" value="<%= csrfToken %>"><button>Queue foundation check</button></form><% } %>
+<table><thead><tr><th>Type</th><th>Status</th><th>Attempts</th></tr></thead><tbody>
+<% for (const job of jobs) { %><tr><td><%= job.type %></td><td><%= job.status %></td><td><%= job.attempts %></td></tr><% } %>
+</tbody></table>
+<%- include('partials/footer') %>

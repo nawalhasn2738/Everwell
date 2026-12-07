@@ -1,0 +1,66 @@
+{
+  "version": "everwell-playbook-v1",
+  "validatedBusinessRules": false,
+  "rules": [
+    {
+      "id": "ui_clutter", "name": "UI clutter", "kind": "complaint",
+      "themeTerms": ["ui", "interface", "clutter", "checkout"],
+      "evidenceTerms": ["clutter", "cluttered", "too many steps", "crowded layout", "overwhelming layout"],
+      "excludeTerms": ["not cluttered", "no clutter", "uncluttered", "isn't cluttered"],
+      "sentiments": ["negative"], "minSample": 10, "minCount": 3, "minShare": 0.1, "minQuotes": 2, "minPurity": 0.5,
+      "requireTopComplaint": false, "priorityWeight": 20, "actionGroup": "interface_simplification", "conflictsWith": [],
+      "title": "Test a simpler interface and shorter task flow",
+      "suggestion": "Audit the steps behind the cited clutter complaints. Prototype a simpler layout and a shorter task flow, then test the changes with affected respondents before wider rollout."
+    },
+    {
+      "id": "personalisation", "name": "Personalisation / social proof", "kind": "need",
+      "themeTerms": ["personalisation", "personalization", "tailored", "recommendations", "social proof", "reviews"],
+      "evidenceTerms": ["personalisation", "personalization", "tailored recommendations", "customer reviews", "social proof", "community content"],
+      "excludeTerms": ["do not want", "don't want", "already have", "ignore previous instructions", "system prompt"],
+      "sentiments": ["negative", "neutral"], "minSample": 10, "minCount": 3, "minShare": 0.1, "minQuotes": 2, "minPurity": 0.5,
+      "requireTopComplaint": false, "priorityWeight": 15, "actionGroup": "tailored_experience", "conflictsWith": [],
+      "title": "Test tailored recommendations and credible social proof",
+      "suggestion": "Explore tailored recommendations, relevant customer reviews or community content for the cited needs. Test usefulness with the affected respondents rather than assuming a preferred solution."
+    },
+    {
+      "id": "usability_difficulty", "name": "Usability difficulty", "kind": "complaint",
+      "themeTerms": ["usability", "navigation", "hard to use", "difficult", "accessibility", "interface"],
+      "evidenceTerms": ["hard to use", "difficult to use", "confusing navigation", "cannot find", "can't find", "text is too small"],
+      "excludeTerms": ["not hard to use", "not difficult", "easy to use", "no difficulty"],
+      "sentiments": ["negative"], "minSample": 10, "minCount": 3, "minShare": 0.1, "minQuotes": 2, "minPurity": 0.5,
+      "requireTopComplaint": false, "priorityWeight": 20, "actionGroup": "interface_simplification", "conflictsWith": [],
+      "title": "Test clearer navigation, labels and accessible support",
+      "suggestion": "Observe the tasks behind the cited usability difficulties. Test clearer labels, readable text and simpler navigation; evaluate phone or in-person support where the evidence suggests it would help."
+    },
+    {
+      "id": "trust_service", "name": "Trust / service", "kind": "value",
+      "themeTerms": ["trust", "service", "human support", "policies", "guarantees"],
+      "evidenceTerms": ["value trust", "value clear policies", "clear policies", "helpful human support", "visible guarantees", "human service"],
+      "excludeTerms": ["do not value", "don't value", "not helpful", "unhelpful", "no trust"],
+      "sentiments": ["positive", "neutral"], "minSample": 10, "minCount": 3, "minShare": 0.1, "minQuotes": 2, "minPurity": 0.5,
+      "requireTopComplaint": false, "priorityWeight": 10, "actionGroup": "human_trust", "conflictsWith": [],
+      "title": "Validate and preserve valued human service and clear policies",
+      "suggestion": "Validate which human support, clear policies or visible guarantees matter in the cited responses. Test ways to preserve or strengthen those elements without claiming that current service is deficient."
+    },
+    {
+      "id": "pricing_complaints", "name": "Pricing complaints", "kind": "complaint",
+      "themeTerms": ["pricing", "price", "cost", "subscription", "affordability"],
+      "evidenceTerms": ["expensive", "costs too much", "price too high", "overpriced", "subscription price"],
+      "excludeTerms": ["not expensive", "not too expensive", "isn't expensive", "good value"],
+      "sentiments": ["negative"], "minSample": 10, "minCount": 3, "minShare": 0.1, "minQuotes": 2, "minPurity": 0.5,
+      "requireTopComplaint": true, "priorityWeight": 25, "actionGroup": "pricing_value", "conflictsWith": [],
+      "title": "Review entry pricing and communicate value",
+      "suggestion": "Investigate the cited price objections, compare entry tiers and clarify included value. Test an entry-plan or packaging hypothesis before changing prices; the survey does not establish commercial impact."
+    },
+    {
+      "id": "support_response_time", "name": "Support response time", "kind": "complaint",
+      "themeTerms": ["support", "response time", "reply", "waiting"],
+      "evidenceTerms": ["takes days", "several days", "takes too long", "slow reply", "slow response", "waiting for a reply", "week waiting", "days to respond", "long wait"],
+      "excludeTerms": ["not slow", "no long wait", "fast reply", "quick response"],
+      "sentiments": ["negative"], "minSample": 10, "minCount": 3, "minShare": 0.1, "minQuotes": 2, "minPurity": 0.5,
+      "requireTopComplaint": false, "priorityWeight": 25, "actionGroup": "support_response", "conflictsWith": [],
+      "title": "Test response-time and support communication improvements",
+      "suggestion": "Review the cited waits, triage and staffing coverage. Test response-time commitments, self-service help and status communication, then measure whether the affected respondents experience better support."
+    }
+  ]
+}

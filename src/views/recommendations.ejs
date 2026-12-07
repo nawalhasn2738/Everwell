@@ -1,0 +1,12 @@
+<%- include('partials/header') %>
+<h2>Gaps and recommendations</h2>
+<p><a href="/analyses/<%= run.analysis_id %>">Source analysis</a> | <a href="/recommendations/<%= run.id %>">Refresh</a></p>
+<p>Status: <%= run.status %>; stage: <%= run.stage %>; progress: <%= run.progress %>%.</p>
+<section aria-label="Recommendation progress" data-status-url="/recommendations/<%= run.id %>/status" data-run-state="<%= run.status %>"><p aria-live="polite"><span data-status><%= run.status %></span> / <span data-stage><%= run.stage %></span> / <span data-progress><%= run.progress %>%</span></p><progress aria-label="Recommendation progress" max="100" value="<%= run.progress %>"></progress><p data-poll-note></p></section>
+<p><a href="/analyses/<%= run.analysis_id %>/results">Combined results and evidence</a></p>
+<p>Engine: <%= run.engine_version %>; playbook: <%= run.playbook.version %>; original questionnaire version: <%= run.questionnaire_version || 'Not supplied' %>.</p>
+<% if (run.last_error) { %><p role="alert"><%= run.last_error %></p><% } %>
+<% if (run.status === 'failed' && user.role !== 'viewer') { %><form method="post" action="/recommendations/<%= run.id %>/retry"><input type="hidden" name="_csrf" value="<%= csrfToken %>"><button>Retry failed run</button></form><% } %>
+<%- include('partials/recommendation-results', { run }) %>
+
+<%- include('partials/footer') %>

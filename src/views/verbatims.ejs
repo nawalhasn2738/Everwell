@@ -1,0 +1,27 @@
+<%- include('partials/header') %>
+<h2>Verbatims: original survey responses</h2>
+<p><a href="/analyses/<%= bundle.analysis.id %>/results">Back to verified results</a> | <a href="/analyses">Analyses</a></p>
+<p>Survey: <%= bundle.survey.filename %>. Analysis: <%= bundle.analysis.id %>.</p>
+<form method="get" action="/analyses/<%= bundle.analysis.id %>/verbatims">
+<% if (page.filters.response) { %><p>Showing a linked source response: <%= page.filters.response %>. Clear filters to see other responses.</p><input type="hidden" name="response" value="<%= page.filters.response %>"><% } %>
+<p><label>Theme <select name="theme"><option value="">All themes and unassigned responses</option><option value="__unassigned__" <%= page.filters.theme === '__unassigned__' ? 'selected' : '' %>>No assigned theme</option>
+<% for (const theme of bundle.result.themes) { %><option value="<%= theme.id %>" <%= page.filters.theme === theme.id ? 'selected' : '' %>><%= theme.label %></option><% } %></select></label></p>
+<p><label>Generation <select name="segment"><option value="">All generations</option><% for (const generation of page.generations) { %><option value="<%= generation %>" <%= page.filters.segment === generation ? 'selected' : '' %>><%= generation %></option><% } %></select></label></p>
+<p><label>Sentiment <select name="sentiment"><% for (const [value,label] of [['','All sentiments'],['positive','Positive'],['negative','Negative'],['neutral','Neutral'],['mixed','Mixed flag']]) { %><option value="<%= value %>" <%= page.filters.sentiment === value ? 'selected' : '' %>><%= label %></option><% } %></select></label></p>
+<p>Sentiment filters use the selected theme's sentiment when a theme is selected; otherwise they use overall response sentiment.</p>
+<button>Apply filters</button> <a href="/analyses/<%= bundle.analysis.id %>/verbatims">Clear filters</a>
+</form>
+<p role="status">Matched responses: <%= page.matched %> of <%= page.total %>. Population sample for this generation selection: <%= page.sampleSize %>. Page <%= page.page %> of <%= page.pages %>.</p>
+<% if (page.lowSample) { %><p><strong>Low sample:</strong> this selected population is below <%= bundle.result.lowSampleThreshold %>; no segment conclusion is justified.</p><% } %>
+<% if (page.matched > 0 && page.matched < bundle.result.lowSampleThreshold) { %><p>Few matching responses: use the individual source evidence cautiously.</p><% } %>
+<% if (!page.rows.length) { %><p>No responses on this page match the selected filters. <a href="<%= pageUrl(1) %>">Return to the first filtered page</a> or clear the filters.</p><% } else { %>
+<div class="table-scroll"><table><caption>Authorized source responses and verified theme evidence</caption><thead><tr><th scope="col">Response</th><th scope="col">Original response fields</th><th scope="col">Generation / region</th><th scope="col">Overall sentiment</th><th scope="col">Themes and evidence</th></tr></thead><tbody>
+<% for (const row of page.rows) { %><tr id="response-<%= row.id %>"><td><%= row.id %></td><td>
+<% for (const field of row.originalFields) { %><p><strong><%= field.field %><%= field.origin === 'stored_cleaned_response' ? ' (original mapping unavailable; stored cleaned text)' : ' (original CSV cell)' %></strong></p><pre><%= field.text %></pre><% } %>
+</td><td><%= row.generation %><br><%= row.region %></td><td><%= row.sentiment %><%= row.mixed ? ' — mixed aspects' : '' %><%= !row.relevant ? ' — unassigned / irrelevant or short' : '' %></td><td>
+<% if (!row.themes.length) { %>No assigned theme.<% } %>
+<% for (const theme of row.themes) { %><p><a href="/analyses/<%= bundle.analysis.id %>/results#theme-<%= theme.id %>"><%= theme.label %></a>: <%= theme.sentiment %><%= theme.mixed ? ' (mixed)' : '' %></p><q><%= theme.evidence %></q><% } %>
+</td></tr><% } %>
+</tbody></table></div><% } %>
+<nav aria-label="Response pages"><% if (page.page > 1) { %><a rel="prev" href="<%= pageUrl(page.page-1) %>">Previous page</a><% } %> <% if (page.page < page.pages) { %><a rel="next" href="<%= pageUrl(page.page+1) %>">Next page</a><% } %></nav>
+<%- include('partials/footer') %>

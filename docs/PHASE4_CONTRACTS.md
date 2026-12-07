@@ -1,0 +1,13 @@
+# Phase 4 contracts
+
+Input is a **completed** Phase 3 analysis, its normalized memberships and source responses, its original questionnaire/version, and a snapshotted six-rule JSON playbook. Phase 3 is not rerun or rewritten. A separate job/run allows existing completed analyses to receive recommendations without paying for AI.
+
+Rules require both a matching discovered theme and a matching, sentiment-eligible, exact source quote. Count distinct respondents; never use the broad cluster's count as a narrower rule count. Evaluate overall and generation scopes, excluding Unknown from demographic conclusions. Thresholds apply inclusively; minimum sample is max(rule minimum, survey low-sample threshold). Pricing must be the unique top complaint in the evaluated scope, compared conservatively to other negative theme counts. Record non-triggers and reasons as well as triggers.
+
+Context is declared data, not objective company truth. Optional structured `areas.<rule_id>` accepts `expectation: strong|improve|not_offered`, `statement`, and `targetComplaintShare` (fraction). Exact JSON-pointer references accompany comparisons. Other questionnaire string fields can be linked by literal topic terms, but no strength/availability/causal fact is inferred from free text. No supported theme for a declared area means a coverage hypothesis, never proof that the company lacks it.
+
+Gaps: explicit declared strength vs sufficient complaints -> conflicting; explicit not_offered vs supported need -> missing; exceeded declared complaint target -> underperforming; context-linked concern -> weak. Without usable context, comparison is a hypothesis. Positive trust/service evidence is a valued strength, not automatically a deficiency. All recommendations are hypotheses for leadership to test, including those grounded in supported survey findings.
+
+Wording is a separate deterministic template provider. No LLM decides whether rules fire, writes facts or invents priorities/statistics. Deduplicate shared action groups/scopes and resolve configured conflicting rules by stable evidence/context-based priority; retain provenance for every contributing trigger. No unsupported generic fallback recommendations.
+
+Verification repeats source/count/context checks against immutable inputs and compares publication with the deterministic canonical output. All rows, evidence links and completed status publish in one fenced transaction; failed/incomplete source analyses cannot enqueue or publish. RLS and composite tenant foreign keys cover every new tenant table. No external API calls are needed and Phase 5 is out of scope.

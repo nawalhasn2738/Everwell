@@ -1,0 +1,33 @@
+<%- include('partials/header') %>
+<h2>Company questionnaire</h2>
+<p>Current version: <strong><%= current?.version || 'Not saved yet' %></strong>. Analyses keep the company context version saved when they start.</p>
+<% if (saved) { %><p role="status">Company context saved. You can now upload survey data or start an analysis.</p><% } %>
+<% if (error) { %><p role="alert"><%= error %></p><% } %>
+<% if (conflict) { %><p>Your draft remains below. <a href="/questionnaire">Reload the latest company context</a> before saving again.</p><% } %>
+<% if (user.role === 'analyst') { %><p>Read only. An Admin can edit this company context.</p><% } %>
+<form method="post" action="/questionnaire">
+<input type="hidden" name="_csrf" value="<%= csrfToken %>"><input type="hidden" name="base_version" value="<%= baseVersion %>">
+<fieldset <%= user.role !== 'admin' || conflict ? 'disabled' : '' %>><legend>Company context</legend>
+<p><label for="company-profile">Company profile (required)</label><br><textarea id="company-profile" name="company_profile" rows="4" cols="70" maxlength="4000" required><%= draft.company_profile %></textarea></p>
+<p><label for="goals">Goals (required)</label><br><textarea id="goals" name="goals" rows="4" cols="70" maxlength="4000" required><%= draft.goals %></textarea></p>
+<p><label for="competitors">Competitors</label><br><textarea id="competitors" name="competitors" rows="3" cols="70" maxlength="4000"><%= draft.competitors %></textarea></p>
+<p><label for="pain-points">Pain points</label><br><textarea id="pain-points" name="pain_points" rows="4" cols="70" maxlength="4000"><%= draft.pain_points %></textarea></p>
+</fieldset>
+<details><summary>Optional areas to compare with survey findings</summary>
+<p>These are your company's declarations, not verified facts. Leave an area blank if it is not known.</p>
+<% for (const rule of rules) { const area = draft.areas[rule.id] || {}; %>
+<fieldset <%= user.role !== 'admin' || conflict ? 'disabled' : '' %>><legend><%= rule.name %></legend>
+<p><label>Expectation <select name="area_<%= rule.id %>_expectation">
+<% for (const [value,label] of [['','Not specified'],['strong','Declared strength'],['improve','Area to improve'],['not_offered','Not currently offered']]) { %><option value="<%= value %>" <%= area.expectation === value ? 'selected' : '' %>><%= label %></option><% } %>
+</select></label></p>
+<p><label>Company statement <input name="area_<%= rule.id %>_statement" value="<%= area.statement || '' %>" size="70" maxlength="500"></label></p>
+<% if (rule.kind === 'complaint') { %><p><label>Complaint share target (%) <input type="number" name="area_<%= rule.id %>_target" min="0" max="100" step="0.0001" value="<%= area.targetInput !== undefined ? area.targetInput : typeof area.targetComplaintShare === 'number' ? area.targetComplaintShare*100 : '' %>"></label></p><% } %>
+</fieldset><% } %></details>
+<% if (user.role === 'admin' && !conflict) { %><p><button>Save company context</button></p><% } %>
+</form>
+<h3>Version history</h3>
+<% if (!history.length) { %><p>No saved context yet. An Admin can complete this form to begin.</p><% } else { %>
+<table><caption>Most recent saved versions</caption><thead><tr><th scope="col">Version</th><th scope="col">Saved at (UTC)</th></tr></thead><tbody>
+<% for (const version of history) { %><tr><td><%= version.version %></td><td><time datetime="<%= version.created_at.toISOString() %>"><%= version.created_at.toISOString() %></time></td></tr><% } %>
+</tbody></table><% } %>
+<%- include('partials/footer') %>

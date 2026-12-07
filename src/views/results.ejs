@@ -1,0 +1,24 @@
+<%- include('partials/header') %>
+<h2>Results: <%= bundle.survey.filename %></h2>
+<p><a href="/analyses">Analyses</a> | <a href="/analyses/<%= analysis.id %>">Analysis status</a> | <a href="/analyses/<%= analysis.id %>/verbatims">Verbatims</a></p>
+<p><a href="/analyses/<%= analysis.id %>/export?format=json">Export verified JSON</a> | <a href="/analyses/<%= analysis.id %>/export?format=csv">Export verified CSV</a></p>
+<p>Source analysis: <%= analysis.id %>. Company context version: <%= analysis.questionnaire_version || 'Not supplied' %>. Created: <time datetime="<%= analysis.created_at.toISOString() %>"><%= analysis.created_at.toISOString() %></time>.</p>
+<p>Results were verified against stored source responses before display. Topic and sentiment meanings remain model interpretations.</p>
+<% if (bundle.result.lowSample) { %><p role="note"><strong>Low sample:</strong> the overall sample is below <%= bundle.result.lowSampleThreshold %>. Do not generalise from it.</p><% } %>
+<% if (bundle.result.unassignedResponses) { %><p><a href="/analyses/<%= analysis.id %>/verbatims?theme=__unassigned__"><%= bundle.result.unassignedResponses %> responses have no assigned theme</a>. Missing themes may reflect discovery limits; unassigned responses remain visible.</p><% } %>
+<%- include('partials/analysis-results', { analysis: { ...analysis, hideRecommendationForm: true } }) %>
+<h3>Gaps and recommendation hypotheses</h3>
+<p>Every recommendation is a hypothesis for leadership to validate. Untriggered rules can reflect missing themes, sentiment errors or evidence thresholds; they do not establish that an issue is absent.</p>
+<% if (!bundle.recommendation) { %>
+<p>No recommendation run has been generated for this analysis.</p>
+<% if (user.role !== 'viewer') { %><form method="post" data-once action="/analyses/<%= analysis.id %>/recommendations"><input type="hidden" name="_csrf" value="<%= csrfToken %>"><button>Generate gaps and recommendation hypotheses</button></form><% } else { %><p>An Admin or Analyst can generate the evidence-backed rule audit.</p><% } %>
+<% } else if (bundle.recommendation.status !== 'completed') { %>
+<p>The latest recommendation run is <strong><%= bundle.recommendation.status %></strong>. No partial recommendations are shown.</p>
+<p><a href="/recommendations/<%= bundle.recommendation.id %>">Follow recommendation progress<%= user.role !== 'viewer' && bundle.recommendation.status === 'failed' ? ' or retry' : '' %></a>.</p>
+<% if (bundle.recommendation.last_error) { %><p role="alert"><%= bundle.recommendation.last_error %></p><% } %>
+<% } else { %>
+<p>Recommendation run: <a href="/recommendations/<%= bundle.recommendation.id %>"><%= bundle.recommendation.id %></a>; playbook: <%= bundle.recommendation.playbook.version %>; questionnaire version: <%= bundle.recommendation.questionnaire_version || 'Not supplied' %>.</p>
+<%- include('partials/recommendation-results', { run: bundle.recommendation }) %>
+<% } %>
+<% if (bundle.recommendationRuns.length > 1) { %><details><summary>Earlier recommendation runs</summary><ul><% for (const run of bundle.recommendationRuns) { %><li><a href="/recommendations/<%= run.id %>"><%= run.created_at.toISOString() %> — <%= run.status %></a></li><% } %></ul></details><% } %>
+<%- include('partials/footer') %>

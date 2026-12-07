@@ -1,0 +1,80 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: everwell
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: everwell
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U everwell -d everwell"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  migrate:
+    build: .
+    command: npm run db:setup
+    environment:
+      DATABASE_URL: postgres://everwell:${POSTGRES_PASSWORD}@db:5432/everwell
+      APP_DATABASE_PASSWORD: ${APP_DATABASE_PASSWORD:?Set APP_DATABASE_PASSWORD in .env}
+      WORKER_DATABASE_PASSWORD: ${WORKER_DATABASE_PASSWORD:?Set WORKER_DATABASE_PASSWORD in .env}
+    depends_on:
+      db:
+        condition: service_healthy
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment: &app_env
+      NODE_ENV: production
+      DATABASE_URL: postgres://everwell_app:${APP_DATABASE_PASSWORD}@db:5432/everwell
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in .env}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      LOW_SAMPLE_THRESHOLD: ${LOW_SAMPLE_THRESHOLD:-10}
+      CSV_MAX_FILE_BYTES: ${CSV_MAX_FILE_BYTES:-10485760}
+      CSV_MAX_ROWS: ${CSV_MAX_ROWS:-10000}
+      CSV_MAX_COLUMNS: ${CSV_MAX_COLUMNS:-100}
+      CSV_MAX_CELL_CHARS: ${CSV_MAX_CELL_CHARS:-10000}
+      GENERATION_BANDS_JSON: ${GENERATION_BANDS_JSON:-}
+      UPLOAD_DIR: /app/uploads
+      EMBEDDING_BATCH_SIZE: ${EMBEDDING_BATCH_SIZE:-32}
+      OPENAI_LLM_MODEL: ${OPENAI_LLM_MODEL:-gpt-5.4-mini}
+      OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+      CLASSIFICATION_BATCH_SIZE: ${CLASSIFICATION_BATCH_SIZE:-10}
+      CLUSTER_SIMILARITY_THRESHOLD: ${CLUSTER_SIMILARITY_THRESHOLD:-0.78}
+      MIN_CLUSTER_RESPONDENTS: ${MIN_CLUSTER_RESPONDENTS:-2}
+      MAX_THEMES: ${MAX_THEMES:-20}
+      OPENAI_TIMEOUT_MS: ${OPENAI_TIMEOUT_MS:-60000}
+      PLAYBOOK_PATH: /app/config/playbook.v1.json
+    volumes:
+      - uploads_data:/app/uploads
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+  worker:
+    build: .
+    command: npm run worker
+    environment:
+      <<: *app_env
+      DATABASE_URL: postgres://everwell_worker:${WORKER_DATABASE_PASSWORD}@db:5432/everwell
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+  seed:
+    profiles: [tools]
+    build: .
+    command: npm run db:seed
+    environment:
+      DATABASE_URL: postgres://everwell:${POSTGRES_PASSWORD}@db:5432/everwell
+      SEED_PASSWORD: ${SEED_PASSWORD:?Set SEED_PASSWORD in .env}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+volumes:
+  postgres_data:
+  uploads_data:
