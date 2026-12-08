@@ -9,16 +9,29 @@ import { runAnalysis } from '../src/analysis/engine.js';
 import { createOpenAIProvider } from '../src/analysis/provider.js';
 import { evaluateAnalysis } from '../src/analysis/evaluation.js';
 import { hash } from '../src/analysis/util.js';
+import { runLiveLocal, scoreSavedLocal, evaluationTimeBudget } from './lib/live-local-evaluation.js';
 
 async function main() {
 const args = process.argv.slice(2);
+if (analysisConfig().provider === 'ollama' && (args.includes('--live') || args.includes('--score'))) {
+  if (args.includes('--deterministic') || (args.includes('--live') && args.includes('--score'))) throw new Error('Choose one evaluation mode');
+  if (args.includes('--score')) {
+    const scored = await scoreSavedLocal(analysisConfig()); console.log(JSON.stringify(scored, null, 2)); return;
+  }
+  const run = await runLiveLocal(analysisConfig(), { fresh: args.includes('--fresh'), maxSeconds: evaluationTimeBudget(args) });
+  console.log(JSON.stringify({ status: run.status, files: run.paths }, null, 2));
+  if (run.status.status !== 'completed') process.exitCode=1;
+  return;
+}
 await mkdir('evaluation', { recursive: true });
 await mkdir('tmp', { recursive: true });
 if (args.includes('--live') || args.includes('--deterministic')) {
   const deterministic = args.includes('--deterministic');
   if (args.includes('--live') && deterministic) throw new Error('Choose either --live or --deterministic');
   if (!deterministic && !process.env.OPENAI_API_KEY) throw new Error('Set OPENAI_API_KEY privately in .env before the live evaluation');
-  const config = analysisConfig();
+  // The explicit fixture benchmark keeps its original 1536-dimensional baseline
+  // even when the user's normal runtime is configured for local Ollama.
+  const config = deterministic ? analysisConfig({ ...process.env, LLM_PROVIDER: 'openai', EMBEDDING_DIMENSIONS: '1536' }) : analysisConfig();
   const settings = { ...ingestionConfig({}), referenceYear: 2026 };
   const validated = validateDataset(readCsv(await readFile('examples/synthetic-survey.csv'), settings), { respondent_id: 'respondent_id', birth_year: 'birth_year', region: 'region', rating: 'rating', likes: 'likes', dislikes: 'dislikes', text: 'text' }, settings);
   if (!validated.report.valid) throw new Error('Synthetic CSV validation failed');
@@ -76,7 +89,7 @@ if (args.includes('--live') || args.includes('--deterministic')) {
 await main().catch(async error => {
   const message = error.status ? error.message : 'Evaluation could not complete; check configuration and input files.';
   console.error(message);
-  if (process.argv.includes('--live')) {
+  if (process.argv.includes('--live') && process.env.LLM_PROVIDER !== 'ollama') {
     await mkdir('evaluation', { recursive: true });
     await writeFile('evaluation/phase3-live-status.json', JSON.stringify({ status: 'blocked', attemptedAt: new Date().toISOString(), provider: 'openai', models: { llm: 'gpt-5.4-mini', embeddings: 'text-embedding-3-small' }, reason: message, perThemePrecisionRecall: null, note: 'No mock-provider result is substituted for live quality.' }, null, 2) + '\n');
   }

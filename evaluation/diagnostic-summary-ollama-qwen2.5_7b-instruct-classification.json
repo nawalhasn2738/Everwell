@@ -1,0 +1,980 @@
+{
+  "mode": "DIAGNOSTICS-NOT-BENCHMARKS",
+  "generatedAt": "2026-12-08T17:08:11.707Z",
+  "records": [
+    {
+      "mode": "live-local-private-diagnostic-NOT-BENCHMARK",
+      "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+      "startedAt": "2026-12-08T11:41:45.955Z",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v2-labels",
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 10,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "hardware": {
+        "platform": "win32",
+        "release": "10.0.26300",
+        "architecture": "x64",
+        "logicalCpus": 8,
+        "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+        "memoryBytes": 17046265856,
+        "nodeVersion": "v24.14.0",
+        "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+      },
+      "metadata": {
+        "ollamaVersion": "0.40.21",
+        "models": [
+          {
+            "configuredName": "qwen2.5:7b-instruct",
+            "installedName": "qwen2.5:7b-instruct",
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "sizeBytes": 4683087332,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 32768,
+              "embedding_length": 3584,
+              "runner": "ggml"
+            }
+          },
+          {
+            "configuredName": "nomic-embed-text",
+            "installedName": "nomic-embed-text:latest",
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "sizeBytes": 274302450,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "nomic-bert",
+              "families": [
+                "nomic-bert"
+              ],
+              "parameter_size": "137M",
+              "quantization_level": "F16",
+              "context_length": 2048,
+              "embedding_length": 768,
+              "runner": "ggml"
+            }
+          }
+        ]
+      },
+      "promptVersion": "everwell-analysis-v2-labels",
+      "testedBatchSize": 10,
+      "originalBatchIds": [
+        "r-001",
+        "r-002",
+        "r-003",
+        "r-004",
+        "r-005",
+        "r-006",
+        "r-007",
+        "r-008",
+        "r-009",
+        "r-010"
+      ],
+      "change": "Original classification prompt; longer diagnostic timeout",
+      "outcome": "Rejected",
+      "rejections": [
+        "Invalid model output: response coverage mismatch"
+      ],
+      "elapsedSeconds": 129.8960518,
+      "requestCounts": {
+        "total": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 1
+        }
+      },
+      "submittedIds": [
+        "r-001",
+        "r-002",
+        "r-003",
+        "r-004",
+        "r-005",
+        "r-006",
+        "r-007",
+        "r-008",
+        "r-009",
+        "r-010"
+      ],
+      "returnedIds": [
+        "r-002",
+        "r-008"
+      ]
+    },
+    {
+      "mode": "live-local-private-diagnostic-NOT-BENCHMARK",
+      "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+      "startedAt": "2026-12-08T11:46:31.704Z",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v3-classification",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v1",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "hardware": {
+        "platform": "win32",
+        "release": "10.0.26300",
+        "architecture": "x64",
+        "logicalCpus": 8,
+        "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+        "memoryBytes": 17046265856,
+        "nodeVersion": "v24.14.0",
+        "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+      },
+      "metadata": {
+        "ollamaVersion": "0.40.21",
+        "models": [
+          {
+            "configuredName": "qwen2.5:7b-instruct",
+            "installedName": "qwen2.5:7b-instruct",
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "sizeBytes": 4683087332,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 32768,
+              "embedding_length": 3584,
+              "runner": "ggml"
+            }
+          },
+          {
+            "configuredName": "nomic-embed-text",
+            "installedName": "nomic-embed-text:latest",
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "sizeBytes": 274302450,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "nomic-bert",
+              "families": [
+                "nomic-bert"
+              ],
+              "parameter_size": "137M",
+              "quantization_level": "F16",
+              "context_length": 2048,
+              "embedding_length": 768,
+              "runner": "ggml"
+            }
+          }
+        ]
+      },
+      "promptVersion": "everwell-analysis-v3-classification",
+      "testedBatchSize": 5,
+      "originalBatchIds": [
+        "r-001",
+        "r-002",
+        "r-003",
+        "r-004",
+        "r-005"
+      ],
+      "change": "ID-constrained request schema, per-ID checklist, no-deduplication instruction and bounded feedback",
+      "outcome": "Diagnostic batch passed unchanged coverage/evidence guards",
+      "rejections": [],
+      "elapsedSeconds": 156.24054710000001,
+      "requestCounts": {
+        "total": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 1
+        }
+      },
+      "submittedIds": [
+        "r-001",
+        "r-002",
+        "r-003",
+        "r-004",
+        "r-005"
+      ],
+      "returnedIds": [
+        "r-001",
+        "r-002",
+        "r-003",
+        "r-004",
+        "r-005"
+      ]
+    },
+    {
+      "mode": "live-local-private-diagnostic-NOT-BENCHMARK",
+      "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+      "startedAt": "2026-12-08T11:49:55.882Z",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v3-classification",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v1",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 3,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "hardware": {
+        "platform": "win32",
+        "release": "10.0.26300",
+        "architecture": "x64",
+        "logicalCpus": 8,
+        "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+        "memoryBytes": 17046265856,
+        "nodeVersion": "v24.14.0",
+        "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+      },
+      "metadata": {
+        "ollamaVersion": "0.40.21",
+        "models": [
+          {
+            "configuredName": "qwen2.5:7b-instruct",
+            "installedName": "qwen2.5:7b-instruct",
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "sizeBytes": 4683087332,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 32768,
+              "embedding_length": 3584,
+              "runner": "ggml"
+            }
+          },
+          {
+            "configuredName": "nomic-embed-text",
+            "installedName": "nomic-embed-text:latest",
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "sizeBytes": 274302450,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "nomic-bert",
+              "families": [
+                "nomic-bert"
+              ],
+              "parameter_size": "137M",
+              "quantization_level": "F16",
+              "context_length": 2048,
+              "embedding_length": 768,
+              "runner": "ggml"
+            }
+          }
+        ]
+      },
+      "promptVersion": "everwell-analysis-v3-classification",
+      "testedBatchSize": 3,
+      "originalBatchIds": [
+        "r-001",
+        "r-002",
+        "r-003"
+      ],
+      "change": "ID-constrained request schema, per-ID checklist, no-deduplication instruction and bounded feedback",
+      "outcome": "Diagnostic batch passed unchanged coverage/evidence guards",
+      "rejections": [],
+      "elapsedSeconds": 103.2673026,
+      "requestCounts": {
+        "total": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 1
+        }
+      },
+      "submittedIds": [
+        "r-001",
+        "r-002",
+        "r-003"
+      ],
+      "returnedIds": [
+        "r-001",
+        "r-002",
+        "r-003"
+      ]
+    },
+    {
+      "mode": "live-local-private-diagnostic-NOT-BENCHMARK",
+      "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+      "startedAt": "2026-12-08T13:17:29.935Z",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v3-classification",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v1",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "hardware": {
+        "platform": "win32",
+        "release": "10.0.26300",
+        "architecture": "x64",
+        "logicalCpus": 8,
+        "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+        "memoryBytes": 17046265856,
+        "nodeVersion": "v24.14.0",
+        "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+      },
+      "metadata": {
+        "ollamaVersion": "0.40.21",
+        "models": [
+          {
+            "configuredName": "qwen2.5:7b-instruct",
+            "installedName": "qwen2.5:7b-instruct",
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "sizeBytes": 4683087332,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 32768,
+              "embedding_length": 3584,
+              "runner": "ggml"
+            }
+          },
+          {
+            "configuredName": "nomic-embed-text",
+            "installedName": "nomic-embed-text:latest",
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "sizeBytes": 274302450,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "nomic-bert",
+              "families": [
+                "nomic-bert"
+              ],
+              "parameter_size": "137M",
+              "quantization_level": "F16",
+              "context_length": 2048,
+              "embedding_length": 768,
+              "runner": "ggml"
+            }
+          }
+        ]
+      },
+      "promptVersion": "everwell-analysis-v3-classification",
+      "testedBatchSize": 5,
+      "originalBatchIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "change": "ID-constrained request schema, per-ID checklist, no-deduplication instruction and bounded feedback",
+      "outcome": "Rejected",
+      "rejections": [
+        "Invalid model output: evidence is not an exact source substring",
+        "Invalid model output: evidence is not an exact source substring",
+        "Invalid model output: evidence is not an exact source substring"
+      ],
+      "elapsedSeconds": 532.9155625,
+      "requestCounts": {
+        "total": 5,
+        "succeeded": 5,
+        "failed": 0,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 3
+        }
+      },
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "returnedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ]
+    },
+    {
+      "mode": "live-local-private-diagnostic-NOT-BENCHMARK",
+      "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+      "startedAt": "2026-12-08T14:48:05.262Z",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v3-classification",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v1",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "hardware": {
+        "platform": "win32",
+        "release": "10.0.26300",
+        "architecture": "x64",
+        "logicalCpus": 8,
+        "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+        "memoryBytes": 17046265856,
+        "nodeVersion": "v24.14.0",
+        "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+      },
+      "metadata": {
+        "ollamaVersion": "0.40.21",
+        "models": [
+          {
+            "configuredName": "qwen2.5:7b-instruct",
+            "installedName": "qwen2.5:7b-instruct",
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "sizeBytes": 4683087332,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 32768,
+              "embedding_length": 3584,
+              "runner": "ggml"
+            }
+          },
+          {
+            "configuredName": "nomic-embed-text",
+            "installedName": "nomic-embed-text:latest",
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "sizeBytes": 274302450,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "nomic-bert",
+              "families": [
+                "nomic-bert"
+              ],
+              "parameter_size": "137M",
+              "quantization_level": "F16",
+              "context_length": 2048,
+              "embedding_length": 768,
+              "runner": "ggml"
+            }
+          }
+        ]
+      },
+      "promptVersion": "everwell-classification-owner-v4-diagnostic",
+      "testedBatchSize": 5,
+      "originalBatchIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "change": "Same-ID quote ownership, original fields and literal sarcasm instructions (diagnostic only)",
+      "outcome": "Diagnostic failed; no accepted output",
+      "rejections": [
+        "Ollama is unavailable or timed out; start Ollama locally and check OLLAMA_BASE_URL"
+      ],
+      "elapsedSeconds": 240.22173139999998,
+      "requestCounts": {
+        "total": 3,
+        "succeeded": 2,
+        "failed": 1,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 1
+        }
+      },
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "returnedIds": null
+    },
+    {
+      "mode": "live-local-private-diagnostic-NOT-BENCHMARK",
+      "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+      "startedAt": "2026-12-08T14:52:58.903Z",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v3-classification",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v1",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "hardware": {
+        "platform": "win32",
+        "release": "10.0.26300",
+        "architecture": "x64",
+        "logicalCpus": 8,
+        "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+        "memoryBytes": 17046265856,
+        "nodeVersion": "v24.14.0",
+        "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+      },
+      "metadata": {
+        "ollamaVersion": "0.40.21",
+        "models": [
+          {
+            "configuredName": "qwen2.5:7b-instruct",
+            "installedName": "qwen2.5:7b-instruct",
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "sizeBytes": 4683087332,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M",
+              "context_length": 32768,
+              "embedding_length": 3584,
+              "runner": "ggml"
+            }
+          },
+          {
+            "configuredName": "nomic-embed-text",
+            "installedName": "nomic-embed-text:latest",
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "sizeBytes": 274302450,
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "nomic-bert",
+              "families": [
+                "nomic-bert"
+              ],
+              "parameter_size": "137M",
+              "quantization_level": "F16",
+              "context_length": 2048,
+              "embedding_length": 768,
+              "runner": "ggml"
+            }
+          }
+        ]
+      },
+      "promptVersion": "everwell-analysis-v3-classification",
+      "testedBatchSize": 3,
+      "originalBatchIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "change": "Explicit smaller subset of the failed batch (diagnostic only)",
+      "outcome": "Diagnostic batch passed unchanged coverage/evidence guards",
+      "rejections": [],
+      "elapsedSeconds": 110.28828379999999,
+      "requestCounts": {
+        "total": 3,
+        "succeeded": 3,
+        "failed": 0,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 1
+        }
+      },
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118"
+      ],
+      "returnedIds": [
+        "r-116",
+        "r-117",
+        "r-118"
+      ]
+    }
+  ],
+  "liveExecutions": [
+    {
+      "file": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T150653600Z-status.json",
+      "mode": "LIVE-EXECUTION-ACCOUNTING-NOT-QUALITY-SCORES",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v3-classification",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v2-split",
+        "classificationConfigVersion": "classification-config-v2-split",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "startedAt": "2026-12-08T15:06:53.600Z",
+      "status": "completed",
+      "stage": "verified",
+      "elapsedSeconds": 7040.1602426,
+      "requestCounts": {
+        "total": 52,
+        "succeeded": 52,
+        "failed": 0,
+        "byEndpoint": {
+          "/api/version": 1,
+          "/api/tags": 1,
+          "/api/chat": 49,
+          "/api/ps": 1
+        }
+      },
+      "recoveredBySplitting": 3,
+      "legacyReplayedRespondents": 113,
+      "splitEvents": [
+        {
+          "type": "split",
+          "batchIds": [
+            "r-116",
+            "r-117",
+            "r-118",
+            "r-119",
+            "r-120"
+          ],
+          "depth": 0,
+          "reason": "Classification validation failed after three attempts: Invalid model output: evidence is not an exact source substring; no partial results published",
+          "subBatches": [
+            [
+              "r-116",
+              "r-117",
+              "r-118"
+            ],
+            [
+              "r-119",
+              "r-120"
+            ]
+          ],
+          "outcome": "in-progress",
+          "at": "2026-12-08T15:15:57.602Z"
+        },
+        {
+          "type": "split",
+          "batchIds": [
+            "r-116",
+            "r-117",
+            "r-118",
+            "r-119",
+            "r-120"
+          ],
+          "depth": 0,
+          "reason": "Classification validation failed after three attempts: Invalid model output: evidence is not an exact source substring; no partial results published",
+          "subBatches": [
+            [
+              "r-116",
+              "r-117",
+              "r-118"
+            ],
+            [
+              "r-119",
+              "r-120"
+            ]
+          ],
+          "outcome": "recovered",
+          "at": "2026-12-08T15:19:21.513Z"
+        },
+        {
+          "type": "split",
+          "batchIds": [
+            "r-146",
+            "r-147",
+            "r-148",
+            "r-149",
+            "r-150"
+          ],
+          "depth": 0,
+          "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+          "subBatches": [
+            [
+              "r-146",
+              "r-147",
+              "r-148"
+            ],
+            [
+              "r-149",
+              "r-150"
+            ]
+          ],
+          "outcome": "in-progress",
+          "at": "2026-12-08T15:39:54.966Z"
+        },
+        {
+          "type": "split",
+          "batchIds": [
+            "r-146",
+            "r-147",
+            "r-148"
+          ],
+          "depth": 1,
+          "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+          "subBatches": [
+            [
+              "r-146",
+              "r-147"
+            ],
+            [
+              "r-148"
+            ]
+          ],
+          "outcome": "in-progress",
+          "at": "2026-12-08T15:45:27.868Z"
+        },
+        {
+          "type": "split",
+          "batchIds": [
+            "r-146",
+            "r-147",
+            "r-148"
+          ],
+          "depth": 1,
+          "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+          "subBatches": [
+            [
+              "r-146",
+              "r-147"
+            ],
+            [
+              "r-148"
+            ]
+          ],
+          "outcome": "recovered",
+          "at": "2026-12-08T15:48:21.311Z"
+        },
+        {
+          "type": "split",
+          "batchIds": [
+            "r-146",
+            "r-147",
+            "r-148",
+            "r-149",
+            "r-150"
+          ],
+          "depth": 0,
+          "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+          "subBatches": [
+            [
+              "r-146",
+              "r-147",
+              "r-148"
+            ],
+            [
+              "r-149",
+              "r-150"
+            ]
+          ],
+          "outcome": "recovered",
+          "at": "2026-12-08T15:49:49.706Z"
+        }
+      ],
+      "actualProcessedResponses": 300
+    }
+  ],
+  "qualityMetrics": null
+}

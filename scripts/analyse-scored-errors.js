@@ -1,0 +1,17 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {sourceDataset,artifactPrefix} from './lib/live-local-evaluation.js';
+import {buildUnits} from '../src/analysis/units.js';
+import {discoverClusters} from '../src/analysis/clustering.js';
+import {hash,normalize} from '../src/analysis/util.js';
+import {explainScoredErrors} from './lib/scored-errors.js';
+const j=async p=>JSON.parse(await readFile(p,'utf8'));
+const l=await j('evaluation/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-latest.json'),o=await j('evaluation/'+l.files.analysis),s=await j('evaluation/'+l.files.status),m=await j('evaluation/'+l.files.metrics),a=await j('evaluation/'+l.files['alignment.template'].replace('-alignment.template.json','-alignment.json')),d=await sourceDataset();
+if(a.reviewed!==true||a.analysisHash!==hash(o.result)||m.analysisHash!==a.analysisHash||m.sourceHash!==d.sourceHash)throw Error('Exact scored analysis and confirmed alignment required');
+const current=await j(`tmp/${artifactPrefix(o.config)}-${hash({config:o.config,sourceHash:o.sourceHash})}-cache.json`),legacy=s.legacyCache?await j(s.legacyCache.file):{embeddings:{}};
+const embeddings={...legacy.embeddings,...current.embeddings};
+const units=buildUnits(d.responses,o.config).units.map(u=>({...u,vector:normalize(embeddings[hash({provider:o.config.provider,model:o.config.embeddingModel,dimensions:o.config.dimensions,digest:hash(u.text)})],o.config.dimensions)}));
+const clusters=(await discoverClusters(units,o.config)).clusters;
+const report=explainScoredErrors({metrics:m,result:o.result,clusters,sources:d.responses,mappings:a.mappings});
+report.generatedAt=new Date().toISOString();
+const file='evaluation/'+l.files.metrics.replace('-metrics.json','-error-analysis.json');await writeFile(file,JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({file,below80:report.below80Categories,losses:report.candidateAssignmentLosses.filter(t=>t.lost.length).map(t=>({id:t.themeId,ids:t.lost.map(r=>r.respondentId)})),sentimentPairs:report.sentimentPairs,sentimentErrorsWithSupportCandidate:report.sentimentErrorsWithSupportCandidate},null,2));

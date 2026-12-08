@@ -1,5 +1,12 @@
 import { analysisError, normalize } from './util.js';
 import { untrustedPrompt } from '../security/prompts.js';
+import { createOllamaProvider } from './ollama.js';
+
+export function createAnalysisProvider(config, options) {
+  if (config.provider === 'ollama') return createOllamaProvider(config, options);
+  if (config.provider === undefined || config.provider === 'openai') return createOpenAIProvider(config, options);
+  throw analysisError('Unsupported analysis provider; configure openai or ollama', { status: 503 });
+}
 
 export function createOpenAIProvider(config, { apiKey = process.env.OPENAI_API_KEY, fetchImpl = fetch } = {}) {
   async function request(path, body) {

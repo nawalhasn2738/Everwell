@@ -1,0 +1,11 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {convertPublicReviews} from './lib/public-review-import.js';
+const args=process.argv.slice(2),option=name=>args.find(a=>a.startsWith(`--${name}=`))?.slice(name.length+3);
+const input=option('input'),output=option('output');
+if(!input||!output||!option('text'))throw Error('Usage: node scripts/import-public-reviews.js --input=reviews.csv --output=examples/public-import.csv --text=review_text [--id=review_id] [--limit=1000]');
+if(resolve(input)===resolve(output)||resolve(input)===resolve(`${output}.import.json`))throw Error('Output must not overwrite the source CSV');
+const result=convertPublicReviews(await readFile(input),{textColumn:option('text'),idColumn:option('id'),limit:option('limit')===undefined?1000:Number(option('limit'))});
+await writeFile(output,result.csv,{flag:'wx'});
+await writeFile(`${output}.import.json`,JSON.stringify(result.report,null,2)+'\n',{flag:'wx'});
+console.log(JSON.stringify({output,report:`${output}.import.json`,...result.report},null,2));

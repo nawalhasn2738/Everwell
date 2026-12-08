@@ -25,7 +25,7 @@ test('database integration: migrations, RLS, persistent sessions and queue', asy
     await migrate(pool);
     await migrate(pool);
     await assert.rejects(assertRuntimeRole(pool), /must not be a superuser/);
-    assert.equal((await pool.query('SELECT count(*)::int AS count FROM schema_migrations')).rows[0].count, 6);
+    assert.equal((await pool.query('SELECT count(*)::int AS count FROM schema_migrations')).rows[0].count, 7);
     await provisionRoles(pool, { everwell_app: 'app-test-password-123456', everwell_worker: 'worker-test-password-123456' });
     await t.test('repeatable seed creates all three roles in two isolated companies', async () => {
       await seed(pool, 'Seed-password-for-testing');

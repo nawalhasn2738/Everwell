@@ -47,6 +47,7 @@ export function createAnalysisRepository(pool) {
 // No database transaction remains open during an external API request.
 export function createAnalysisJobRepository(pool, job) {
   let embeddingModel = 'text-embedding-3-small';
+  let embeddingDimensions = 1536, embeddingProvider = 'openai';
   const owned = fn => withTenant(pool, job.company_id, async db => {
     const { rows: [current] } = await db.query("SELECT id FROM jobs WHERE company_id=$1 AND id=$2 AND lock_token=$3 AND status='running' AND locked_at>now()-interval '5 minutes' FOR UPDATE", [job.company_id, job.id, job.lock_token]);
     if (!current) throw analysisError('Job lease lost');
@@ -60,6 +61,8 @@ export function createAnalysisJobRepository(pool, job) {
         const { rows: [analysis] } = await db.query('SELECT * FROM analyses WHERE company_id=$1 AND id=$2 AND job_id=$3 AND survey_id=$4', [job.company_id, id, job.id, job.survey_id]);
         if (!analysis) throw analysisError('Analysis/job linkage is invalid');
         embeddingModel = analysis.embedding_model;
+        embeddingDimensions = analysis.params.dimensions;
+        embeddingProvider = analysis.params.provider || 'openai';
         const { rows: [survey] } = await db.query('SELECT * FROM surveys WHERE company_id=$1 AND id=$2', [job.company_id, analysis.survey_id]);
         const { rows: responses } = await db.query('SELECT id,respondent_id,text,generation,region,raw_values FROM responses WHERE company_id=$1 AND survey_id=$2 ORDER BY source_row,id', [job.company_id, analysis.survey_id]);
         if (!survey || survey.status !== 'ready' || !survey.validation.valid || !responses.length || responses.length !== survey.statistics?.respondents) throw analysisError('Survey is no longer valid');
@@ -72,7 +75,7 @@ export function createAnalysisJobRepository(pool, job) {
         const row = (await db.query('SELECT embedding::text AS vector FROM embedding_cache WHERE company_id=$1 AND cache_key=$2', [job.company_id, key])).rows[0];
         return row ? JSON.parse(row.vector) : null;
       }),
-      putEmbedding: (key, vector) => owned(db => db.query('INSERT INTO embedding_cache(company_id,cache_key,model,dimensions,embedding) VALUES($1,$2,$3,$4,$5::vector) ON CONFLICT DO NOTHING', [job.company_id, key, embeddingModel, 1536, JSON.stringify(vector)])),
+      putEmbedding: (key, vector) => owned(db => db.query('INSERT INTO embedding_cache(company_id,cache_key,model,dimensions,embedding,provider) VALUES($1,$2,$3,$4,$5::vector,$6) ON CONFLICT DO NOTHING', [job.company_id, key, embeddingModel, embeddingDimensions, JSON.stringify(vector), embeddingProvider])),
       getLlm: key => owned(async db => (await db.query('SELECT value FROM llm_cache WHERE company_id=$1 AND cache_key=$2', [job.company_id, key])).rows[0]?.value || null),
       putLlm: (key, value) => owned(db => db.query('INSERT INTO llm_cache(company_id,cache_key,value) VALUES($1,$2,$3) ON CONFLICT(company_id,cache_key) DO UPDATE SET value=excluded.value', [job.company_id, key, value])),
     },

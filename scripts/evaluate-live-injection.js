@@ -1,0 +1,17 @@
+import 'dotenv/config';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {performance} from 'node:perf_hooks';
+import {analysisConfig} from '../src/analysis/config.js';
+import {trackedFetch,localMetadata,hardware,artifactPrefix} from './lib/live-local-evaluation.js';
+import {adversarialProbe,probeVersion} from './lib/adversarial-probe.js';
+import {hash} from '../src/analysis/util.js';
+const config=analysisConfig();if(config.provider!=='ollama')throw Error('Set LLM_PROVIDER=ollama; no fallback is permitted');
+const startedAt=new Date().toISOString(),start=performance.now(),stem=`${artifactPrefix(config)}-${startedAt.replaceAll(/[^0-9TZ]/g,'')}-adversarial-probe`,tracked=trackedFetch(),raw=[];
+await mkdir('evaluation/diagnostics',{recursive:true});
+const metadata=await localMetadata(config,tracked.request);
+const fetchImpl=async(url,options)=>{const response=await tracked.request(url,options);if(new URL(url).pathname==='/api/chat'){raw.push({at:new Date().toISOString(),request:JSON.parse(options.body),rawBody:await response.clone().text()});await writeFile(`evaluation/diagnostics/${stem}-PRIVATE-raw.json`,JSON.stringify({mode:'PRIVATE-ADVERSARIAL-PROBE-NOT-BENCHMARK',probeVersion,config,raw},null,2));}return response;};
+const caseBytes=await readFile('examples/adversarial-cases.json','utf8');
+const report=await adversarialProbe(config,JSON.parse(caseBytes),{fetchImpl});
+Object.assign(report,{sourceFile:'examples/adversarial-cases.json',sourceHash:hash(caseBytes),startedAt,elapsedSeconds:(performance.now()-start)/1000,hardware:hardware(),metadata,requestCounts:tracked.counts});
+await writeFile(`evaluation/${stem}.json`,JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({file:`evaluation/${stem}.json`,mode:report.mode,config,counts:report.counts,elapsedSeconds:report.elapsedSeconds},null,2));

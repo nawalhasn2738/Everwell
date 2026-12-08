@@ -1,10 +1,10 @@
 import { createAnalysisJobRepository } from '../repositories/analyses.js';
-import { createOpenAIProvider } from '../analysis/provider.js';
+import { createAnalysisProvider } from '../analysis/provider.js';
 import { runAnalysis } from '../analysis/engine.js';
 import { withTenant } from '../db.js';
 import { publicMessage } from '../security/errors.js';
 
-export async function processAnalysisJob(pool, job, { providerFactory = createOpenAIProvider } = {}) {
+export async function processAnalysisJob(pool, job, { providerFactory = createAnalysisProvider } = {}) {
   const client = await pool.connect();
   let locked = false;
   const key = `everwell-analysis:${job.id}`;

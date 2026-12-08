@@ -4,3 +4,4 @@ coverage/
 *.log
 uploads/
 tmp/
+evaluation/diagnostics/

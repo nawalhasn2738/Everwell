@@ -1,0 +1,1202 @@
+{
+  "status": "completed",
+  "mode": "live-local-model-evaluation",
+  "provider": "ollama",
+  "startedAt": "2026-12-08T15:06:53.600Z",
+  "config": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v2-split",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 5,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "hardware": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "logicalCpus": 8,
+    "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "memoryBytes": 17046265856,
+    "nodeVersion": "v24.14.0",
+    "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+  },
+  "requestCounts": {
+    "total": 52,
+    "succeeded": 52,
+    "failed": 0,
+    "byEndpoint": {
+      "/api/version": 1,
+      "/api/tags": 1,
+      "/api/chat": 49,
+      "/api/ps": 1
+    }
+  },
+  "maxSeconds": 14400,
+  "sampleSize": 300,
+  "actualProcessedResponses": 300,
+  "stage": "verified",
+  "attempts": 1,
+  "scoring": "scored",
+  "files": {
+    "analysis": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T150653600Z-analysis.json",
+    "status": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T150653600Z-status.json",
+    "alignment.template": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T150653600Z-alignment.template.json",
+    "alignment-review": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T150653600Z-alignment-review.md",
+    "metrics": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T150653600Z-metrics.json"
+  },
+  "splitEvents": [
+    {
+      "type": "split",
+      "batchIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "depth": 0,
+      "reason": "Classification validation failed after three attempts: Invalid model output: evidence is not an exact source substring; no partial results published",
+      "subBatches": [
+        [
+          "r-116",
+          "r-117",
+          "r-118"
+        ],
+        [
+          "r-119",
+          "r-120"
+        ]
+      ],
+      "outcome": "in-progress",
+      "at": "2026-12-08T15:15:57.602Z"
+    },
+    {
+      "type": "split",
+      "batchIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "depth": 0,
+      "reason": "Classification validation failed after three attempts: Invalid model output: evidence is not an exact source substring; no partial results published",
+      "subBatches": [
+        [
+          "r-116",
+          "r-117",
+          "r-118"
+        ],
+        [
+          "r-119",
+          "r-120"
+        ]
+      ],
+      "outcome": "recovered",
+      "at": "2026-12-08T15:19:21.513Z"
+    },
+    {
+      "type": "split",
+      "batchIds": [
+        "r-146",
+        "r-147",
+        "r-148",
+        "r-149",
+        "r-150"
+      ],
+      "depth": 0,
+      "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+      "subBatches": [
+        [
+          "r-146",
+          "r-147",
+          "r-148"
+        ],
+        [
+          "r-149",
+          "r-150"
+        ]
+      ],
+      "outcome": "in-progress",
+      "at": "2026-12-08T15:39:54.966Z"
+    },
+    {
+      "type": "split",
+      "batchIds": [
+        "r-146",
+        "r-147",
+        "r-148"
+      ],
+      "depth": 1,
+      "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+      "subBatches": [
+        [
+          "r-146",
+          "r-147"
+        ],
+        [
+          "r-148"
+        ]
+      ],
+      "outcome": "in-progress",
+      "at": "2026-12-08T15:45:27.868Z"
+    },
+    {
+      "type": "split",
+      "batchIds": [
+        "r-146",
+        "r-147",
+        "r-148"
+      ],
+      "depth": 1,
+      "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+      "subBatches": [
+        [
+          "r-146",
+          "r-147"
+        ],
+        [
+          "r-148"
+        ]
+      ],
+      "outcome": "recovered",
+      "at": "2026-12-08T15:48:21.311Z"
+    },
+    {
+      "type": "split",
+      "batchIds": [
+        "r-146",
+        "r-147",
+        "r-148",
+        "r-149",
+        "r-150"
+      ],
+      "depth": 0,
+      "reason": "Classification validation failed after three attempts: Invalid model output: theme was not a response candidate; no partial results published",
+      "subBatches": [
+        [
+          "r-146",
+          "r-147",
+          "r-148"
+        ],
+        [
+          "r-149",
+          "r-150"
+        ]
+      ],
+      "outcome": "recovered",
+      "at": "2026-12-08T15:49:49.706Z"
+    }
+  ],
+  "recoveredBySplitting": 3,
+  "legacyCacheReplays": [
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-001",
+        "r-002",
+        "r-003",
+        "r-004",
+        "r-005"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-006",
+        "r-007",
+        "r-008",
+        "r-009",
+        "r-010"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-011",
+        "r-012",
+        "r-013",
+        "r-014",
+        "r-015"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-016",
+        "r-017",
+        "r-018",
+        "r-019",
+        "r-020"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-021",
+        "r-022",
+        "r-023",
+        "r-024",
+        "r-025"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-026",
+        "r-027",
+        "r-028",
+        "r-029",
+        "r-030"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-031",
+        "r-032",
+        "r-033",
+        "r-034",
+        "r-035"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-036",
+        "r-037",
+        "r-038",
+        "r-039",
+        "r-040"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-041",
+        "r-043",
+        "r-044",
+        "r-045"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-046",
+        "r-047",
+        "r-048",
+        "r-049",
+        "r-050"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-051",
+        "r-052",
+        "r-053",
+        "r-054",
+        "r-055"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-056",
+        "r-057",
+        "r-058",
+        "r-059",
+        "r-060"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-061",
+        "r-062",
+        "r-063",
+        "r-064",
+        "r-065"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-066",
+        "r-067",
+        "r-068",
+        "r-069",
+        "r-070"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-071",
+        "r-072",
+        "r-073",
+        "r-074",
+        "r-075"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-076",
+        "r-077",
+        "r-078",
+        "r-079",
+        "r-080"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-081",
+        "r-082",
+        "r-084",
+        "r-085"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-086",
+        "r-087",
+        "r-088",
+        "r-089",
+        "r-090"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-091",
+        "r-092",
+        "r-093",
+        "r-094",
+        "r-095"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-096",
+        "r-097",
+        "r-098",
+        "r-099",
+        "r-100"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-101",
+        "r-102",
+        "r-103",
+        "r-104",
+        "r-105"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-106",
+        "r-107",
+        "r-108",
+        "r-109",
+        "r-110"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    },
+    {
+      "policy": "id-complete-v1",
+      "prompt": "everwell-analysis-v3-classification",
+      "submittedIds": [
+        "r-111",
+        "r-112",
+        "r-113",
+        "r-114",
+        "r-115"
+      ],
+      "outcome": "revalidated-legacy-cache",
+      "relabelled": false
+    }
+  ],
+  "elapsedSeconds": 7040.1602426,
+  "ollamaVersion": "0.40.21",
+  "models": [
+    {
+      "configuredName": "qwen2.5:7b-instruct",
+      "installedName": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "sizeBytes": 4683087332,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584,
+        "runner": "ggml"
+      }
+    },
+    {
+      "configuredName": "nomic-embed-text",
+      "installedName": "nomic-embed-text:latest",
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "sizeBytes": 274302450,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nomic-bert",
+        "families": [
+          "nomic-bert"
+        ],
+        "parameter_size": "137M",
+        "quantization_level": "F16",
+        "context_length": 2048,
+        "embedding_length": 768,
+        "runner": "ggml"
+      }
+    }
+  ],
+  "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+  "legacyCache": {
+    "file": "tmp\\live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-acb2f7241353bfa24120acff972b84fce1b6b38663bf47f060538612e47bd371-cache.json",
+    "policy": "id-complete-v1",
+    "readOnly": true,
+    "relabelled": false
+  },
+  "progress": 100,
+  "classificationAttempts": [
+    {
+      "attempt": 1,
+      "accepted": false,
+      "requestKey": "c743a574d967a95822da724f13097731dcbb0f74214908e9df41afa8d97ef730",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: evidence is not an exact source substring"
+    },
+    {
+      "attempt": 2,
+      "accepted": false,
+      "requestKey": "d3fcd793857880813737a5356bf0ff6097d74e67c4127e6544d3961741db5acd",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: evidence is not an exact source substring"
+    },
+    {
+      "attempt": 3,
+      "accepted": false,
+      "requestKey": "d3fcd793857880813737a5356bf0ff6097d74e67c4127e6544d3961741db5acd",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: evidence is not an exact source substring"
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "eca8ab9e6524166d2c7efc3ea9bb7798528c8620f8963b7ff62de3dbfd4e86e7",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "7ac5a2a905a184c08ebc8035dea7a3d323b02e7140121c31675dce35b9f67476",
+      "submittedIds": [
+        "r-119",
+        "r-120"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "076dd1eca5455cbd11e67d430e459beb4d5db441b650a5855f7ead840d16453c",
+      "submittedIds": [
+        "r-121",
+        "r-122",
+        "r-123",
+        "r-125"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "c3d6fda9360fac84b065f06cf3395ba34fa8744d5b2116e1c3afd3a6af5b5f14",
+      "submittedIds": [
+        "r-126",
+        "r-127",
+        "r-128",
+        "r-129",
+        "r-130"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "f5c44adbfc736abc3518abfc10e4b4dfdd3b573d640783b5aae5d4ac0da303b8",
+      "submittedIds": [
+        "r-131",
+        "r-132",
+        "r-133",
+        "r-134",
+        "r-135"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "880f06a8a06daef75cee3e9d6da57f0117344327b212320cb5627c84beaa40b8",
+      "submittedIds": [
+        "r-136",
+        "r-137",
+        "r-138",
+        "r-139",
+        "r-140"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "4a6c21f9140abf772e430a81b3eab265e5ff7488561a39920618931286c07a76",
+      "submittedIds": [
+        "r-141",
+        "r-142",
+        "r-143",
+        "r-144",
+        "r-145"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": false,
+      "requestKey": "f92a315ec42ae0a8dc75ab265e0001bbb40dfb9d743115abcd25154c8ef3047a",
+      "submittedIds": [
+        "r-146",
+        "r-147",
+        "r-148",
+        "r-149",
+        "r-150"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: theme was not a response candidate"
+    },
+    {
+      "attempt": 2,
+      "accepted": false,
+      "requestKey": "1ec20bc826e836fd31b0713e54ae644202bcd5709d11de718a0ce473d4f5768d",
+      "submittedIds": [
+        "r-146",
+        "r-147",
+        "r-148",
+        "r-149",
+        "r-150"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: theme was not a response candidate"
+    },
+    {
+      "attempt": 3,
+      "accepted": false,
+      "requestKey": "1ec20bc826e836fd31b0713e54ae644202bcd5709d11de718a0ce473d4f5768d",
+      "submittedIds": [
+        "r-146",
+        "r-147",
+        "r-148",
+        "r-149",
+        "r-150"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: theme was not a response candidate"
+    },
+    {
+      "attempt": 1,
+      "accepted": false,
+      "requestKey": "d591f7147bca57478dea370447bd6082e67b0c966eea6ac2ce9b478c4cd6103c",
+      "submittedIds": [
+        "r-146",
+        "r-147",
+        "r-148"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: theme was not a response candidate"
+    },
+    {
+      "attempt": 2,
+      "accepted": false,
+      "requestKey": "872f7114b1fc744cc335a16505f9db801bd08378c7be36354f4f43bfe6cc7131",
+      "submittedIds": [
+        "r-146",
+        "r-147",
+        "r-148"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: theme was not a response candidate"
+    },
+    {
+      "attempt": 3,
+      "accepted": false,
+      "requestKey": "872f7114b1fc744cc335a16505f9db801bd08378c7be36354f4f43bfe6cc7131",
+      "submittedIds": [
+        "r-146",
+        "r-147",
+        "r-148"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: theme was not a response candidate"
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "bd3cd2173b32c41654d3e97aa97292c623bfcaeb7904a6c55ba75418a53ecfa2",
+      "submittedIds": [
+        "r-146",
+        "r-147"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "164fe04d80addf4e1e2480aa6a487b126a41cdb83842feb0866e6927e3b4d5c6",
+      "submittedIds": [
+        "r-148"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "a252053f7348b5eee3e76273350141e2b272535e2d220d0efc18fea55708b120",
+      "submittedIds": [
+        "r-149",
+        "r-150"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "ca999dc327db80311047a46821b864f19825cc1b3ce9bc4faec78a9a50b74aac",
+      "submittedIds": [
+        "r-151",
+        "r-152",
+        "r-153",
+        "r-154",
+        "r-155"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "3b0233d3637ac5ef47c2c9d869e011938bb599e2486f510ad2a3ad279a9528b6",
+      "submittedIds": [
+        "r-156",
+        "r-157",
+        "r-158",
+        "r-159",
+        "r-160"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "b6607ee63260ff476060ffadf4bf0526a723f0131ccd2ff510e7471d654cc5ea",
+      "submittedIds": [
+        "r-161",
+        "r-162",
+        "r-163",
+        "r-164"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "e66d5a70e3ebef9891b2943d118aa716dbe73c8011b6e62e7c29139a3104f649",
+      "submittedIds": [
+        "r-166",
+        "r-167",
+        "r-168",
+        "r-169",
+        "r-170"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "5ec57414f413da629b43dd7247a3d619fbf3de79d97c42acbe46382347301082",
+      "submittedIds": [
+        "r-171",
+        "r-172",
+        "r-173",
+        "r-174",
+        "r-175"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "c8166176339ebfc7a1ff2b2ac94becb5f0293a2a25ad2566e29221174e8f54d2",
+      "submittedIds": [
+        "r-176",
+        "r-177",
+        "r-178",
+        "r-179",
+        "r-180"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "864c3762e300999c26e0e199ebc86c6949e7a45d52a8835500e13d4ec8e5d876",
+      "submittedIds": [
+        "r-181",
+        "r-182",
+        "r-183",
+        "r-184",
+        "r-185"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "3a7a3bb0586d95699f9e9e03bf3f13e06d7fe2b2b86ee9fe6c9f07d1de3a5603",
+      "submittedIds": [
+        "r-186",
+        "r-187",
+        "r-188",
+        "r-189",
+        "r-190"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "8bc161e5bcf4aa1fac14bc27d29f742a12791251a5e03ade18b5a3b7221ce489",
+      "submittedIds": [
+        "r-191",
+        "r-192",
+        "r-193",
+        "r-194",
+        "r-195"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "efbb431656cab2aaee53cbe131cde1e89a49840525c06b6b427a19029ce77d35",
+      "submittedIds": [
+        "r-196",
+        "r-197",
+        "r-198",
+        "r-199",
+        "r-200"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "e3d38f189775828e4ef5c07314e9fbf3f06a0f5772e3ce5766fabe8c24321799",
+      "submittedIds": [
+        "r-201",
+        "r-202",
+        "r-203",
+        "r-204",
+        "r-205"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "3c0ef4c353857bbeaccf3b283b8ef2e3293c7eebe762dc1018ec2fb23e154cc5",
+      "submittedIds": [
+        "r-207",
+        "r-208",
+        "r-209",
+        "r-210"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "a76acdd61aa8c995f27ca73e968e30ca8ca9ca1b9f745eee5c8a8353c7fe8c5b",
+      "submittedIds": [
+        "r-211",
+        "r-212",
+        "r-213",
+        "r-214",
+        "r-215"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "691c8fd4ca3c42940e8376ff32d5307f126e7cd13e0b5418f5ed2af24baad218",
+      "submittedIds": [
+        "r-216",
+        "r-217",
+        "r-218",
+        "r-219",
+        "r-220"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "df009941fbe7708dc0a4b4450072a88a88dd76edfb4c6ac1ea9c31b2fe346e5c",
+      "submittedIds": [
+        "r-221",
+        "r-222",
+        "r-223",
+        "r-224",
+        "r-225"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "a7729a2be3dbe1359b46a38e407c51ec8b3527446ee341104ec237bcf89ddb8c",
+      "submittedIds": [
+        "r-226",
+        "r-227",
+        "r-228",
+        "r-229",
+        "r-230"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "e665d593e2c3325d34c9acd4080e8d584766bd969c3aec1f2411c981f69a8aa5",
+      "submittedIds": [
+        "r-231",
+        "r-232",
+        "r-233",
+        "r-234",
+        "r-235"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "03409d012c693d6cf43c147e273db37df8bd6108ad0437341c61f4a134177f52",
+      "submittedIds": [
+        "r-236",
+        "r-237",
+        "r-238",
+        "r-239",
+        "r-240"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "2dc94806bd331b20afb4e1d2c9407df3135c8482aa246b443635d469fe17898c",
+      "submittedIds": [
+        "r-241",
+        "r-242",
+        "r-243",
+        "r-244",
+        "r-245"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "33002909dc5c11a3580492e137eb129c28f5c7d83b282c85987d8035a0c88c5c",
+      "submittedIds": [
+        "r-246",
+        "r-248",
+        "r-249",
+        "r-250"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "5aa0e773b78dd05aa11038c5bce4b5cc19ac8bb42efdc86a9004ca509a04e287",
+      "submittedIds": [
+        "r-251",
+        "r-252",
+        "r-253",
+        "r-254",
+        "r-255"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "23254339677dc5f17ca492919f445136dfd8eb59f47fda402c1a116325c8d643",
+      "submittedIds": [
+        "r-256",
+        "r-257",
+        "r-258",
+        "r-259",
+        "r-260"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "4f02a71e3333e8b0fe1912b86f261e67f2904edfaffde798ad3c4e490bba04e5",
+      "submittedIds": [
+        "r-261",
+        "r-262",
+        "r-263",
+        "r-264",
+        "r-265"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "956a734648a170bfef25a5c3c053676521082e0294fbbe46ed02a6664ba73215",
+      "submittedIds": [
+        "r-266",
+        "r-267",
+        "r-268",
+        "r-269",
+        "r-270"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "c792f561f4ae25bb276be419fdbc60581b915d32d555b9c278f49fecdb0de903",
+      "submittedIds": [
+        "r-271",
+        "r-272",
+        "r-273",
+        "r-274",
+        "r-275"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "09bef96bb9ba095edcf227946c100d2931e0d0fc1f2e62c08b4124c6c30566f4",
+      "submittedIds": [
+        "r-276",
+        "r-277",
+        "r-278",
+        "r-279",
+        "r-280"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "cff6934f762ca5fe64617b8df3f84b8a0d9a0dda06d7853a3ab3727bdf9ccac2",
+      "submittedIds": [
+        "r-281",
+        "r-282",
+        "r-283",
+        "r-284",
+        "r-285"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "129a65a748a7503b9e883781bc2b5311d0bc48211f425fae9513bd482ce2fc97",
+      "submittedIds": [
+        "r-286",
+        "r-287",
+        "r-289",
+        "r-290"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "67b7702569affd15c4759a1c14f046b165d3e75685f3027bb8bc71d70d43ed3c",
+      "submittedIds": [
+        "r-291",
+        "r-292",
+        "r-293",
+        "r-294",
+        "r-295"
+      ]
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "requestKey": "ef64783b4aa30f3ffa4871d41cf93a7a74b37d8902cd998500f5ad415a3bc508",
+      "submittedIds": [
+        "r-296",
+        "r-297",
+        "r-298",
+        "r-299",
+        "r-300"
+      ]
+    }
+  ],
+  "verification": {
+    "version": "verification-v1",
+    "numericalChecks": 256,
+    "numericalPassRate": 1,
+    "quotesChecked": 365,
+    "quotePassRate": 1
+  },
+  "retainedThemes": 6,
+  "discoveredCandidateClusters": 7,
+  "discoveryDiagnostics": {
+    "skippedResponses": 7,
+    "truncatedResponses": 0,
+    "overflowUnits": 0,
+    "discardedClusters": 0,
+    "unitCount": 348,
+    "uniqueEmbeddingInputs": 9,
+    "discoveredClusters": 7,
+    "keptLabels": 6,
+    "embeddingCacheHits": 9,
+    "llmCacheHits": 24,
+    "labelAttempts": 0,
+    "suppressedThemes": 0
+  },
+  "loadedModels": [
+    {
+      "name": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "size": 5470494392,
+      "sizeVram": 0,
+      "contextLength": 8192
+    }
+  ],
+  "scoredAt": "2026-12-08T17:12:26.626Z"
+}

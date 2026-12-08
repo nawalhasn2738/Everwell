@@ -66,7 +66,7 @@ test('Phase 3 database, queue and HTTP integration', async t => {
       analysisId = first.headers.location.split('/')[2];
       await agent.post('/analyses').type('form').send({ _csrf: csrf, survey_id: surveyId }).expect(302).expect('Location', first.headers.location);
       const analysis = await analyses.find(companyA, analysisId);
-      assert.equal(analysis.model, 'gpt-5.4-mini'); assert.equal(analysis.prompt_version, 'everwell-analysis-v1');
+      assert.equal(analysis.model, 'gpt-5.4-mini'); assert.equal(analysis.prompt_version, 'everwell-analysis-v3-classification');
       assert.equal(analysis.questionnaire_version, 1); assert.equal(analysis.questionnaire.goal, 'Improve usability and service');
       assert.equal((await withTenant(pool, companyA, db => db.query("SELECT * FROM jobs WHERE company_id=$1 AND type='survey_analysis'", [companyA]))).rowCount, 1);
     });

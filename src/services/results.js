@@ -21,7 +21,7 @@ export function filterVerbatims(bundle, query) {
     filters: { theme, segment, sentiment, response }, generations };
 }
 
-const parameterKeys = ['algorithm','dimensions','similarityThreshold','minClusterRespondents','maxThemes','maxUnitsPerResponse','maxUnitChars','maxResponseChars','embeddingBatchSize','classificationBatchSize','verificationVersion','securityVersion'];
+const parameterKeys = ['provider','providerProtocolVersion','ollamaOptions','labelPromptVersion','labelPolicyVersion','labelMaxAttempts','classificationPolicyVersion','classificationMaxAttempts','algorithm','dimensions','similarityThreshold','minClusterRespondents','maxThemes','maxUnitsPerResponse','maxUnitChars','maxResponseChars','embeddingBatchSize','classificationBatchSize','maxDiscoveryClusters','sampleUnitsPerCluster','requestTimeoutMs','verificationVersion','securityVersion'];
 export function exportBundle(bundle) {
   const { analysis, result, recommendation } = bundle;
   return {

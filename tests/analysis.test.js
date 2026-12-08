@@ -45,7 +45,7 @@ test('singleton and irrelevant clusters can be omitted without inventing replace
   assert.equal(result.clusters.length, 0);
   const provider = testProvider();
   provider.json = async (purpose, schema, instructions, data) => purpose === 'labels'
-    ? { themes: data.clusters.map(c => ({ id: c.id, label: 'Junk', description: 'No supported topic', keep: false })) }
+    ? { themes: data.clusters.map(c => ({ id: c.id, label: 'Excluded content', description: 'Non-survey content.', keep: false })) }
     : { responses: data.responses.map(r => ({ id: r.id, relevant: false, sentiment: 'neutral', mixed: false, themes: [] })) };
   const analysis = await runAnalysis({ survey: { settings }, responses, questionnaire: {}, config, provider, cache: memoryCache() });
   assert.equal(analysis.themes.length, 0);

@@ -1,0 +1,162 @@
+{
+  "mode": "FAILED-LIVE-LOCAL-EXECUTION-NOT-BENCHMARK-QUALITY",
+  "generatedAt": "2026-12-08T13:15:05.790Z",
+  "status": "blocked",
+  "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+  "config": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v1",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 5,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "models": [
+    {
+      "configuredName": "qwen2.5:7b-instruct",
+      "installedName": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "sizeBytes": 4683087332,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584,
+        "runner": "ggml"
+      }
+    },
+    {
+      "configuredName": "nomic-embed-text",
+      "installedName": "nomic-embed-text:latest",
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "sizeBytes": 274302450,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nomic-bert",
+        "families": [
+          "nomic-bert"
+        ],
+        "parameter_size": "137M",
+        "quantization_level": "F16",
+        "context_length": 2048,
+        "embedding_length": 768,
+        "runner": "ggml"
+      }
+    }
+  ],
+  "hardware": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "logicalCpus": 8,
+    "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "memoryBytes": 17046265856,
+    "nodeVersion": "v24.14.0",
+    "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+  },
+  "initialStatus": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T115326477Z-status.json",
+  "resumedStatus": "live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261208T120502068Z-status.json",
+  "initialElapsedSeconds": 662.0692187000001,
+  "resumedElapsedSeconds": 3703.4144415,
+  "cumulativeExecutionSeconds": 4365.4836602000005,
+  "processedSourcePrefix": 115,
+  "modelValidatedRecords": 113,
+  "policyRecordsInPrefix": 2,
+  "failedBatch": [
+    {
+      "attempt": 1,
+      "accepted": false,
+      "requestKey": "c743a574d967a95822da724f13097731dcbb0f74214908e9df41afa8d97ef730",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: evidence is not an exact source substring"
+    },
+    {
+      "attempt": 2,
+      "accepted": false,
+      "requestKey": "d3fcd793857880813737a5356bf0ff6097d74e67c4127e6544d3961741db5acd",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: evidence is not an exact source substring"
+    },
+    {
+      "attempt": 3,
+      "accepted": false,
+      "requestKey": "d3fcd793857880813737a5356bf0ff6097d74e67c4127e6544d3961741db5acd",
+      "submittedIds": [
+        "r-116",
+        "r-117",
+        "r-118",
+        "r-119",
+        "r-120"
+      ],
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "reason": "Invalid model output: evidence is not an exact source substring"
+    }
+  ],
+  "reason": "Classification validation failed after three attempts: Invalid model output: evidence is not an exact source substring; no partial results published",
+  "requestCounts": {
+    "total": 25,
+    "succeeded": 25,
+    "failed": 0,
+    "byEndpoint": {
+      "/api/version": 1,
+      "/api/tags": 1,
+      "/api/chat": 23
+    }
+  },
+  "qualityMetrics": null,
+  "alignmentReviewed": false,
+  "note": "Accepted rows are cached intermediate work only. No complete analysis, alignment or score was published. Exact later rejected quote text was not captured; do not infer paraphrase versus original-cell mismatch."
+}

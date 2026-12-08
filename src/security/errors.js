@@ -16,6 +16,7 @@ export function storedFailure(message) {
   // Database errors are historical strings, not trusted branded errors.
   if (typeof message !== 'string' || !message) return null;
   if (/^OpenAI HTTP (401|403|404|408|429|5\d\d)(: API credits exhausted)?$/.test(message)) return message;
+  if (['Ollama is unavailable or timed out; start Ollama locally and check OLLAMA_BASE_URL', 'Ollama HTTP 404: configured model not found; pull the configured model locally'].includes(message)) return message;
   return 'Processing failed. Verify configuration or source evidence before retrying.';
 }
 export function logError(error) {

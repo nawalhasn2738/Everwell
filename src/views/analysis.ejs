@@ -3,7 +3,7 @@
 <section aria-label="Background analysis status" data-status-url="/analyses/<%= analysis.id %>/status" data-run-state="<%= analysis.status %>"><p aria-live="polite">Status: <span data-status><%= analysis.status %></span>; stage: <span data-stage><%= analysis.stage %></span>; progress: <span data-progress><%= analysis.progress %>%</span>.</p><progress aria-label="Analysis progress" max="100" value="<%= analysis.progress %>"></progress><p data-poll-note></p></section>
 <p><a href="/analyses/<%= analysis.id %>">Refresh status</a></p>
 <p><a href="/analyses">Back to analyses</a><% if (analysis.status === 'completed') { %> | <a href="/analyses/<%= analysis.id %>/results">Full results and recommendations</a> | <a href="/analyses/<%= analysis.id %>/verbatims">Original responses</a><% } %></p>
-<p>LLM: <%= analysis.model %>; embeddings: <%= analysis.embedding_model %>; prompt: <%= analysis.prompt_version %>; questionnaire version: <%= analysis.questionnaire_version || 'Not supplied' %>.</p>
+<p>Provider: <%= analysis.params.provider || 'openai' %>; LLM: <%= analysis.model %>; embeddings: <%= analysis.embedding_model %>; dimensions: <%= analysis.params.dimensions %>; prompt: <%= analysis.prompt_version %>; questionnaire version: <%= analysis.questionnaire_version || 'Not supplied' %>.</p>
 <% if (analysis.last_error) { %><p role="alert"><%= analysis.last_error %></p><% } %>
 <% if (analysis.status === 'failed' && user.role !== 'viewer') { %><form method="post" action="/analyses/<%= analysis.id %>/retry"><input type="hidden" name="_csrf" value="<%= csrfToken %>"><button>Retry failed analysis</button></form><% } %>
 <%- include('partials/analysis-results', { analysis }) %>

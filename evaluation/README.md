@@ -1,5 +1,7 @@
 # Evaluation outputs
 
+Local Ollama Step 2 artifacts use `live-local-ollama-<llm>-<embedding-model>-<dimensions>d-<UTC-run-id>-*` names. A model-specific latest manifest links to status and intended files. Failed runs have no analysis/alignment/metrics files. Successful runs expose every labelled candidate cluster and up to five exact-source samples; mapping remains null/unreviewed until the user confirms. See [LOCAL_EVALUATION.md](../docs/LOCAL_EVALUATION.md) for commands and interpretation. These files never overwrite the old OpenAI blocked status below.
+
 - `phase3-deterministic-analysis.json`: actual output of the full 300-response synthetic run using the explicit canned provider in `tests/fixtures/analysis-provider.js`. This includes discovered clusters, verified source evidence, memberships and backend-computed statistics.
 - `phase3-deterministic-metrics.json`: measured per-category TP/FP/FN, precision/recall, sentiment accuracy and weak cases for that run. It is **not** GPT-5.4 mini or text-embedding-3-small quality.
 - `phase3-live-status.json`: the live attempt was blocked at the first embedding request by exhausted API credits (HTTP 429). Live precision/recall is null, not zero and not passed. The user instructed development to continue offline.

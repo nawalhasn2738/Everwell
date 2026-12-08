@@ -42,9 +42,17 @@ services:
       GENERATION_BANDS_JSON: ${GENERATION_BANDS_JSON:-}
       UPLOAD_DIR: /app/uploads
       EMBEDDING_BATCH_SIZE: ${EMBEDDING_BATCH_SIZE:-32}
+      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-}
+      OLLAMA_BASE_URL: ${OLLAMA_DOCKER_BASE_URL:-http://ollama:11434}
+      OLLAMA_LLM_MODEL: ${OLLAMA_LLM_MODEL:-qwen2.5:7b-instruct}
+      OLLAMA_EMBEDDING_MODEL: ${OLLAMA_EMBEDDING_MODEL:-nomic-embed-text}
+      OLLAMA_TIMEOUT_MS: ${OLLAMA_TIMEOUT_MS:-240000}
+      OLLAMA_CONTEXT_LENGTH: ${OLLAMA_CONTEXT_LENGTH:-8192}
+      OLLAMA_MAX_OUTPUT_TOKENS: ${OLLAMA_MAX_OUTPUT_TOKENS:-4096}
       OPENAI_LLM_MODEL: ${OPENAI_LLM_MODEL:-gpt-5.4-mini}
       OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
-      CLASSIFICATION_BATCH_SIZE: ${CLASSIFICATION_BATCH_SIZE:-10}
+      CLASSIFICATION_BATCH_SIZE: ${CLASSIFICATION_BATCH_SIZE:-}
       CLUSTER_SIMILARITY_THRESHOLD: ${CLUSTER_SIMILARITY_THRESHOLD:-0.78}
       MIN_CLUSTER_RESPONDENTS: ${MIN_CLUSTER_RESPONDENTS:-2}
       MAX_THEMES: ${MAX_THEMES:-20}
@@ -75,6 +83,16 @@ services:
     depends_on:
       migrate:
         condition: service_completed_successfully
+  ollama:
+    profiles: [ollama]
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
 volumes:
   postgres_data:
   uploads_data:
+  ollama_data:

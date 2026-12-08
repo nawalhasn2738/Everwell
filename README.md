@@ -1,14 +1,22 @@
 # Everwell — survey insights MVP
 
-Node.js 24 + Express modular monolith, EJS pages, PostgreSQL 17 + pgvector, PostgreSQL-backed sessions and a separate queue worker. Live analysis uses OpenAI; tests and the deterministic evaluation need no API credentials. No CSS framework, bundler or external queue is required.
+Node.js 24 + Express modular monolith, EJS pages, PostgreSQL 17 + pgvector, PostgreSQL-backed sessions and a separate queue worker. Analysis supports free local Ollama and the existing optional OpenAI adapter; tests and deterministic evaluation need no API credentials. No CSS framework, bundler or external queue is required.
 
 ## Current status
 
 Phases 1–6 are implemented: authentication and tenant isolation, CSV ingestion, theme/sentiment analysis, gap detection and recommendation hypotheses, evidence verification, and the six integrated frontend screens with JSON/CSV exports. Phase 7 has not started.
 
-The complete regression suite passes **215 tests**, with **0 failed and 0 skipped**. The focused Phase 6 suite passes 28 tests. These checks use deterministic providers; live AI evaluation remains unverified because API credits are unavailable. Docker deployment, native PostgreSQL concurrency and visual-browser checks also remain unverified.
+The complete regression suite passes **360 tests**, with **0 failed and 0 skipped**. The full 300-row Ollama resume completed in 117.34 minutes, recovering 3 split nodes across 2 rejected original batches. Existing v1 cache rows retain their provenance; new classifications use id-complete-v2-split and unchanged v3 prompts/guards. **The baseline now has user-confirmed alignment:** theme precision 100% throughout, support recall 88.46% and other recalls 100%; sentiment accuracy 72.67%. Source/numerical verification passed, which does not establish semantic correctness. Step C C01 is an unpromoted opt-in preview merging identical support labels; its changed clusters are awaiting a new human mapping. No experimental quality result is claimed. Follow [PROGRESS.md](docs/PROGRESS.md) and the generated [RESULTS.md](docs/RESULTS.md). Public conversion/probe tools are prepared; public data and live injection runs, later comparison/reproducibility/performance work, Docker boot, visual browser checks and native PostgreSQL concurrency remain unverified/incomplete.
 
 Start with [Docker setup](#docker-setup-recommended), then follow the [frontend workflow](#phase-6-frontend-workflow-and-verified-exports). For verification, run `npm ci` followed by `npm test`; no API key or Docker is required for the test suite. See the [Phase 6 report](docs/PHASE6_REPORT.md) for the changed-file inventory, screen coverage and remaining limitations.
+
+## Free local analysis — Ollama (step 1)
+
+New `.env.example` and Compose defaults select `LLM_PROVIDER=ollama`, `qwen2.5:7b-instruct` and `nomic-embed-text` (768 dimensions). Install [Ollama](https://ollama.com/download), disable its cloud features, and pull the models as described in [the local setup guide](docs/LOCAL_PROVIDER.md). There is no API fee, credential requirement or automatic paid/mock fallback. Model downloads need internet access and local disk space; inference uses your hardware.
+
+For native Node, use `OLLAMA_BASE_URL=http://localhost:11434`. Compose uses the separate `OLLAMA_DOCKER_BASE_URL=http://ollama:11434` with its optional `ollama` profile, or `http://host.docker.internal:11434` for Ollama on the host. Start Ollama and pull both models before starting a new analysis. Apply migration `007_embedding_dimensions.sql` through the existing migration service or `npm run db:setup`; existing data and 1,536-dimensional vectors remain intact.
+
+The application worker and live evaluation CLI now support Ollama. See [Step 2 local evaluation](docs/LOCAL_EVALUATION.md) for the exact commands, model-specific artifacts, timing/rejection accounting and mandatory user-reviewed cluster alignment. Scoring remains blocked until the user confirms mappings; no local quality metrics or alignment decisions are fabricated. Algorithm tuning and steps 3–8 remain pending.
 
 ## Scope and assumptions
 
@@ -38,7 +46,7 @@ The migration service applies `006_questionnaire_versions.sql` and questionnaire
 6. Follow theme, generation or source-quote links to **Verbatims**. Filters combine theme, generation and sentiment; pages contain 50 responses. Selected-theme sentiment uses that association; otherwise it uses overall sentiment. Original mapped text/likes/dislikes cells are escaped and shown alongside evidence; unmapped columns and private upload paths are excluded.
 7. Download **Export verified JSON** or **Export verified CSV** from Results. All roles can read/export only their company's completed verified results. Endpoints: `GET /analyses/:id/export?format=json` or `format=csv`. JSON includes method/configuration, theme statistics, source IDs, original mapped response fields, verified quotes and completed recommendation evidence/hypothesis labels. CSV uses typed rows (`method`, `sentiment_total`, `theme`, `segment`, `gap`, `rule_audit`, `recommendation`, `verbatim`) with nested evidence in JSON cells. Spreadsheet-dangerous flat text cells receive an apostrophe; nested JSON and JSON downloads preserve original strings.
 
-No API credits are needed for tests. The normal application worker still uses the approved OpenAI configuration; it does not silently substitute fixture results when credits fail. Deterministic providers are injected only in tests/evaluation. [Phase 6 report](docs/PHASE6_REPORT.md) lists coverage and unavailable visual-browser and Docker/native concurrency checks.
+No API credits are needed for tests. The normal application worker uses the provider saved with the analysis, including configured Ollama for new local runs. It never silently substitutes fixture results or another provider after failure. Deterministic providers are injected only in tests/evaluation. [Phase 6 report](docs/PHASE6_REPORT.md) lists its original coverage and limitations.
 
 ## Phase 5: verification, security and repeatable evaluation
 
@@ -148,7 +156,7 @@ Analysis configuration (snapshotted at enqueue):
 | `MAX_THEMES` | `20` |
 | `OPENAI_TIMEOUT_MS` | `60000` |
 
-The approved models are the defaults; changing embedding model requires one supporting the fixed 1,536-dimensional schema and a new run. Cache keys include model/dimensions/content, and LLM keys include prompt/schema/context/input. Caches are tenant-specific. Sentence units are capped at 1,500 characters, eight per response, and response text at 6,000 characters; omissions/truncation are reported. Empty/short responses receive neutral/unassigned results by policy. No generation labels/ages are sent for classification.
+The table records OpenAI defaults. The local configuration instead selects the models/settings above. `EMBEDDING_DIMENSIONS` defaults to 768 for Ollama and 1,536 for OpenAI; the configured model must return exactly that size. The additive cache migration supports dimensions 1–4,096 without changing document-chunk vectors. Cache keys include provider/model/dimensions/content, and LLM keys additionally include protocol/options/prompt/schema/context/input. Caches are tenant-specific. Sentence units remain capped at 1,500 characters, eight per response, and response text at 6,000 characters; omissions/truncation are reported. Empty/short responses receive neutral/unassigned results by policy. No generation labels/ages are sent for classification.
 
 ## Phase 2 quick start and verification
 
@@ -201,6 +209,16 @@ node -e "const c=require('node:crypto'); for(const k of ['POSTGRES_PASSWORD','AP
 ```
 
 Put the generated values into `.env`. Use hex passwords for the three database roles so they are safe in connection URLs. `DATABASE_URL` is ignored by Compose; for local CLI access set it to `postgres://everwell:<POSTGRES_PASSWORD>@localhost:5432/everwell`.
+
+For the new free-local configuration, start the optional Ollama service and download its models first (one-time model downloads):
+
+```sh
+docker compose --profile ollama up -d ollama
+docker compose exec ollama ollama pull qwen2.5:7b-instruct
+docker compose exec ollama ollama pull nomic-embed-text
+```
+
+Then run the commands below. Existing installations can retain a running Ollama container or use host Ollama through `OLLAMA_DOCKER_BASE_URL=http://host.docker.internal:11434`. No GPU is requested by the basic Compose profile; CPU inference can be slow. Full host instructions and cloud-disable settings are in [LOCAL_PROVIDER.md](docs/LOCAL_PROVIDER.md).
 
 ```sh
 docker compose up --build -d
@@ -305,3 +323,5 @@ Claims use `FOR UPDATE SKIP LOCKED`. A five-minute lease allows abandoned jobs t
 Only valid surveys pass the readiness guard and database gate for survey-linked jobs. Remapping a job-linked survey is blocked. CSV processing is bounded synchronous validation for this 10,000-row MVP; **analysis** runs only in the background worker. Normalized analysis/theme/response tables retain source memberships and exact verified evidence; counts, shares, sentiment totals and generation sample sizes come from backend code. Low-sample segments display flags without segment-level interpretations.
 
 OpenAI integration uses server-side `fetch`, strict JSON schemas, `store:false`, no tools, and untrusted source/context supplied as data. Labels cannot contain numeric claims; classifications must cover exactly the submitted IDs and reference only candidate themes. Evidence must be an exact substring of the stored cleaned response. This enforces provenance, not semantic correctness. Versioned questionnaire rows are snapshotted in LLM requests; the Phase 6 Admin editor appends versions without changing past analyses. Original-CSV-cell checks and deterministic publication safeguards remain enforced. See [analysis contracts](docs/ANALYSIS_CONTRACTS.md) and [Phase 4 contracts](docs/PHASE4_CONTRACTS.md).
+
+Public-review conversion (no model/API calls): [dataset options, mappings and commands](docs/PUBLIC_DATA.md). Public-data analysis remains waiting for a supplied dataset. Generate the current saved-artifact write-up with `node scripts/generate-results.js`; it never fills alignment mappings or fabricates missing metrics.
