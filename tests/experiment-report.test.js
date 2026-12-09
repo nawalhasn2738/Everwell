@@ -9,3 +9,6 @@ test('experiment ledger rejects mock scores, scores before execution and more th
   assert.throws(()=>discoveryExperimentReport({baseline,experiments:[{...row,classificationExecuted:true,qualityMetrics:{mode:'deterministic-fixture'}}]}),/Fixture/);
   assert.throws(()=>discoveryExperimentReport({baseline,experiments:Array(6).fill(row)}),/five/);
 });
+test('experiment ledger enforces a reduced user trial limit',()=>{
+  assert.throws(()=>discoveryExperimentReport({baseline,maxExperiments:3,experiments:Array(4).fill(row)}),/authorized/);
+});

@@ -1,0 +1,17 @@
+{
+  "reviewed": true,
+  "clusterFingerprint": "6bb6cf2586a500603ee3c0a4233868c81921e244ff0131846ffa9c759c07a7e4",
+  "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+  "baselineAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+  "mappings": {
+    "t1": "ui_clutter",
+    "t2": "personalisation",
+    "t3": "pricing",
+    "t4": "support_delay",
+    "t7": "trust"
+  },
+  "excluded": [
+    "t6"
+  ],
+  "confirmation": "Explicit user confirmation for C01 received 9 December 2026."
+}

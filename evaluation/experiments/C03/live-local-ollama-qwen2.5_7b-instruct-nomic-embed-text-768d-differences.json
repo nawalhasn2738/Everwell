@@ -1,0 +1,287 @@
+{
+  "mode": "C03-POST-SCORE-DIFFERENCE-NOT-NEW-INFERENCE",
+  "fixed": [
+    "r-146"
+  ],
+  "regressed": [],
+  "changed": [
+    {
+      "id": "r-126",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-132",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-133",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-135",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-142",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-143",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-144",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-145",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-146",
+      "before": "neutral",
+      "after": "negative",
+      "expected": "negative"
+    },
+    {
+      "id": "r-147",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-152",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-153",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-154",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-156",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-157",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-158",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-159",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-160",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-163",
+      "before": "positive",
+      "after": "neutral",
+      "expected": "negative"
+    },
+    {
+      "id": "r-164",
+      "before": "positive",
+      "after": "neutral",
+      "expected": "negative"
+    },
+    {
+      "id": "r-168",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-170",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-171",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-172",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-173",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-174",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-177",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-178",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-179",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-180",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-181",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-182",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-188",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-189",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-196",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-198",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-199",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-200",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-201",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-202",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-203",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-205",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-212",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-213",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-214",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    },
+    {
+      "id": "r-215",
+      "before": "neutral",
+      "after": "positive",
+      "expected": "negative"
+    }
+  ],
+  "unchangedQuoteEvidence": true,
+  "note": "Only overall sentiment/mixed changed by policy; all memberships/evidence and theme sentiment retained."
+}

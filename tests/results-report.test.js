@@ -31,3 +31,8 @@ test('scored reports render complete error IDs, exact backend rates and no stale
 test('scored report rejects diagnosis from a different analysis',()=>{
   assert.throws(()=>resultsReport({status:{...status,status:'completed'},example,source,metrics:{analysisHash:'a',sourceHash:'hash'},diagnosis:{analysisHash:'other',sourceHash:'hash'}}),/identity mismatch/);
 });
+test('synthetic caveats and category sentiment limitation retain the overall headline',()=>{
+  const metrics={sampleSize:300,sentimentErrors:Array(82).fill({respondentId:'a'}),sentimentAccuracy:218/300,quoteVerificationPassRate:1,numberMatchPassRate:1,verification:{quotesChecked:365,numericalChecks:256},categories:[],sentimentByCategory:{personalisation:{support:97,correct:15,accuracy:15/97},trust:{support:3,correct:3,accuracy:1}}};
+  const text=resultsReport({status:{...status,status:'completed'},example,source,metrics});
+  assert.match(text,/repeats sentence templates/);assert.match(text,/not real-language performance/);assert.match(text,/only \*\*3 respondents\*\*/);assert.match(text,/82 of 97 wrong/);assert.match(text,/Overall sentiment accuracy: \*\*72.67%\*\*/);assert.match(text,/no excluding-personalisation figure replaces it/);
+});

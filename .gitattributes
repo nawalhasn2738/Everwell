@@ -1,0 +1,3 @@
+# Preserve the official UCI source and generated full import byte-for-byte.
+examples/public/amazon_cells_labelled.txt -text
+examples/public-amazon.csv -text

@@ -1,0 +1,22 @@
+{
+  "recordedAt": "2026-12-09T12:56:25.897Z",
+  "status": "extraction stage completed; classification not completed; not scored",
+  "note": "Inventory only. Files and validated cache checkpoints retained. No partial analysis published or scored.",
+  "files": [
+    {
+      "path": "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T114140222Z-classified-status.json",
+      "bytes": 10660,
+      "sha256": "2f8b788b9e1dbff236cfb6e6a4da47cc4aeab7b7cd8ee7e71009e6b401a21434"
+    },
+    {
+      "path": "tmp/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-D-classification-a848f56900bb66edaffe353e09a3edefadf378248914fe3d9a50e85297366b41.json",
+      "bytes": 19229,
+      "sha256": "cb0e2bc36e510a0798f09b64d3e1f59d7239f08965f4ca1f0b25d201d7d49424"
+    },
+    {
+      "path": "tmp/d-classification-baseline-contract-live.txt",
+      "bytes": 762,
+      "sha256": "8cdf7bb2ad3325c28c70862722a9f1642cf0f36fb22dcccf52e66a9ce9a2bc39"
+    }
+  ]
+}

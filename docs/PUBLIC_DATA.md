@@ -1,6 +1,21 @@
 # Public-review import (independent Step E tooling)
 
-No public input CSV has been supplied under `examples/public/`; the public-data run is **waiting for dataset**, not passed. No reviews are downloaded automatically and no API/model is called by this converter.
+Step E is **Amazon only**: place the original 1000-row `amazon_cells_labelled.txt` at `examples/public/amazon_cells_labelled.txt`. The dedicated TSV importer generates stable respondent IDs from source row numbers, preserves original binary sentiment labels separately, leaves all demographics missing, and records an explicitly synthetic questionnaire. If the file is absent it writes `waiting for dataset` with null metrics and makes no model call. The earlier three-domain preparation is superseded and kept under ignored tmp/, not used as Step E evidence.
+
+```powershell
+node scripts/import-uci-amazon.js
+node --test --test-concurrency=1 tests/uci-amazon-import.test.js
+```
+
+Outputs when the source exists: `examples/public-amazon.csv`, `.csv.labels.json`, `.csv.import.json`; source TSV is never overwritten. Import requires exactly 1000 rows, UTF-8, two tab-separated columns with labels 0/1; malformed rows fail rather than being silently skipped or truncated. The approved official source and full 1000-row import are retained.
+
+The revised live Step E evaluates a **documented subset: the first 300 data rows in original TSV source order**, one-based rows 1–300, IDs `uci-amazon-0001` through `uci-amazon-0300`. No shuffle, balancing or label-based selection. The status and metrics record the rule, full source identity, full imported count and evaluated count. Original binary labels remain separate and unchanged. Report sentiment accuracy, accepted quote/number verification rates, the actual no-segment Results rendering check, and failures; short sentences, binary labels and missing demographics limit interpretation. Public themes receive qualitative review only, no theme precision/recall.
+
+The Results display now shows the segment view as unavailable when age/birth-year mapping is absent, without a generation table or invented segments. With-age surveys keep the existing table. Stored statistics and guard logic are unchanged.
+
+Final decision: long evaluation jobs are stopped. Amazon first-300 inference is **not run** because the prior estimate was 2–5 hours, which does not meet the user's under-3-hour condition. Public sentiment/verification metrics and the actual public no-segment rendering check are unavailable; software rendering tests are separate evidence. Fresh reproducibility and dedicated timing are skipped by decision. Reproducibility evidence is cached/backend replay only; no measured end-to-end timing beyond the historical resumed 300-row run is claimed. The live control/adversarial probe is reported separately, with observed failures and no tuning.
+
+The generic CSV converter below remains available for other tasks; its examples do not define this Step E dataset.
 
 Two free dataset options, checked against their primary dataset cards on 8 December 2026:
 

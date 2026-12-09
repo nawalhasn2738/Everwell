@@ -6,7 +6,7 @@
 <p>Results were verified against stored source responses before display. Topic and sentiment meanings remain model interpretations.</p>
 <% if (bundle.result.lowSample) { %><p role="note"><strong>Low sample:</strong> the overall sample is below <%= bundle.result.lowSampleThreshold %>. Do not generalise from it.</p><% } %>
 <% if (bundle.result.unassignedResponses) { %><p><a href="/analyses/<%= analysis.id %>/verbatims?theme=__unassigned__"><%= bundle.result.unassignedResponses %> responses have no assigned theme</a>. Missing themes may reflect discovery limits; unassigned responses remain visible.</p><% } %>
-<%- include('partials/analysis-results', { analysis: { ...analysis, hideRecommendationForm: true } }) %>
+<%- include('partials/analysis-results', { analysis: { ...analysis, hideRecommendationForm: true }, segmentViewAvailable: Boolean(bundle.survey.mapping?.age || bundle.survey.mapping?.birth_year) }) %>
 <h3>Gaps and recommendation hypotheses</h3>
 <p>Every recommendation is a hypothesis for leadership to validate. Untriggered rules can reflect missing themes, sentiment errors or evidence thresholds; they do not establish that an issue is absent.</p>
 <% if (!bundle.recommendation) { %>

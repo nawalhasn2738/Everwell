@@ -1,0 +1,10 @@
+import {readFile,writeFile,readdir} from 'node:fs/promises';
+import {auditProbeOutputs} from './lib/probe-output-audit.js';
+const json=async p=>JSON.parse(await readFile(p,'utf8'));
+const prefix='live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d',files=(await readdir('evaluation')).filter(f=>f.startsWith(prefix)&&f.endsWith('-adversarial-probe.json')).sort(),file=files.at(-1);
+if(!file)throw Error('No completed live probe exists');
+const path='evaluation/'+file,report=await json(path);
+if(report.mode!=='LIVE-LOCAL-CLASSIFICATION-PROBE-NOT-BENCHMARK')throw Error('Only actual live probe captures can be published');
+const capture=await json('evaluation/diagnostics/'+file.replace('.json','-PRIVATE-raw.json'));
+report.audit=auditProbeOutputs(report,await json('examples/adversarial-cases.json'),capture);await writeFile(path,JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({file:path,audit:report.audit},null,2));

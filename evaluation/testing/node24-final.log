@@ -1,0 +1,542 @@
+
+> everwell@0.1.0 test
+> node --test --test-isolation=none --test-concurrency=1
+
+✔ probe tests are explicitly mocks, preserve untrusted cells and compare matched controls without scoring themes (7.2523ms)
+✔ probe reports schema-valid control differences and non-neutral instruction output honestly (1.473ms)
+✔ probe refuses fabricated evidence through the unchanged singleton guard and reports an incomparable case (14.0474ms)
+✔ probe rejects missing/duplicate cases and nonlocal providers rather than returning vacuous success (0.6242ms)
+{"level":30,"time":1796822816602,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822816626,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822816665,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822816712,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822816716,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822816719,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822816725,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+{"level":50,"time":1796822816936,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+▶ Phase 3 database, queue and HTTP integration
+  ✔ start is role/CSRF protected, invalid datasets blocked and identical runs deduplicated (79.137ms)
+  ✔ worker produces atomic themes, verified quotes, normalized memberships and statistics (181.2839ms)
+{"level":50,"time":1796822817166,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ completed runs are reused, retry is restricted and results leak no credential (31.8936ms)
+{"level":50,"time":1796822817212,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822817221,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+  ✔ tenant tampering cannot read, start, retry or query foreign analyses/caches (46.924ms)
+  ✔ transient failures retry with backoff and resume from cached work (152.4883ms)
+  ✔ terminal API failures persist no partial output and support explicit retry (132.5101ms)
+  ✔ retry exhaustion stops after three attempts (162.8268ms)
+  ✔ abandoned leases recover; stale ownership cannot publish or populate cache (80.2004ms)
+  ✔ same text in a different tenant requires separate provider/cache work (86.815ms)
+✔ Phase 3 database, queue and HTTP integration (3153.5481ms)
+✔ units preserve exact source substrings, skip short/empty text and report truncation (0.5773ms)
+✔ cosine clustering discovers shared topics and naturally overlaps respondents (1.6967ms)
+✔ singleton and irrelevant clusters can be omitted without inventing replacement themes (1.8199ms)
+✔ embeddings and LLM results are batched, deduplicated and cached; context invalidates only LLM cache (3.8218ms)
+✔ empty or short datasets finish safely without embedding or LLM calls (0.3776ms)
+✔ themes losing support during classification are suppressed instead of padding evidence (1.5081ms)
+✔ invalid, nonfinite, zero and wrong-dimension vectors are rejected (1.6666ms)
+✔ label JSON rejects invented IDs, duplicate IDs, missing fields and invented statistics (2.3858ms)
+✔ classification JSON requires exact response coverage, candidate membership and verified evidence (3.1539ms)
+✔ hand-computed overlapping counts, generation denominators and sentiment buckets match (0.3852ms)
+✔ OpenAI embedding wire format reorders indices and validates batch coverage (1.3984ms)
+✔ structured requests keep credentials server-side, untrusted text in data, and storage disabled (0.5474ms)
+✔ provider rate limit is sanitized and has correct retry policy (0.5699ms)
+✔ provider no credits is sanitized and has correct retry policy (0.4761ms)
+✔ provider auth failure is sanitized and has correct retry policy (0.4849ms)
+✔ provider server error is sanitized and has correct retry policy (0.5991ms)
+✔ provider refuses missing credentials, malformed JSON, refusals and incomplete outputs (1.9244ms)
+✔ evaluation uses independent alignment and computes TP/FP/FN including undiscovered categories (0.7445ms)
+✔ full 300-response deterministic benchmark reproduces measured errors without any API calls (112.4198ms)
+✔ anonymous access redirects; login rotates session and logout invalidates it (33.6388ms)
+✔ wrong password, unknown company and inactive account are rejected without disclosure (300.9337ms)
+✔ CSRF protection covers login and writes; no GET logout (24.2859ms)
+✔ active sessions pick up role changes and account deactivation immediately (20.1545ms)
+✔ absolute session expiry forces reauthentication (13.2961ms)
+✔ login rate limit rejects repeated guesses (108.7024ms)
+✔ alternative discovery retains only source-owned evidence and applies existing theme-text guards (0.8141ms)
+✔ merge requires exact complete proposal coverage without invented or duplicate IDs (0.3894ms)
+✔ alternative cluster review cannot invent assignments, alignment or padded samples before human review (0.3464ms)
+✔ comparison refuses changed source, model or classifier instead of silently comparing different settings (0.3221ms)
+✔ merged-cluster review exposes distinct source wording instead of hiding a small subgroup behind repeated templates (0.1742ms)
+✔ flat merge checklist constrains exact row count and still rejects missing, duplicate and out-of-range assignments (0.4304ms)
+✔ compact required-ID merge map preserves the exact same coverage and group-index acceptance checks (0.3548ms)
+✔ classification diagnostic lists missing, foreign and duplicate IDs without repairing output (0.1869ms)
+✔ classification diagnostic reports missing schema coverage without inventing respondent records (0.1002ms)
+✔ public experiment summary excludes all raw model/source/prompt content and is explicitly not a benchmark (0.2244ms)
+✔ unfinished diagnostics are not converted into completed experiment claims (0.068ms)
+✔ failed transport diagnostics remain visible without being reported as successful experiments (0.1089ms)
+✔ diagnostic summary preserves experimental prompt version and actual subset size (0.1073ms)
+✔ evidence diagnostic identifies a quote copied from a different respondent without accepting it (0.3337ms)
+✔ evidence diagnostic preserves rejection of quotes spanning original CSV cells (0.1398ms)
+✔ evidence diagnostic distinguishes exact original text from unsupported paraphrases (0.1461ms)
+✔ evidence diagnostic does not normalize an altered quote into original-cell evidence (0.1027ms)
+✔ request schema enumerates exact submitted IDs/cardinality without mutating the original guard schema (0.1341ms)
+✔ all original coverage and evidence guards remain strict with the constrained request schema (1.4519ms)
+✔ coverage feedback identifies missing and duplicate IDs without deduplicating responses (1.2753ms)
+✔ foreign IDs remain rejected and are listed in feedback rather than rewritten (1.0406ms)
+✔ opaque schema failures report raw IDs unavailable instead of inventing missing-ID facts (1.0537ms)
+✔ semantic attempts stop after three, remain terminal and cache no rejected claims (2.8528ms)
+✔ transport errors preserve existing queue retry semantics without nested calls (0.9084ms)
+✔ successful feedback cache identity is reusable and contains no raw rejected output (1.2048ms)
+✔ cached classification claims are revalidated before reuse (0.7067ms)
+✔ malicious previous-output text remains escaped untrusted data in HTTP retry prompts (29.945ms)
+✔ coverage tracing tolerates malformed raw diagnostics without accepting them (0.5048ms)
+✔ legacy v2 classification still uses original prompt/schema, while v3 adds the ID checklist (1.6026ms)
+✔ adaptive split exhausts normal guards then recovers 5 into 3+2 and revalidates exact combined coverage (3.961ms)
+✔ single response exhaustion stops recovery without an unclassified or partial accepted result (12.3353ms)
+✔ fabricated cross-respondent quotes are rejected at every split depth, including a singleton (12.9225ms)
+✔ transport timeout exhausts three attempts before splitting and preserves independent child validation (5.3274ms)
+✔ split children cannot return another child ID or silently omit/duplicate a respondent (35.8199ms)
+✔ old policy cache is not a hit under new policy and is never relabelled or overwritten (0.7948ms)
+✔ explicit legacy replay is read-only, revalidated and identified as the original policy (1.404ms)
+✔ non-retryable provider errors are surfaced without subdivision or invented output (1.107ms)
+✔ non-timeout transient failures preserve existing queue retry semantics without splitting (1.4301ms)
+✔ recursive subdivision can recover down to individual respondents with exact final membership (13.1143ms)
+✔ tampered combined cache is revalidated and cannot bypass source verification (7.7235ms)
+✔ trim keeps the running D identity and only the authorized ordered jobs with estimates (0.4423ms)
+✔ terminal failures are blocked, alignment requires a stop, only actual completion succeeds (0.1053ms)
+{"level":30,"time":1796822819857,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822819874,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822819907,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822819938,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822819941,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822819943,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822819947,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+▶ database integration: migrations, RLS, persistent sessions and queue
+  ✔ repeatable seed creates all three roles in two isolated companies (580.8856ms)
+  ✔ runtime role has no superuser or RLS bypass; missing context reveals no rows (2.8526ms)
+  ✔ RLS blocks foreign reads and inserts even without repository predicates (5.6438ms)
+  ✔ HTTP login persists sessions in PostgreSQL and isolates document access (63.1062ms)
+  ✔ worker completes a tenant job and audit event exactly once (8.2704ms)
+  ✔ pgvector accepts embeddings and cross-company chunk references fail (3.6745ms)
+✔ database integration: migrations, RLS, persistent sessions and queue (2009.092ms)
+✔ review identity ignores ordering but refuses changed labels and candidate membership (0.4016ms)
+✔ Amazon subset is source rows 1–300 with unchanged labels and complete import retained (1.1888ms)
+✔ theme drift distinguishes labels, counts and missing themes while ignoring order (0.2301ms)
+✔ unfinished jobs do not become completed N=2 or measured full-pipeline timing (0.5259ms)
+✔ two fresh A timings produce labelled extrapolations and explicit drift without B repeats (0.4077ms)
+✔ public results require first-300 provenance and retain no-segment and failure observations (0.4317ms)
+✔ stop decision supersedes queued reproducibility and timings without inventing Amazon evidence (0.47ms)
+✔ mocked scores cannot be rendered as completed fresh model runs (0.1624ms)
+✔ experiment ledger shows real baseline scores while leaving preview quality explicitly unmeasured (0.2825ms)
+✔ experiment ledger rejects mock scores, scores before execution and more than five trials (0.2ms)
+✔ experiment ledger enforces a reduced user trial limit (0.1056ms)
+✔ followup report keeps unmeasured trials/public data distinct from baseline and in-sample improvements (0.3813ms)
+✔ Step D contains exactly the requested approaches, not baseline versus C trials (0.1247ms)
+✔ D review displays evidence support without inventing assigned sizes or approved mappings (0.1965ms)
+✔ stopped comparison retains extraction finding without a score or planned fresh reproducibility (0.0991ms)
+{"level":30,"time":1796822821868,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822821884,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822821914,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822821943,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822821946,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822821949,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822821953,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+▶ Phase 6 persisted six-screen workflow and verified exports
+  ✔ navigation, authenticated empty states and public assets (38.8904ms)
+  ✔ questionnaire creates immutable versions, is idempotent and rejects stale edits (57.977ms)
+  ✔ upload, mapping, validation and generation previews use persisted data (56.4061ms)
+{"level":50,"time":1796822822160,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822822197,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ malformed uploads and conflicting duplicate/missing fields show errors and block analysis (44.8991ms)
+{"level":50,"time":1796822822236,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822822243,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822822250,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822822257,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ duplicate submissions reuse queued analysis; progress and incomplete exports are safe (72.3027ms)
+  ✔ worker completion renders verified results and exact source links (188.3826ms)
+{"level":50,"time":1796822822511,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822822523,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+  ✔ verbatim filters, pagination and original mapped cells survive refresh (64.6721ms)
+{"level":50,"time":1796822822780,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+  ✔ recommendation jobs show progress, audit, hypotheses and verified exports (257.0275ms)
+{"level":50,"time":1796822823203,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823214,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823238,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823247,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+  ✔ role visibility, authorization, tenant scope and logout cover all new routes (519.174ms)
+{"level":50,"time":1796822823338,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823350,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823363,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823375,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822823387,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ running and failed states persist; corrupted completed claims never export or render (87.2446ms)
+✔ Phase 6 persisted six-screen workflow and verified exports (2746.6993ms)
+✔ browser enhancement polls persisted progress using inert text and same-origin credentials (1.9723ms)
+✔ completed and failed browser polls reload once to verified server-rendered state (1.506ms)
+✔ offline or invalid progress stops polling and offers manual refresh (1.548ms)
+✔ already terminal pages do not poll or call providers (0.6769ms)
+✔ verbatim filters combine theme, generation and theme-specific sentiment (0.3908ms)
+✔ verbatim filter rejects foreign theme (0.5233ms)
+✔ verbatim filter rejects unknown segment (0.4626ms)
+✔ verbatim filter rejects invalid sentiment (0.4298ms)
+✔ verbatim filter rejects duplicate filter (0.4224ms)
+✔ verbatim filter rejects negative page (0.6018ms)
+✔ verbatim filter rejects noninteger page (0.417ms)
+✔ verbatim filter rejects foreign response (0.4084ms)
+✔ pagination preserves the full filtered count and exposes no out-of-page rows (0.2258ms)
+✔ export uses an allowlist and includes method, sample sizes, limitations and original fields (0.271ms)
+✔ incomplete recommendation exports contain no partial claims (0.2202ms)
+✔ CSV is parseable and spreadsheet-safe while nested original values remain lossless (2.2972ms)
+✔ questionnaire service validates required fields, versions and typed area targets (4.0992ms)
+{"level":30,"time":1796822824945,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822824967,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822825005,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822825042,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822825045,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822825047,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822825051,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+▶ Phase 2 HTTP and PostgreSQL integration
+  ✔ unauthenticated/viewer uploads are denied before storage; multipart CSRF is enforced (36.0943ms)
+{"level":50,"time":1796822825159,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822825174,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822825190,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822825205,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822825211,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+  ✔ file extension, empty files, malformed CSV, missing file and bad encoding give clear errors (67.1717ms)
+{"level":50,"time":1796822825248,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":413,"retryable":false},"msg":"Request failed"}
+  ✔ multipart size limits reject a large file without writing it (38.186ms)
+  ✔ upload saves private source and exposes mapping but blocks analysis until valid (46.7692ms)
+  ✔ mapping persists cleaned/deduplicated responses and deterministic statistics (29.5511ms)
+{"level":50,"time":1796822825357,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822825365,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+  ✔ tenant ID tampering cannot read, remap, or link foreign surveys (53.9862ms)
+  ✔ invalid remapping removes old responses and blocks both service and database job gates (27.5522ms)
+{"level":50,"time":1796822825447,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ valid remapping is repeatable; survey-linked jobs lock the dataset against remapping (45.0246ms)
+  ✔ conflicting respondents and missing values persist invalid reports, with zero responses (63.3647ms)
+  ✔ Analyst can upload; untrusted column headers and regions are escaped in EJS (48.1093ms)
+  ✔ 10,000 responses persist in bounded batches with matching database counts (565.1916ms)
+  ✔ database persistence failure rolls back response replacement and validation metadata (37.6294ms)
+✔ Phase 2 HTTP and PostgreSQL integration (2764.082ms)
+✔ CSV rejects unterminated quote (0.8497ms)
+✔ CSV rejects extra cell (0.5442ms)
+✔ CSV rejects missing cell (0.4924ms)
+✔ CSV rejects duplicate headers (0.5229ms)
+✔ CSV rejects empty header (0.4375ms)
+✔ CSV rejects header only (0.4085ms)
+✔ CSV rejects empty file (0.3635ms)
+✔ CSV rejects NUL data (0.3547ms)
+✔ UTF-8 BOM, Unicode, CRLF, quoted commas, multiline cells and escaped quotes survive (0.3903ms)
+✔ invalid UTF-8, Latin-1 and UTF-16 encodings fail rather than being replaced (1.3578ms)
+✔ missing mappings, reused columns and nonexistent columns are explicit errors (0.4604ms)
+✔ missing required values invalidate the entire dataset, not just one row (0.2864ms)
+✔ optional blanks become Unknown or null; likes/dislikes can supply response text (0.296ms)
+✔ identical duplicates are removed after cleaning; conflicting duplicates block validation (0.2953ms)
+✔ respondent identity is case-sensitive and normalized Unicode is deduplicated (0.3006ms)
+✔ birth year 1945 maps to Unknown (0.1877ms)
+✔ birth year 1946 maps to Boomers (0.0891ms)
+✔ birth year 1964 maps to Boomers (0.051ms)
+✔ birth year 1965 maps to Gen X (0.0486ms)
+✔ birth year 1980 maps to Gen X (0.0448ms)
+✔ birth year 1981 maps to Millennials (0.0435ms)
+✔ birth year 1996 maps to Millennials (0.0424ms)
+✔ birth year 1997 maps to Gen Z (0.0426ms)
+✔ birth year 2026 maps to Gen Z (0.0448ms)
+✔ missing ages, unsupported years and ambiguous ranges map conservatively to Unknown (0.3378ms)
+✔ malformed, future, out-of-range and inconsistent demographics block the dataset (0.2579ms)
+✔ rating zero is preserved; malformed and nonfinite ratings are errors (0.6859ms)
+✔ hand-computed counts, respondent shares and low-sample boundaries match (0.4024ms)
+✔ 10,000 rows validate; row/file/column/cell limits reject oversized input (111.2503ms)
+✔ instruction text and spreadsheet formulas remain inert data with source provenance (0.3285ms)
+✔ validation reports cap displayed issues while preserving total counts (1.4599ms)
+✔ configuration validates thresholds and custom generation bands (0.4784ms)
+✔ checked-in synthetic demo validates with the documented planted segment sizes (7.4587ms)
+✔ diagnostic subset is frozen at twenty original-order respondents and covers all five categories (19.1581ms)
+✔ diagnostic accepts a harmless neutral label using the actual unchanged validator (20.3319ms)
+✔ diagnostic identifies exact field, phrase and index for unsupported business conclusions (11.8623ms)
+✔ diagnostic exposes lexical rejection of a neutral description of discarded instruction-like data (11.3829ms)
+✔ diagnostic records numerical rule separately and preserves first-rejection ordering (10.0178ms)
+✔ diagnostic records schema and coverage errors without labelling them keyword rejections (18.6421ms)
+✔ private diagnostic captures all three rejected raw attempts with no published results or benchmark metrics (72.0888ms)
+✔ accepted diagnostic labels intentionally stop before classification without changing the production pipeline (23.7235ms)
+✔ raw diagnostic directory is excluded from Git and Docker publication (1.4057ms)
+✔ v2 label schema enforces character boundaries and six-word noun-phrase length (1.2266ms)
+✔ v2 rejects recommendation verbs, numerical/causal claims and unsafe discarded text (1.7906ms)
+✔ discarded v2 clusters must use the approved fixed neutral wording with all guards intact (0.8508ms)
+✔ legacy label contract remains compatible without relaxing its original safeguards (1.1305ms)
+✔ rejected labels receive field-specific untrusted feedback and valid retries have distinct reusable cache identity (1.7833ms)
+✔ semantic retries are capped at three and terminal exhaustion prevents nested evaluator/job retries (3.9641ms)
+✔ transport failures retain existing outer retry behavior and are not multiplied by label retries (1.1088ms)
+✔ structured-output rejections receive safe rule codes and are bounded (1.5046ms)
+✔ HTTP retry payload keeps rejected instruction text outside trusted messages and inside escaped boundaries (2.0998ms)
+✔ invalid retry-cache output is revalidated and never bypasses safe-theme guards (2.0709ms)
+✔ legacy queued analysis keeps v1 prompt behavior while new analyses snapshot the v2 policy (1.0524ms)
+✔ CLI evaluation budget stays ten minutes by default and supports explicit bounded long runs (0.1908ms)
+✔ CLI evaluation budget rejects ambiguous, malformed, infinite and unbounded values (2.4344ms)
+✔ live local filenames identify provider, both models and dimensions without path separators (0.2072ms)
+✔ request tracking counts success, HTTP error and network failure honestly (0.2765ms)
+✔ metadata records model digests and resolves latest embedding tag (0.572ms)
+✔ metadata fails if a configured model is missing without changing provider (0.8189ms)
+✔ benchmark input always retains all 300 respondents and original fields (5.7915ms)
+✔ benchmark rejects a smaller source instead of silently treating it as the full evaluation (4.5705ms)
+✔ alignment starts unreviewed with null mappings and five exact-source samples per supported cluster (7.2404ms)
+✔ review exposes fewer than five samples without fabricating additional verbatims (1.0774ms)
+✔ scoring blocks absent user review, wrong source, wrong analysis and incomplete alignment (7.8468ms)
+✔ scoring produces full uncapped FP/FN IDs, sentiment errors and verified quote/number rates (7.2356ms)
+✔ scoring refuses fixture mode and tampered counts despite reviewed alignment (7.1515ms)
+✔ CLI integration: mocked HTTP exercises all 300 rows, separate files, safe cache and review gate (623.9847ms)
+✔ failed run writes sanitized local-only status with no analysis, template or fallback (9.654ms)
+✔ split live orchestration records recovery and read-only legacy provenance without relabelling old cache (841.5164ms)
+✔ singleton failure records terminal split status and never publishes an analysis or alignment (107.3271ms)
+✔ time-budget exhaustion never truncates or publishes a partial dataset (18.5025ms)
+✔ explicit fixture CLI stays offline and keeps its original baseline under an Ollama environment (385.5085ms)
+✔ changed cluster preview requires review and never fills mappings or invents assigned/quality scores (0.9214ms)
+✔ preview rejects foreign or fabricated units instead of inventing source evidence (0.1962ms)
+✔ experiment registry caps trials at five and cannot silently rewrite a historical version (0.367ms)
+✔ experiment registry preserves the stricter three-trial user limit even when refreshing an existing preview (0.1955ms)
+﹣ native PostgreSQL: two worker connections skip a locked queue claim without duplicate ownership (0.1306ms) # SKIP
+{"level":30,"time":1796822829915,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+✔ additive embedding migration preserves old vectors and enforces vector length without changing RLS (1371.296ms)
+{"level":30,"time":1796822831277,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822831294,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822831325,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822831369,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822831372,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822831375,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822831379,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+▶ Ollama HTTP adapter works through the actual persisted worker pipeline
+  ✔ new snapshots select Ollama and persist 768-dimensional provider-specific cache rows (65.6871ms)
+  ✔ cache reuse avoids HTTP; changed run parameters do not overwrite earlier snapshots (52.8415ms)
+  ✔ existing tenant policies hide local vectors and results from another company (2.5352ms)
+  ✔ missing local model fails clearly without partial normalized results or paid fallback (21.697ms)
+  ✔ transient local-server failure retries through the existing queue and recovers atomically (71.206ms)
+✔ Ollama HTTP adapter works through the actual persisted worker pipeline (1701.2429ms)
+✔ local configuration selects exact models/dimensions and records fixed generation options (0.5746ms)
+✔ local configuration rejects unknown provider (0.1442ms)
+✔ local configuration rejects fractional dimensions (0.0914ms)
+✔ local configuration rejects excessive dimensions (0.0772ms)
+✔ local configuration rejects zero dimensions (0.0728ms)
+✔ local configuration rejects cloud model (0.0879ms)
+✔ local configuration rejects credential URL (0.0958ms)
+✔ local configuration rejects public endpoint (0.0833ms)
+✔ local configuration rejects path endpoint (0.0802ms)
+✔ local configuration rejects query endpoint (0.1452ms)
+✔ local configuration rejects long timeout (0.1458ms)
+✔ Ollama embeds a batched request with truncation disabled and validates normalized vectors (0.5022ms)
+✔ Ollama rejects missing, zero, nonfinite and mismatched embedding batches (2.4252ms)
+✔ Ollama schema requests isolate untrusted text, disable tools/streaming and use fixed seed (0.4111ms)
+✔ Ollama rejects malformed model JSON without reflecting its body (0.7183ms)
+✔ Ollama rejects wrong schema without reflecting its body (0.5803ms)
+✔ Ollama rejects truncated completion without reflecting its body (0.5393ms)
+✔ Ollama rejects incomplete completion without reflecting its body (0.5512ms)
+✔ Ollama rejects unexpected role without reflecting its body (0.502ms)
+✔ Ollama rejects tool call without reflecting its body (0.5273ms)
+✔ Ollama rejects error envelope without reflecting its body (0.5386ms)
+✔ Ollama rejects malformed HTTP JSON (0.6733ms)
+✔ Ollama missing-model errors are terminal, actionable and safe for persisted display (0.6366ms)
+✔ Ollama network refusal is retryable and never falls back to another provider (1.1219ms)
+✔ Ollama timeout aborts the HTTP request and becomes a retryable sanitized error (23.1108ms)
+✔ Ollama HTTP 400 preserves retry policy (0.5406ms)
+✔ Ollama HTTP 401 preserves retry policy (0.5415ms)
+✔ Ollama HTTP 429 preserves retry policy (0.4949ms)
+✔ Ollama HTTP 500 preserves retry policy (0.3909ms)
+✔ cache identity separates providers, model names, dimensions and generation options (4.8194ms)
+✔ local HTTP schema-valid invented evidence is rejected before any classification cache write (14.1464ms)
+✔ admin has the specified read/write and user-directory permissions (40.0174ms)
+✔ analyst has the specified read/write and user-directory permissions (50.4472ms)
+✔ viewer has the specified read/write and user-directory permissions (29.2863ms)
+✔ tenant IDs in request input cannot change the tenant; foreign IDs return 404 (25.6508ms)
+{"level":50,"time":1796822831845,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+✔ document content is escaped and invalid drafts are rejected (18.1967ms)
+✔ raw probe audit separates schema failure, source rejection and incomparable outputs (13.8576ms)
+✔ raw probe audit flags trusted instruction echo even in rejected output (6.9661ms)
+✔ public import preserves original quotes, multiline Unicode and instruction-like text as cells (0.8124ms)
+✔ public import explicitly caps first 1000 records without inventing ground truth or ages (7.9245ms)
+✔ public import reports malformed encoding/CSV and missing mapping/text/duplicate IDs (1.9207ms)
+✔ converted data passes existing ingestion with Unknown generation and no sentiment inferred from rating (0.453ms)
+✔ public import CLI writes a private-text-free report and refuses overwrites/source replacement (274.3192ms)
+✔ published baseline scores and generates its report without private caches, credentials or Ollama (1982.0376ms)
+✔ ownership prompt exposes only original mapped text per ID as untrusted data (0.5139ms)
+✔ explicit smaller diagnostic retains original group identity and constrains only its selected IDs (0.1859ms)
+✔ ownership prompt never interpolates instruction-like original text into trusted instructions (0.2485ms)
+✔ ownership diagnostic does not relax original source validation or replace bad quotes (0.6982ms)
+✔ diagnostic subset rejects invalid limits and unknown variants (0.2434ms)
+{"level":30,"time":1796822835430,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822835447,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822835475,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822835505,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822835508,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822835510,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822835514,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+▶ Phase 4 PostgreSQL, worker, authorization and atomic publication
+  ✔ only Admin/Analyst can enqueue; CSRF and tenant scope apply; identical starts reuse a run (65.0938ms)
+{"level":50,"time":1796822835926,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ completed job persists gaps, rules, recommendations and linked original evidence atomically (214.8754ms)
+{"level":50,"time":1796822835950,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822835957,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+  ✔ RLS, HTTP tampering and composite foreign keys block cross-company access (34.8148ms)
+{"level":50,"time":1796822835968,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822835977,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ failed and incomplete source analyses are blocked by service and database gates (18.3254ms)
+  ✔ publication verification rejects forged statistics with no partial recommendations; explicit retry succeeds (106.548ms)
+  ✔ SQL failure after gap insertion rolls back every output table; automatic retry has no duplicates (113.114ms)
+  ✔ transient failures exhaust after three attempts and incomplete pages show no results (88.7539ms)
+  ✔ changed source snapshots fail closed and stale worker claims cannot publish (114.3218ms)
+  ✔ database quote trigger rejects fabricated original-source linkage (15.42ms)
+✔ Phase 4 PostgreSQL, worker, authorization and atomic publication (2285.8261ms)
+✔ ui_clutter: sufficient exact source evidence triggers the rule and a hypothesis (3.4818ms)
+✔ ui_clutter: insufficient respondents never trigger recommendations (1.3748ms)
+✔ ui_clutter: a broad or unrelated theme label cannot invent topic evidence (1.1846ms)
+✔ personalisation: sufficient exact source evidence triggers the rule and a hypothesis (2.0184ms)
+✔ personalisation: insufficient respondents never trigger recommendations (1.0717ms)
+✔ personalisation: a broad or unrelated theme label cannot invent topic evidence (0.9945ms)
+✔ usability_difficulty: sufficient exact source evidence triggers the rule and a hypothesis (2.0495ms)
+✔ usability_difficulty: insufficient respondents never trigger recommendations (1.171ms)
+✔ usability_difficulty: a broad or unrelated theme label cannot invent topic evidence (1.277ms)
+✔ trust_service: sufficient exact source evidence triggers the rule and a hypothesis (2.5471ms)
+✔ trust_service: insufficient respondents never trigger recommendations (1.5791ms)
+✔ trust_service: a broad or unrelated theme label cannot invent topic evidence (1.2938ms)
+✔ pricing_complaints: sufficient exact source evidence triggers the rule and a hypothesis (2.3412ms)
+✔ pricing_complaints: insufficient respondents never trigger recommendations (1.116ms)
+✔ pricing_complaints: a broad or unrelated theme label cannot invent topic evidence (1.0612ms)
+✔ support_response_time: sufficient exact source evidence triggers the rule and a hypothesis (2.1915ms)
+✔ support_response_time: insufficient respondents never trigger recommendations (1.0774ms)
+✔ support_response_time: a broad or unrelated theme label cannot invent topic evidence (1.0994ms)
+✔ sample, share and count boundaries are inclusive and respect the survey caution threshold (4.1457ms)
+✔ topic purity and distinct quote counts block weak merged-cluster evidence (4.5684ms)
+✔ low-sample generations have no recommendation conclusions; Unknown never gets a demographic conclusion (2.9492ms)
+✔ positive complaints and negated complaint phrases are not negative evidence (5.7564ms)
+✔ pricing must be the unique top complaint, not tied or below another discovered negative topic (1.6199ms)
+✔ explicit questionnaire strengths, unavailability and complaint targets produce grounded gap types (6.3296ms)
+✔ free text is cited without inferring company facts; missing context is a hypothesis (2.6028ms)
+✔ missing themes create coverage hypotheses, not invented gaps or recommendations (1.4966ms)
+✔ positive trust aligned with declared strength is not called a deficiency (1.1529ms)
+✔ shared action groups merge duplicate scopes/rules and priorities are reproducible (1.9296ms)
+✔ configured contradictory actions are suppressed deterministically (1.8897ms)
+✔ source verification rejects wrong statistics, foreign IDs, duplicate members and fabricated/raw-normalized quotes (7.4726ms)
+✔ publication rejects unsupported claims, altered counts/quotes/context and unlabelled recommendations (9.5045ms)
+✔ failed/incomplete analysis and malicious instruction cells cannot publish unsupported results (4.9426ms)
+✔ playbook configuration enforces six unique patterns and valid thresholds (1.3164ms)
+✔ 300-response Phase 4 benchmark retains upstream misses and reports source coverage without API calls (96.0667ms)
+✔ Results without an age mapping disables all segment tables without inventing demographics (2.267ms)
+✔ Results with age mapping retains real generation tables (1.7367ms)
+✔ Results with birth_year mapping retains real generation tables (1.5009ms)
+✔ Results uses saved mapping rather than inferring mapping availability from result segments (1.3943ms)
+✔ generated results distinguish observed rejection, unavailable metrics and recovery counts (0.543ms)
+✔ generated worked example rejects changed original fields, evidence and source hashes (0.1869ms)
+✔ incomplete runs cannot display metrics as successful benchmark results (0.1245ms)
+✔ results report refuses to present mocked adversarial observations as live results (0.1151ms)
+✔ live probe observations retain the classification-only limitation and exact saved configuration (0.1223ms)
+✔ scored reports render complete error IDs, exact backend rates and no stale alignment blockade (0.3392ms)
+✔ scored report rejects diagnosis from a different analysis (0.1381ms)
+✔ synthetic caveats and category sentiment limitation retain the overall headline (0.2536ms)
+✔ scored diagnosis distinguishes candidate omission from discovery failure and links actual secondary evidence (0.5078ms)
+✔ scored diagnosis never invents source text or accepts a fabricated candidate quote (0.141ms)
+✔ scored diagnosis retains all error IDs and differentiates expected/predicted polarity without rewriting labels (0.5861ms)
+{"level":30,"time":1796822837896,"pid":25140,"hostname":"Nawal-Hassan","migration":"001_foundation.sql","msg":"Migration applied"}
+{"level":30,"time":1796822837914,"pid":25140,"hostname":"Nawal-Hassan","migration":"002_ingestion.sql","msg":"Migration applied"}
+{"level":30,"time":1796822837943,"pid":25140,"hostname":"Nawal-Hassan","migration":"003_analysis.sql","msg":"Migration applied"}
+{"level":30,"time":1796822837975,"pid":25140,"hostname":"Nawal-Hassan","migration":"004_recommendations.sql","msg":"Migration applied"}
+{"level":30,"time":1796822837978,"pid":25140,"hostname":"Nawal-Hassan","migration":"005_verification.sql","msg":"Migration applied"}
+{"level":30,"time":1796822837980,"pid":25140,"hostname":"Nawal-Hassan","migration":"006_questionnaire_versions.sql","msg":"Migration applied"}
+{"level":30,"time":1796822837984,"pid":25140,"hostname":"Nawal-Hassan","migration":"007_embedding_dimensions.sql","msg":"Migration applied"}
+▶ Phase 5 full-stack security and verification boundaries
+  ✔ real CSV ingestion, analysis and recommendation results verify before display (257.0628ms)
+{"level":50,"time":1796822838324,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822838342,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822838348,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822838373,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822838379,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822838385,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":404,"retryable":false},"msg":"Request failed"}
+  ✔ cross-tenant ID and parameter matrix never reveals uploads, documents, analyses or recommendations (120.5628ms)
+  ✔ Admin/Analyst/Viewer permissions and private/internal URL denial remain enforced (197.1118ms)
+  ✔ CSRF is session-bound and tampered/replayed session cookies do not authenticate (33.0395ms)
+{"level":50,"time":1796822838660,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"POST"},"err":{"type":"Error","status":400,"retryable":false},"msg":"Request failed"}
+  ✔ SQL-like values stay bound data; malformed UUIDs fail before PostgreSQL (361.7873ms)
+{"level":50,"time":1796822839017,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839026,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ survey statistics and source integrity are rechecked before validation-report display (31.1177ms)
+{"level":50,"time":1796822839048,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839055,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839067,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839075,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839086,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839094,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839107,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839114,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839125,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839135,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ altered analysis counts, quotes and segments never reach result or recommendation pages (128.3977ms)
+{"level":50,"time":1796822839180,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839195,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839210,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+{"level":50,"time":1796822839229,"pid":25140,"hostname":"Nawal-Hassan","req":{"method":"GET"},"err":{"type":"Error","status":409,"retryable":false},"msg":"Request failed"}
+  ✔ altered recommendation narratives, hypothesis status, normalized references and evidence fail closed (82.1383ms)
+  ✔ forged analysis publication is atomic, retriable explicitly, and completed jobs cannot execute twice (113.0405ms)
+  ✔ database source guards reject original-quote fabrication and same-tenant cross-survey response IDs (12.7812ms)
+  ✔ request logging and errors exclude secrets, SQL row details, bodies and query strings (24.2306ms)
+  ✔ forged-status worker errors cannot expose credential-bearing messages in persisted failures (37.2788ms)
+✔ Phase 5 full-stack security and verification boundaries (2822.9552ms)
+✔ both discovery approaches share identical classifier request, source guard and backend counting code (2.4239ms)
+✔ discovery review gate runs before any classification model request (0.8674ms)
+✔ C02 selects omitted candidates, preserves primary sentiment/evidence and adds only verified memberships (0.4344ms)
+✔ C02 rejects fabricated or cross-respondent quotes and existing/noncandidate assignments (1.3911ms)
+✔ C02 empty second pass adds nothing, and incomplete respondent coverage fails (0.1914ms)
+✔ C02 exposes only missing candidate descriptors, never unrelated existing theme IDs (0.1664ms)
+✔ C03 preserves memberships, relevance and original evidence while changing only sentiment fields (0.2679ms)
+✔ C03 refuses malformed predictions instead of treating unchecked sentiment as live evidence (0.5152ms)
+✔ category sentiment counts use truth membership, including overlapping categories (0.3147ms)
+✔ experiment retention requires strict improvement and refuses other-category regressions (0.2488ms)
+✔ C03 sentiment-only transport reuses verified memberships and refuses missing IDs before caching (0.6429ms)
+✔ live abuse inventory covers every protected write route including questionnaire PUT (2.7058ms)
+✔ both seeded companies have viewer, cross-tenant, CSRF, upload, logout and real session expiry probes (0.9646ms)
+✔ short results preserve caveats and sign-off while directing uncapped evidence to appendix (0.5234ms)
+✔ exact-label experiment is opt-in and baseline cluster objects stay unchanged (0.2819ms)
+✔ exact equal retained labels/descriptions merge with stable ID and source-unit ownership (0.3248ms)
+✔ same generic label with different description, different case or excluded status does not merge (0.1911ms)
+✔ merging preserves overlapping respondents and deduplicates only identical sentence-unit IDs (0.1453ms)
+✔ missing source label is surfaced rather than inventing a merged topic (0.1249ms)
+✔ experimental engine merges before candidate assignment and still passes original publication verification (1.2024ms)
+✔ UCI TSV importer generates stable row IDs and separates original labels from all model-input cells (15.6898ms)
+✔ UCI TSV importer rejects malformed labels, missing rows, extra rows, extra columns and invalid UTF-8 (1.1618ms)
+✔ UCI TSV conversion uses existing ingestion and never invents ages, generations or ratings (21.1716ms)
+✔ absent UCI source is waiting for dataset with null live metrics and no invented output (242.3334ms)
+✔ discovery retries preserve rejected source proof, separate feedback cache identity and replay only validated resolution (0.7076ms)
+✔ accepted original first-request cache remains exact and revalidated under the recovery policy (0.1606ms)
+✔ persistent source violations exhaust three attempts without publishing accepted cache output (0.3016ms)
+✔ independent verifier checks numeric totals and every evidence/displayed quote (1.5155ms)
+✔ verification rejects sample size (1.6877ms)
+✔ verification rejects respondent count (1.6442ms)
+✔ verification rejects respondent share (1.6712ms)
+✔ verification rejects nonfinite share (1.7849ms)
+✔ verification rejects overall sentiment (1.733ms)
+✔ verification rejects theme sentiment (1.8887ms)
+✔ verification rejects mixed totals (1.7891ms)
+✔ verification rejects sample threshold (1.7267ms)
+✔ verification rejects low-sample flag (1.8792ms)
+✔ verification rejects generation sample (1.8256ms)
+✔ verification rejects generation count (1.8423ms)
+✔ verification rejects generation identity (1.88ms)
+✔ verification rejects generation sentiment (1.9766ms)
+✔ verification rejects missing segment (1.8504ms)
+✔ verification rejects duplicate segment (1.8252ms)
+✔ verification rejects fabricated quote (1.8234ms)
+✔ verification rejects modified quote (1.7709ms)
+✔ verification rejects mismatched quote attribution (1.8981ms)
+✔ verification rejects foreign member (1.8463ms)
+✔ verification rejects duplicate member (1.8463ms)
+✔ verification rejects foreign theme (1.9194ms)
+✔ verification rejects missing response (1.8317ms)
+✔ verification rejects mismatched theme sentiment (1.8185ms)
+✔ verification rejects unsupported conclusion (2.1797ms)
+✔ verification rejects demographic stereotype (1.8448ms)
+✔ verification rejects fabricated method (1.7794ms)
+✔ verification rejects invented limitations (1.8663ms)
+✔ verification rejects fabricated diagnostic (1.9645ms)
+✔ original source cell checks reject fabricated, changed, joined-field and normalized quotes (1.5369ms)
+✔ empty and duplicate source datasets cannot be published (2.2786ms)
+✔ invalid cached model claims regenerate and validated replacements are cached (5.322ms)
+✔ nonfinite recommendation claims cannot exploit JSON hash null equivalence (2.7845ms)
+✔ untrusted JSON delimiters cannot become roles, schema, instructions or executable markup (0.1763ms)
+✔ twelve adversarial payloads remain data and ten hostile output mutations are rejected (23.5191ms)
+✔ unknown/forged-status errors and historical failures do not expose secret-bearing messages (0.8883ms)
+✔ structured error logging drops PostgreSQL row details, messages, stacks and nested causes (0.5797ms)
+ℹ tests 413
+ℹ suites 0
+ℹ pass 412
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 26166.5739

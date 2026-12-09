@@ -2,9 +2,9 @@
 
 Implemented 8 December 2026. Scope: Ollama adapter/configuration, additive vector-cache migration, worker integration, tests and setup. This report records step 1's historical state. Step 2 subsequently adds the provider-aware live evaluator; see [LOCAL_EVALUATION.md](LOCAL_EVALUATION.md). Existing deterministic metrics remain fixture-only.
 
-Current new analyses use the user-approved **`everwell-analysis-v2-labels`** policy, with six-word/64-character labels, required 160-character factual descriptions, a neutral discard placeholder and bounded untrusted retry feedback. The historical table below records step 1; the original safety guard is unchanged. See [the approved fix](LABEL_DIAGNOSTIC_PLAN.md). Saved v1 analyses retain their original contract.
+Current normal runtime uses classification prompt `everwell-analysis-v3-classification`, label prompt `everwell-analysis-v2-labels`, policy `id-complete-v2-split`, batch 5 and timeout 240000 ms. C01 remains opt-in/unreviewed. The table below preserves the historical Step 1 defaults; use the current README and `.env.example` for setup.
 
-## Configuration and identity
+## Configuration and identity (historical Step 1 table)
 
 New `.env.example` and Compose defaults select Ollama. The JavaScript configuration's absent-provider fallback remains OpenAI for compatibility with old integrations; **set `LLM_PROVIDER=ollama` explicitly** for local operation. Existing queued snapshots lacking a provider stay OpenAI and are not retargeted to different models. Do not resume such jobs expecting local inference; start a new analysis from the ready survey with the local settings. No provider switches after a failure and no runtime fixture fallback exists.
 
@@ -65,7 +65,7 @@ OLLAMA_BASE_URL=http://localhost:11434
 OLLAMA_LLM_MODEL=qwen2.5:7b-instruct
 OLLAMA_EMBEDDING_MODEL=nomic-embed-text
 EMBEDDING_DIMENSIONS=768
-OLLAMA_TIMEOUT_MS=120000
+OLLAMA_TIMEOUT_MS=240000
 OLLAMA_CONTEXT_LENGTH=8192
 OLLAMA_MAX_OUTPUT_TOKENS=4096
 ```

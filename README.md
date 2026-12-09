@@ -6,7 +6,11 @@ Node.js 24 + Express modular monolith, EJS pages, PostgreSQL 17 + pgvector, Post
 
 Phases 1–6 are implemented: authentication and tenant isolation, CSV ingestion, theme/sentiment analysis, gap detection and recommendation hypotheses, evidence verification, and the six integrated frontend screens with JSON/CSV exports. Phase 7 has not started.
 
-The complete regression suite passes **360 tests**, with **0 failed and 0 skipped**. The full 300-row Ollama resume completed in 117.34 minutes, recovering 3 split nodes across 2 rejected original batches. Existing v1 cache rows retain their provenance; new classifications use id-complete-v2-split and unchanged v3 prompts/guards. **The baseline now has user-confirmed alignment:** theme precision 100% throughout, support recall 88.46% and other recalls 100%; sentiment accuracy 72.67%. Source/numerical verification passed, which does not establish semantic correctness. Step C C01 is an unpromoted opt-in preview merging identical support labels; its changed clusters are awaiting a new human mapping. No experimental quality result is claimed. Follow [PROGRESS.md](docs/PROGRESS.md) and the generated [RESULTS.md](docs/RESULTS.md). Public conversion/probe tools are prepared; public data and live injection runs, later comparison/reproducibility/performance work, Docker boot, visual browser checks and native PostgreSQL concurrency remain unverified/incomplete.
+The scored historical resumed 300-row Ollama baseline has user-confirmed alignment: theme precision 100% throughout, support recall 88.46% and other recalls 100%; overall sentiment accuracy **72.67%**. Accepted quote/numerical verification passed, which does not establish semantic correctness. The synthetic data repeats sentence templates; trust has only 3 respondents. C02 recovered six support omissions after inspecting this same corpus (in-sample, not independent evidence). C03 is a documented negative result: 73.00% versus 72.67%, one corrected respondent; production defaults unchanged.
+
+Long evaluation jobs were stopped by decision. Approach (b): **extraction stage completed; classification not completed; not scored**. Its extraction omitted a distinct trust theme; partial artifacts and caches are preserved. Fresh reproducibility and dedicated timing are skipped by decision; reproducibility evidence is cached/backend replay only. No measured end-to-end timing beyond the historical resumed run is claimed. The official Amazon 1000-row source/import are retained, but first-300 inference is **not run** because its 2-5 hour estimate failed the under-3-hour condition. Live injection completed: 12 pairs, 15 terminal rejections and 11 incomparable pairs; per-case findings and disclosure audit are in docs/RESULTS_APPENDIX.md. No tuning.
+
+The complete regression suite has **412 passing tests, 0 failed and 1 skipped (413 total)** on Node v24.14.0. The native concurrency test is skipped because no disposable PostgreSQL/Docker is available. See [TESTING.md](docs/TESTING.md), [the manual browser checklist](docs/MANUAL_TEST_CHECKLIST.md) and the generated [RESULTS.md](docs/RESULTS.md).
 
 Start with [Docker setup](#docker-setup-recommended), then follow the [frontend workflow](#phase-6-frontend-workflow-and-verified-exports). For verification, run `npm ci` followed by `npm test`; no API key or Docker is required for the test suite. See the [Phase 6 report](docs/PHASE6_REPORT.md) for the changed-file inventory, screen coverage and remaining limitations.
 
@@ -16,7 +20,34 @@ New `.env.example` and Compose defaults select `LLM_PROVIDER=ollama`, `qwen2.5:7
 
 For native Node, use `OLLAMA_BASE_URL=http://localhost:11434`. Compose uses the separate `OLLAMA_DOCKER_BASE_URL=http://ollama:11434` with its optional `ollama` profile, or `http://host.docker.internal:11434` for Ollama on the host. Start Ollama and pull both models before starting a new analysis. Apply migration `007_embedding_dimensions.sql` through the existing migration service or `npm run db:setup`; existing data and 1,536-dimensional vectors remain intact.
 
-The application worker and live evaluation CLI now support Ollama. See [Step 2 local evaluation](docs/LOCAL_EVALUATION.md) for the exact commands, model-specific artifacts, timing/rejection accounting and mandatory user-reviewed cluster alignment. Scoring remains blocked until the user confirms mappings; no local quality metrics or alignment decisions are fabricated. Algorithm tuning and steps 3–8 remain pending.
+The application worker and live evaluation CLI support Ollama. The published baseline has user-confirmed mappings and saved live scores. C01 is a separate, unmeasured cluster-merge preview with confirmed mapping; it is not active in normal runtime. See [local evaluation](docs/LOCAL_EVALUATION.md), [current progress](docs/PROGRESS.md) and [the experiment ledger](docs/DISCOVERY_EXPERIMENTS.md).
+
+## Evaluate the saved baseline safely
+
+The committed scored baseline uses classification prompt `everwell-analysis-v3-classification`, label prompt `everwell-analysis-v2-labels`, policy `id-complete-v2-split` and algorithm `sentence-centroid-cosine-v1`. Local defaults are batch 5, temperature 0, seed 42, context 8192, output cap 4096 and a 240-second timeout. C01's v2 merge algorithm/v4 classification contract is opt-in only; its mapping was confirmed, but its partial live classification was stopped unscored.
+
+From a fresh clone, these commands use committed artifacts and make no model calls:
+
+~~~powershell
+npm ci
+$env:LLM_PROVIDER='ollama'
+npm run evaluate -- --score
+node scripts/generate-results.js
+node --test --test-concurrency=1 tests/*.test.js
+~~~
+
+Scoring the existing baseline is permitted by its saved user-confirmed alignment. New analyses need their own review. To generate a **new** 300-row live run:
+
+~~~powershell
+$env:LLM_PROVIDER='ollama'
+$env:CLASSIFICATION_BATCH_SIZE='5'
+$env:OLLAMA_TIMEOUT_MS='240000'
+npm run evaluate -- --live --max-seconds=14400
+~~~
+
+This changes the latest-run manifest and creates a new unreviewed alignment template. Keep the existing baseline if you only want to inspect its results. CPU execution may take hours; the saved 117.34-minute run reused validated cache and is not a fresh performance benchmark. No mock or paid-provider fallback occurs.
+
+A clean-checkout integration test verifies baseline scoring/report generation with no private cache, credentials or reachable model server. Private `tmp/` caches and `evaluation/diagnostics/` raw captures are intentionally excluded from Git. Cache-dependent commands such as `analyse-scored-errors.js` and `prepare-merge-experiment.js` require the original local cache; a fresh clone should read their committed reports/previews, or create a separate new live run first. Do not rerun previews expecting private cache files to have been published.
 
 ## Scope and assumptions
 
@@ -36,7 +67,7 @@ docker compose up --build -d
 docker compose logs app worker migrate
 ```
 
-The migration service applies `006_questionnaire_versions.sql` and questionnaire INSERT grants. This additive migration makes saved versions immutable without resetting data. First-time users should follow the Docker setup below and run the existing seed profile. Local Node setup uses `npm run db:setup`, `npm run db:seed`, `npm start` and `npm run worker` with the configured owner/app/worker URLs.
+The migration service applies all pending migrations, including `006_questionnaire_versions.sql`, `007_embedding_dimensions.sql` and restricted-role grants. These additive migrations preserve saved questionnaire versions and existing vector-cache rows without resetting data. First-time users should follow the Docker setup below and run the existing seed profile. Local Node setup uses `npm run db:setup`, `npm run db:seed`, `npm start` and `npm run worker` with the configured owner/app/worker URLs.
 
 1. Log in at http://localhost:3000/login using the company slug and seeded account below. Admin can save company context under **Questionnaire**; Analyst can read it; Viewer reads results. Company profile and goals are required. Optional playbook-area declarations support evidence comparisons without becoming verified company facts.
 2. Changes append a questionnaire version. Unchanged/double submissions reuse the version. A stale edit shows a conflict and retains the draft; reload and merge before saving. Existing analyses retain their starting version.
@@ -110,11 +141,11 @@ Questionnaire comparisons accept optional structured context:
 
 Area keys are the six rule IDs from the playbook. Expectations are `strong`, `improve` or `not_offered`; targets are fractions in [0,1]. Existing arbitrary text context can be cited by JSON pointer when it mentions a topic, but the engine does not infer company strengths/availability from free text. No context -> uncertainty; no supported theme -> coverage hypothesis, never proof of a missing capability. Every recommendation remains a hypothesis even if the supporting survey gap is evidence-backed.
 
-`npm run evaluate:phase4` runs the existing 300-row CSV through the deterministic Phase 3 fixture and the real Phase 4 engine, using an explicitly synthetic versioned questionnaire. It reads ground truth only afterward, requires no credits, and saves separate `evaluation/phase4-deterministic-*.json` artifacts. [Phase 4 report](docs/PHASE4_REPORT.md) records actual trigger counts, missed triggers, evidence coverage, false-positive examples and limits. Live AI evaluation remains unverified; Phase 4 does not mask the Phase 3 fixture's missing Personalisation/Trust themes.
+`npm run evaluate:phase4` runs the existing 300-row CSV through the deterministic Phase 3 fixture and the real Phase 4 engine, using an explicitly synthetic versioned questionnaire. It reads ground truth only afterward, requires no credits, and saves separate `evaluation/phase4-deterministic-*.json` artifacts. [Phase 4 report](docs/PHASE4_REPORT.md) records actual trigger counts, missed triggers, evidence coverage, false-positive examples and limits. Live end-to-end recommendation quality remains unverified; the scored Ollama baseline above covers core themes/sentiment. Phase 4 does not mask the Phase 3 fixture's missing Personalisation/Trust themes.
 
 ## Phase 3 run and evaluate
 
-Keep existing database/upload volumes and `.env` secrets. Add the analysis variables from `.env.example`; put `OPENAI_API_KEY` only in the private `.env`/worker environment. Compose passes it only to the worker. No key enters frontend templates, prompts, result metadata or source control.
+Keep existing database/upload volumes and `.env` secrets. Add the analysis variables from `.env.example`. Ollama requires no API key. If explicitly selecting OpenAI, put `OPENAI_API_KEY` only in the private `.env`/worker environment. Compose passes it only to the worker. No key enters frontend templates, prompts, result metadata or source control.
 
 ```sh
 npm ci
@@ -127,17 +158,19 @@ Open a **ready** survey's validation report, choose **Start background analysis*
 
 The deterministic benchmark uses only the canned provider in `tests/fixtures/analysis-provider.js` and makes no API calls. Its scores test pipeline/evaluator mechanics and are **not live AI quality**. Saved output and measured precision/recall are in `evaluation/phase3-deterministic-analysis.json` and `evaluation/phase3-deterministic-metrics.json`. See [Phase 3 completion report](docs/PHASE3_REPORT.md) for results, limits and exact file inventory.
 
-Live evaluation is optional and currently blocked by exhausted API credits. No live success or quality score is claimed. Once credits and a valid private credential are available:
+**Optional OpenAI evaluation (separate from the completed local baseline):** this account's recorded OpenAI run was blocked by exhausted credits and remains unverified. Only use this route when you deliberately select OpenAI and configure credentials privately. The local workflow above needs no credits.
 
-```sh
+~~~powershell
+$env:LLM_PROVIDER='openai'
 npm run evaluate -- --live
-```
+~~~
 
-This runs only the synthetic CSV, never supplies its ground truth to the engine, and saves live output separately. Copy the generated `evaluation/theme-alignment.template.json` to `evaluation/theme-alignment.json`, review each cluster label against the planted categories (`ui_clutter`, `personalisation`, `pricing`, `trust`, `support_delay`), fill `mappings` (use null for unmatched themes) and set `reviewed=true`. Then:
+The OpenAI route uses `evaluation/theme-alignment.template.json` and a user-confirmed `evaluation/theme-alignment.json`; Ollama uses its separate model/date-specific files. Review the correct run's clusters against the planted categories, using null for unmatched themes. Set reviewed=true only after actual confirmation, then score using the same explicit provider:
 
-```sh
+~~~powershell
+$env:LLM_PROVIDER='openai'
 npm run evaluate -- --score
-```
+~~~
 
 The alignment is bound to the exact result hash; several clusters may map to one truth category, with respondents deduplicated when scoring. Missing categories count as false negatives. `--fresh` bypasses evaluation caches; use it only when you intend to regenerate results. Synthetic fixture evaluation is never automatically substituted for a failed live run.
 
@@ -210,21 +243,44 @@ node -e "const c=require('node:crypto'); for(const k of ['POSTGRES_PASSWORD','AP
 
 Put the generated values into `.env`. Use hex passwords for the three database roles so they are safe in connection URLs. `DATABASE_URL` is ignored by Compose; for local CLI access set it to `postgres://everwell:<POSTGRES_PASSWORD>@localhost:5432/everwell`.
 
-For the new free-local configuration, start the optional Ollama service and download its models first (one-time model downloads):
+Choose **one** Ollama connection mode before starting the application.
 
-```sh
+**Existing Ollama on this Windows host:** set these values in your private `.env`, keeping database/session secrets:
+
+~~~dotenv
+LLM_PROVIDER=ollama
+OLLAMA_BASE_URL=http://localhost:11434
+OLLAMA_DOCKER_BASE_URL=http://host.docker.internal:11434
+~~~
+
+Verify the host service over HTTP (the Ollama CLI need not be on PATH):
+
+~~~powershell
+Invoke-RestMethod http://localhost:11434/api/version
+Invoke-RestMethod http://localhost:11434/api/tags
+~~~
+
+Both configured models must already be installed. Containers use the Docker origin, not their own localhost. Host Ollama must accept connections from Docker; if host networking/firewall prevents that, use the container mode below.
+
+**Ollama in Docker instead:** set `OLLAMA_DOCKER_BASE_URL=http://ollama:11434`. Stop a host service using port 11434 before starting this alternative. The optional service is not started by plain `docker compose up`:
+
+~~~sh
 docker compose --profile ollama up -d ollama
 docker compose exec ollama ollama pull qwen2.5:7b-instruct
 docker compose exec ollama ollama pull nomic-embed-text
-```
+~~~
 
-Then run the commands below. Existing installations can retain a running Ollama container or use host Ollama through `OLLAMA_DOCKER_BASE_URL=http://host.docker.internal:11434`. No GPU is requested by the basic Compose profile; CPU inference can be slow. Full host instructions and cloud-disable settings are in [LOCAL_PROVIDER.md](docs/LOCAL_PROVIDER.md).
+Models installed on the host are not automatically installed in the container's separate persistent model volume. No GPU is requested by this basic profile. See [LOCAL_PROVIDER.md](docs/LOCAL_PROVIDER.md) for cloud-disable/service settings.
 
-```sh
+After either model connection is ready, start and seed the application:
+
+~~~sh
 docker compose up --build -d
 docker compose --profile tools run --rm seed
-docker compose logs app worker
-```
+docker compose logs app worker migrate
+~~~
+
+The shorter Compose commands in the phase-specific sections assume you have already selected and prepared one of these modes.
 
 Open http://localhost:3000. Migrations and restricted database role provisioning run before the app and worker start. `/health` checks database connectivity.
 

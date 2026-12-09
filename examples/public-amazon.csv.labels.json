@@ -1,0 +1,6005 @@
+{
+  "sourceHash": "6ca35992b49ad262c19b9026b7a79413fa9ca58ee55e3b94b49f27027aa891cc",
+  "responses": [
+    {
+      "respondentId": "uci-amazon-0001",
+      "text": "So there is no way for me to plug it in here in the US unless I go by a converter.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0002",
+      "text": "Good case, Excellent value.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0003",
+      "text": "Great for the jawbone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0004",
+      "text": "Tied to charger for conversations lasting more than 45 minutes.MAJOR PROBLEMS!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0005",
+      "text": "The mic is great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0006",
+      "text": "I have to jiggle the plug to get it to line up right to get decent volume.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0007",
+      "text": "If you have several dozen or several hundred contacts, then imagine the fun of sending each of them one by one.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0008",
+      "text": "If you are Razr owner...you must have this!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0009",
+      "text": "Needless to say, I wasted my money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0010",
+      "text": "What a waste of money and time!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0011",
+      "text": "And the sound quality is great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0012",
+      "text": "He was very impressed when going from the original battery to the extended battery.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0013",
+      "text": "If the two were seperated by a mere 5+ ft I started to notice excessive static and garbled sound from the headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0014",
+      "text": "Very good quality though",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0015",
+      "text": "The design is very odd, as the ear \"clip\" is not very comfortable at all.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0016",
+      "text": "Highly recommend for any one who has a blue tooth phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0017",
+      "text": "I advise EVERYONE DO NOT BE FOOLED!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0018",
+      "text": "So Far So Good!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0019",
+      "text": "Works great!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0020",
+      "text": "It clicks into place in a way that makes you wonder how long that mechanism would last.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0021",
+      "text": "I went on Motorola's website and followed all directions, but could not get it to pair again.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0022",
+      "text": "I bought this to use with my Kindle Fire and absolutely loved it!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0023",
+      "text": "The commercials are the most misleading.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0024",
+      "text": "I have yet to run this new battery below two bars and that's three days without charging.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0025",
+      "text": "I bought it for my mother and she had a problem with the battery.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0026",
+      "text": "Great Pocket PC / phone combination.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0027",
+      "text": "I've owned this phone for 7 months now and can say that it's the best mobile phone I've had.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0028",
+      "text": "I didn't think that the instructions provided were helpful to me.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0029",
+      "text": "People couldnt hear me talk and I had to pull out the earphone and talk on the phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0030",
+      "text": "Doesn't hold charge.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0031",
+      "text": "This is a simple little phone to use, but the breakage is unacceptible.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0032",
+      "text": "This product is ideal for people like me whose ears are very sensitive.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0033",
+      "text": "It is unusable in a moving car at freeway speed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0034",
+      "text": "I have two more years left in this contract and I hate this phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0035",
+      "text": "Car charger as well as AC charger are included to make sure you never run out of juice.Highy recommended",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0036",
+      "text": "You need at least 3 mins to get to your phone book from the time you first turn on the phone.Battery life is short.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0037",
+      "text": "It has kept up very well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0038",
+      "text": "Poor Talk Time Performance.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0039",
+      "text": "The case is great and works fine with the 680.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0040",
+      "text": "worthless product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0041",
+      "text": "It has a great camera thats 2MP, and the pics are nice and clear with great picture quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0042",
+      "text": "I was not impressed by this product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0043",
+      "text": "Nice headset priced right.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0044",
+      "text": "I only hear garbage for audio.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0045",
+      "text": "Excellent bluetooth headset.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0046",
+      "text": "It has all the features I want",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0047",
+      "text": "Who in their right mind is gonna buy this battery?.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0048",
+      "text": "AFTER ARGUING WITH VERIZON REGARDING THE DROPPED CALLS WE RETURNED THE PHONES AFTER TWO DAYS.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0049",
+      "text": "This case seems well made.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0050",
+      "text": "Disappointed with battery.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0051",
+      "text": "Not loud enough and doesn't turn on like it should.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0052",
+      "text": "good protection and does not make phone too bulky.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0053",
+      "text": "A usable keyboard actually turns a PDA into a real-world useful machine instead of just a neat gadget.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0054",
+      "text": "This phone is pretty sturdy and I've never had any large problems with it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0055",
+      "text": "I love this thing!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0056",
+      "text": "Everything about it is fine and reasonable for the price i.e.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0057",
+      "text": "VERY DISAPPOINTED.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0058",
+      "text": "I even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0059",
+      "text": "I have been very happy with the 510 and have had NO complaints from any one regarding my sound quality on their end.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0060",
+      "text": "The buttons for on and off are bad.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0061",
+      "text": "Essentially you can forget Microsoft's tech support.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0062",
+      "text": "I really recommend this faceplates since it looks very nice, elegant and cool.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0063",
+      "text": "These headphones were a great find - and I think they are perhaps the best purchase I've made in the last several years - seriously.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0064",
+      "text": "Buy a different phone - but not this.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0065",
+      "text": "You have to hold the phone at a particular angle for the other party to hear you clearly.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0066",
+      "text": "The one big drawback of the MP3 player is that the buttons on the phone's front cover that let you pause and skip songs lock out after a few seconds.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0067",
+      "text": "A week later after I activated it, it suddenly died.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0068",
+      "text": "It feels more comfortable than most headsets because I wear glasses and that gets in the way sometimes.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0069",
+      "text": "Great for iPODs too.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0070",
+      "text": "This device is great in several situations:1.)",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0071",
+      "text": "Mic Doesn't work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0072",
+      "text": "Even in my BMW 3 series which is fairly quiet, I have trouble hearing what the other person is saying.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0073",
+      "text": "Great choice!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0074",
+      "text": "Nice docking station for home or work.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0075",
+      "text": "This is a beautiful phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0076",
+      "text": "Love this product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0077",
+      "text": "Do Not Buy for D807...wrongly advertised for D807.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0078",
+      "text": "This is a great little item.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0079",
+      "text": "I love this phone , It is very handy and has a lot of features .",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0080",
+      "text": "I purchased this and within 2 days it was no longer working!!!!!!!!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0081",
+      "text": "I wear it everyday and it holds up very well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0082",
+      "text": "Not a good bargain.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0083",
+      "text": "Well packaged, arrived on time, and works as intended.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0084",
+      "text": "The battery runs down quickly.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0085",
+      "text": "This item worked great, but it broke after 6 months of use.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0086",
+      "text": "The headsets are easy to use and everyone loves them.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0087",
+      "text": "This phone works great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0088",
+      "text": "The construction of the headsets is poor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0089",
+      "text": "Product was excellent and works better than the verizon one and Boy was it cheaper!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0090",
+      "text": "The phone loads super!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0091",
+      "text": "For a product that costs as much as this one does, I expect it to work far better and with greater ease than this thing does.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0092",
+      "text": "Made very sturdy.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0093",
+      "text": "Worked great!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0094",
+      "text": "The ear buds only play music in one ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0095",
+      "text": "Dont waste your money...",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0096",
+      "text": "Will order from them again!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0097",
+      "text": "If you plan to use this in a car forget about it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0098",
+      "text": "I found this product to be waaay too big.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0099",
+      "text": "Best I've found so far .... I've tried 2 other bluetooths and this one has the best quality (for both me and the listener) as well as ease of using.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0100",
+      "text": "I'm very disappointed with my decision.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0101",
+      "text": "Integrated seamlessly with the Motorola RAZR phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0102",
+      "text": "Buyer Beware, you could flush money right down the toilet.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0103",
+      "text": "Definitely a bargain.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0104",
+      "text": "The price was very good and with the free shipping and all it was a good purchase.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0105",
+      "text": "I received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0106",
+      "text": "Pros:-Good camera - very nice pictures , also has cool styles like black and white, and more.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0107",
+      "text": "That's a huge design flaw (unless I'm not using it correctly, which I don't think is the case).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0108",
+      "text": "I love my 350 headset.. My Jabra350 bluetooth headset is great, the reception is very good and the ear piece is a comfortable fit.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0109",
+      "text": "The camera, although rated at an impressive 1.3 megapixels, renders images that fall well below expectations of such a relatively high resolution.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0110",
+      "text": "I purcashed this for the car charger and it does not work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0111",
+      "text": "Sound quality on both end is excellent, I use headset to call my wife and ask my wife to use headset to call me !2.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0112",
+      "text": "This phone is slim and light and the display is beautiful.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0113",
+      "text": "its a little geeky but i think thats its sex on toast and it rocks and oozes sex right down to its battery embedded sleek stylish leather case.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0114",
+      "text": "Great product, fast shipping!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0115",
+      "text": "Absolutely great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0116",
+      "text": "The keyboard is a nice compromise between a full QWERTY and the basic cell phone number keypad.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0117",
+      "text": "i got this phone around the end of may and i'm completely unhappy with it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0118",
+      "text": "It is very comfortable on the ear.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0119",
+      "text": "It has been a winner for us.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0120",
+      "text": ")Setup couldn't have been simpler.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0121",
+      "text": "I've tried several different earpieces for my cell phone and this Jabra one is the first one I've found that fits my ear comfortably.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0122",
+      "text": "Could not get strong enough signal.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0123",
+      "text": "Iam very pleased with my purchase.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0124",
+      "text": "Bad Quality.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0125",
+      "text": "Gets the job done.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0126",
+      "text": "Great audio!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0127",
+      "text": "Basically the service was very bad.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0128",
+      "text": "it did not work in my cell phone plug i am very up set with the charger!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0129",
+      "text": "I've only had my bluetooth for a few weeks, but I really like it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0130",
+      "text": "The BT headset was such a disapoinment.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0131",
+      "text": "It is so small and you don't even realize that it is there after a while of getting used to it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0132",
+      "text": "The accompanied software is almost brilliant.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0133",
+      "text": "Headset works great & was packaged nicely to avoid any damage.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0134",
+      "text": "!I definitly recommend!!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0135",
+      "text": "Buyer--Be Very Careful!!!!!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0136",
+      "text": "The majority of the Logitech earbud headsets failed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0137",
+      "text": "Very good stuff for the price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0138",
+      "text": "My headset works just peachy-keen.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0139",
+      "text": "In my house I was getting dropped coverage upstairs and no coverage in my basement.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0140",
+      "text": "Voice recognition is tremendous!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0141",
+      "text": "What a waste.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0142",
+      "text": "During several different 2 minute calls, I experienced 5 drops and it was in an area that had 5 bars.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0143",
+      "text": "I was not happy with this item.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0144",
+      "text": "very disappointed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0145",
+      "text": "The phone takes FOREVER to charge like 2 to 5 hours literally.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0146",
+      "text": "I got this phone on reccomendation from a relative and I'm glad I did.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0147",
+      "text": "What a waste of time!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0148",
+      "text": "Its reception is very very poor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0149",
+      "text": "Items stated as included from the description ARE NOT INCLUDED.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0150",
+      "text": "After 3 months, screen just went black all of a sudden.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0151",
+      "text": "I Was Hoping for More.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0152",
+      "text": "Audio Quality is poor, very poor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0153",
+      "text": "I had absolutely no problem with this headset linking to my 8530 Blackberry Curve!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0154",
+      "text": "I know that sounds funny, but to me it seemed like sketchy technology that wouldn't work well.Well, this one works great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0155",
+      "text": "I've bought $5 wired headphones that sound better than these.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0156",
+      "text": "This phone is very fast with sending any kind of messages and web browsing is significantly faster than previous phones i have used.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0157",
+      "text": "Nice quality build, unlike some cheap s*** out there.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0158",
+      "text": "This item is fantastic and works perfectly!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0159",
+      "text": "And I just love the colors!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0160",
+      "text": "W810i is just SUPERB.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0161",
+      "text": "All I can do is whine on the Internet, so here it goes.The more I use the thing the less I like it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0162",
+      "text": "Great charger.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0163",
+      "text": "This is essentially a communications tool that does not communicate.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0164",
+      "text": "Works like a charm; it work the same as the one I got with the phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0165",
+      "text": "I still maintain that monkeys shouldn't make headphones, we just obviously don't share enough DNA to copy the design over to humans.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0166",
+      "text": "Great Value.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0167",
+      "text": "Doesn't work at all.. I bougth it for my L7c and its not working.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0168",
+      "text": "The look of it is very sharp and the screen is nice and clear, with great graphics.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0169",
+      "text": "doesn't last long.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0170",
+      "text": "One thing I hate is the mode set button at the side.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0171",
+      "text": "EXCELLENT SERVICE!!!!!!!!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0172",
+      "text": "Thank you for wasting my money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0173",
+      "text": "How can that be?The audio quality is poor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0174",
+      "text": "The iGo chargers and tips are really great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0175",
+      "text": "The file browser offers all the options that one needs.Handsfree is great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0176",
+      "text": "Superb Phone on a Great Network.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0177",
+      "text": "I connected my wife's bluetooth,(Motorola HS850) to my phone and it worked like a charm whether the phone was in my pocket or the case.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0178",
+      "text": "I put the latest OS on it (v1.15g), and it now likes to slow to a crawl and lock up every once in a while.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0179",
+      "text": "It only recognizes the Phone as its storage device.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0180",
+      "text": "If you like a loud buzzing to override all your conversations, then this phone is for you!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0181",
+      "text": "Don't buy this product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0182",
+      "text": "I've had this bluetoooth headset for some time now and still not comfortable with the way it fits on the ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0183",
+      "text": "The sound quality is good and functionality is awesome.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0184",
+      "text": "I have this phone and it is a thorn in my side, I really abhor it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0185",
+      "text": "I recently had problems where I could not stay connected for more than 10 minutes before being disconnected.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0186",
+      "text": "Incredible!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0187",
+      "text": "Design Flaw?.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0188",
+      "text": "Great phone!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0189",
+      "text": "Waste of 13 bucks.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0190",
+      "text": "But when I check voice mail at night, the keypad backlight turns off a few seconds into the first message, and then I'm lost.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0191",
+      "text": "The replacement died in a few weeks.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0192",
+      "text": "Any ring tone..Overall good phone to buy..",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0193",
+      "text": "Lately they have been extremely nice and helpful on the phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0194",
+      "text": "I have had problems wit hit dropping signal and more.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0195",
+      "text": "Not impressed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0196",
+      "text": "Light weight, I hardly notice it is there.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0197",
+      "text": "You'll love how thin it is.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0198",
+      "text": "Bad Choice.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0199",
+      "text": "The pleather case doesn't fit.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0200",
+      "text": "useless phone, simply deaf.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0201",
+      "text": "The color is even prettier than I thought it would be, and the graphics are incredibly sharp.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0202",
+      "text": "All in all I think it was a good investment.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0203",
+      "text": "It makes very strange ticking noises before it ends the call.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0204",
+      "text": "The best electronics of the available FM Transmitters.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0205",
+      "text": "Battery lasts only a few hours.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0206",
+      "text": "great headset, very impressed - H500.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0207",
+      "text": "The \"1.2\" mega pixel camera, being a part of a phone, is reasonably good7.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0208",
+      "text": "I've had this for nearly 2 years and it has worked great for me.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0209",
+      "text": "Good transmit audio.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0210",
+      "text": "We are sending it back.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0211",
+      "text": "I did not bother contacting the company for few dollar product but I learned the lesson that I should not have bought this form online anyway.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0212",
+      "text": "If you hate earbugs, avoid this phone by all means.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0213",
+      "text": "Great price also!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0214",
+      "text": "The range is very decent, I've been able to roam around my house with the phone in the living room with no reception/sound quality issues.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0215",
+      "text": "fast service.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0216",
+      "text": "I would highly recommend this.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0217",
+      "text": "I would recommend this.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0218",
+      "text": "I also didn't like the \"on\" button, it felt like it would crack with use.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0219",
+      "text": "WORST PHONE EVER.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0220",
+      "text": "I'm still infatuated with this phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0221",
+      "text": "Freezes frequently4.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0222",
+      "text": "It's kind of embarrassing to use because of how it looks and mostly it's embarrassing how child-like the company is.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0223",
+      "text": "Simple, lightweight and great fit.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0224",
+      "text": "All in all, I'd expected a better consumer experience from Motorola.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0225",
+      "text": "There's a horrible tick sound in the background on all my calls that I have never experienced before.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0226",
+      "text": "These are certainly very comfortable and functionality is decent.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0227",
+      "text": "I usually don't like headbands but this one is very lightweight & doesn't mess up my hair.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0228",
+      "text": "I'm a bit disappointed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0229",
+      "text": "I have had this phone for over a year now, and I will tell you, its not that great.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0230",
+      "text": "I ordered this for sony Ericsson W810i but I think it only worked once (thats when I first used it).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0231",
+      "text": "The battery is completely useless to me.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0232",
+      "text": "What a big waste of time.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0233",
+      "text": "Don't waste your $$$ on this one.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0234",
+      "text": "Great sound and service.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0235",
+      "text": "Really pleased with this product so far.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0236",
+      "text": "One of my favorite purchases ever.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0237",
+      "text": "best bluetooth on the market.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0238",
+      "text": "Authentic leather with nice shine and comfort .I recommend you this case !!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0239",
+      "text": "I was very excited to get this headset because I thought it was really cute.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0240",
+      "text": "Do not make the same mistake as me.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0241",
+      "text": "Big Disappointment with calendar sync.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0242",
+      "text": "the phone was unusable and was not new.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0243",
+      "text": "Worst Customer Service Ever.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0244",
+      "text": "No additional ear gels provided, and no instructions whatsoever.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0245",
+      "text": "It defeats the purpose of a bluetooth headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0246",
+      "text": "Worth every penny.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0247",
+      "text": "Excellent wallet type phone case.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0248",
+      "text": "Nice headphones for the price and they work great!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0249",
+      "text": "Internet is excrutiatingly slow.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0250",
+      "text": "It is very comfortable to wear as well, which is probably the most important aspect about using a case.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0251",
+      "text": "It's fits like a glove and is strong, secure, and durable.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0252",
+      "text": "O my gosh the best phone I have ever had.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0253",
+      "text": "It's very attractive and appears to be of good quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0254",
+      "text": "I love all the features and form factor.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0255",
+      "text": "This product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0256",
+      "text": "poor quality and service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0257",
+      "text": "The cable looks so thin and flimsy, it is scary.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0258",
+      "text": "Great Earpiece.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0259",
+      "text": "Excellent hands free tool.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0260",
+      "text": "Great for using with your home stereo.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0261",
+      "text": "Good product - incredible value.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0262",
+      "text": "Only had this a month but it's worked flawlessly so far.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0263",
+      "text": "Works great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0264",
+      "text": "Absolutel junk.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0265",
+      "text": "THAT one didn't work either.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0266",
+      "text": "Battery life is real good.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0267",
+      "text": "Returned 8 hours later.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0268",
+      "text": "It's a great item.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0269",
+      "text": "Don't waste your money!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0270",
+      "text": "Love this headset!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0271",
+      "text": "Not only will it drain your player, but may also potentially fry it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0272",
+      "text": "Worked perfectly!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0273",
+      "text": "Unreliable - I'm giving up.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0274",
+      "text": "I gave it 5 stars because of the sound quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0275",
+      "text": "Avoid this one if you can.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0276",
+      "text": "Reversible plug works great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0277",
+      "text": "I wasted my little money with this earpiece.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0278",
+      "text": "Very good phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0279",
+      "text": "Best of all is the rotating feature, very helpful.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0280",
+      "text": "Comfort for our whole family.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0281",
+      "text": "Good product, good seller.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0282",
+      "text": "I love this bluetooth!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0283",
+      "text": "First of all, it doesn't wear well.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0284",
+      "text": "I am very impressed with this headset from Plantronics.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0285",
+      "text": "I got it because it was so small and adorable.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0286",
+      "text": "Great phone!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0287",
+      "text": "I wouldn't recommend buying this product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0288",
+      "text": "Piece of Junk.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0289",
+      "text": "Poorly contstruct hinge.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0290",
+      "text": "This item is great, installed it, let it charged up overnite and it has been working good every since with no problems",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0291",
+      "text": "Great Phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0292",
+      "text": "Don't buy it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0293",
+      "text": "Excellent Phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0294",
+      "text": "DO NOT PURCHASE THIS PHONE.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0295",
+      "text": "The voice recognition thru the handset is excellent.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0296",
+      "text": "This is hands down the best phone I've ever had.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0297",
+      "text": "Works great, when my cat attacked the phone he scratched the protective strip instead of destroying the screen.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0298",
+      "text": "This one works and was priced right.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0299",
+      "text": "Customer service was terrible.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0300",
+      "text": "Battery life still not long enough in Motorola Razor V3i.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0301",
+      "text": "Sending it back.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0302",
+      "text": "Now I know that I made a wise decision.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0303",
+      "text": "Someone shouldve invented this sooner.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0304",
+      "text": "Good price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0305",
+      "text": "Everything worked on the first try.The device was certainly engineered in a clever way and the construction feels good.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0306",
+      "text": "I received it quickly and it works great!!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0307",
+      "text": "Has been working great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0308",
+      "text": "As many people complained, I found this headset's microphone was very weak.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0309",
+      "text": "My 5-year old Nokia 2160 from Tracfone holds the charge a lot better than this.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0310",
+      "text": "They do not care about the consumer one bit.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0311",
+      "text": "This is a good battery, and it got here really fast.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0312",
+      "text": "The instruction manual is lacking.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0313",
+      "text": "Also its slim enough to fit into my alarm clock docking station without removing the case.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0314",
+      "text": "Phone now holds charge like it did when it was new.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0315",
+      "text": "The battery is unreliable as well as the service use antena.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0316",
+      "text": "It's uncomfortable and the sound quality is quite poor compared with the phone (Razr) or with my previous wired headset (that plugged into an LG).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0317",
+      "text": "We have gotten a lot of compliments on it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0318",
+      "text": "This is definitely a must have if your state does not allow cell phone usage while driving.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0319",
+      "text": "I want my money back.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0320",
+      "text": "I love this device.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0321",
+      "text": "I am also very happy with the price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0322",
+      "text": "I ordered this product first and was unhappy with it immediately.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0323",
+      "text": "The Ngage is still lacking in earbuds.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0324",
+      "text": "I was able to do voice dialing in the car with no problem.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0325",
+      "text": "I have 2-3 bars on my cell phone when I am home, but you cant not hear anything.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0326",
+      "text": "good item, low price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0327",
+      "text": "However-the riingtones are not the best, and neither are the games.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0328",
+      "text": "The plug did not work very well.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0329",
+      "text": "AMAZON SUCKS.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0330",
+      "text": "Rip off---- Over charge shipping.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0331",
+      "text": "VERY comfortable.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0332",
+      "text": "The battery is working well as a replacement for the original that came with the phone over 2 years ago.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0333",
+      "text": "The reception is excellent!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0334",
+      "text": "It fits comfortably in either ear, the sound is clear and loud, and the charge lasts a couple of days.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0335",
+      "text": "very clear, quality sound and you don't have to mess with the sound on your iPod since you have the sound buttons on the headset.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0336",
+      "text": "1. long lasting battery (you don't have to recharge it as frequentyly as some of the flip phones)2.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0337",
+      "text": "Obviously there is a problem with the adhesive.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0338",
+      "text": "Very disappointing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0339",
+      "text": "It was an inexpensive piece, but I would still have expected better quality.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0340",
+      "text": "It is practically useless and did not add any kind of boost to my reception after I bought it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0341",
+      "text": "Excellent sound quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0342",
+      "text": "Was not happy.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0343",
+      "text": "A PIECE OF JUNK THAT BROKE AFTER BEING ON MY PHONE FOR 2 DAYS!!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0344",
+      "text": "New Battery works great in phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0345",
+      "text": "Worst customer service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0346",
+      "text": "I've dropped my phone more times than I can say, even on concrete and my phone is still great (knock on wood!).",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0347",
+      "text": "Reception is terrible and full of static.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0348",
+      "text": "Good audio quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0349",
+      "text": "This little device has transformed my organizational capability and made my life a whole lot easier.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0350",
+      "text": "I was sitting in my vehicle, with the cradle on my belt, and the headset lost signal.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0351",
+      "text": "Were JERKS on the phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0352",
+      "text": "Works like a charm.. Works as advertised.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0353",
+      "text": "Comfortable, Nice Range, Good Battery Life.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0354",
+      "text": "Their network coverage in Los Angeles is horrible.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0355",
+      "text": "Excellent starter wireless headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0356",
+      "text": "The loudspeaker option is great, the bumpers with the lights is very ... appealing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0357",
+      "text": "The only thing that I think could improve is the sound leaks out from the headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0358",
+      "text": "First off the reception sucks, I have never had more than 2 bars, ever.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0359",
+      "text": "The phone gets EXTREMELY HOT!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0360",
+      "text": "The microphone also works well, but (according to people I have called) it applifies everything.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0361",
+      "text": "Nice design and quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0362",
+      "text": "Also, if your phone is dropped, this case is not going to save it, specially when dropped face down.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0363",
+      "text": "It is light, easy to use, and has very clear reception and transmission.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0364",
+      "text": "bad fit, way too big.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0365",
+      "text": "It definitely was not as good as my S11.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0366",
+      "text": "awesome device.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0367",
+      "text": "Waste of money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0368",
+      "text": "I had ordered a motorola data cable, got a very well finished and working product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0369",
+      "text": "Love This Phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0370",
+      "text": "I was looking for this headset for a long time and now that I've got it I couldn't be happier.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0371",
+      "text": "I'll be drivng along, and my headset starts ringing for no reason.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0372",
+      "text": "Display is excellent and camera is as good as any from that year.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0373",
+      "text": "Battery life is also great!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0374",
+      "text": "The worst phone I've ever had.... Only had it for a few months.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0375",
+      "text": "Not a good item.. It worked for a while then started having problems in my auto reverse tape player.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0376",
+      "text": "This is so embarassing and also my ears hurt if I try to push the ear plug into my ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0377",
+      "text": "Protects the phone on all sides.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0378",
+      "text": "This is a VERY average phone with bad battery life that operates on a weak network.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0379",
+      "text": "Clear Skype Calls, Long Battery Life, Long Range.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0380",
+      "text": "Soyo technology sucks.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0381",
+      "text": "Great Hands Free Device.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0382",
+      "text": "you can even take self portraits with the outside (exterior) display, very cool.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0383",
+      "text": "Same problem as others have mentioned.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0384",
+      "text": "After trying many many handsfree gadgets this is the one that finally works well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0385",
+      "text": "Magical Help.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0386",
+      "text": "The worst piece of crap ever along with the Verizon customer service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0387",
+      "text": "Poor sound quality.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0388",
+      "text": "The best phone in market :).",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0389",
+      "text": "It worked very well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0390",
+      "text": "The company shipped my product very promptly and it works well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0391",
+      "text": "Exactly what I wanted.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0392",
+      "text": "The picture resolution is far below what other comparably-priced phones are offering today.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0393",
+      "text": "This is a great deal.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0394",
+      "text": "Excellent product, I am very satisfied with the purchase.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0395",
+      "text": "I highly recommend these and encourage people to give them a try.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0396",
+      "text": "Better than you'd expect.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0397",
+      "text": "Using all earpieces, left or right, this thing will not stay on my ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0398",
+      "text": "Great product and price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0399",
+      "text": "Sounds good reasonably priced and effective, Its that simple !",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0400",
+      "text": "Still Waiting...... I'm sure this item would work well.. if I ever recieve it!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0401",
+      "text": "what a disappointment",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0402",
+      "text": "Very prompt service.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0403",
+      "text": "Excellent product for the price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0404",
+      "text": "Very pleased with this headset.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0405",
+      "text": "don't waste your money and time.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0406",
+      "text": "I especially love the long battery life.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0407",
+      "text": "It's so stupid to have to keep buying new chargers, car chargers, cradles, headphones and car kits every time a new phone comes out.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0408",
+      "text": "Works great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0409",
+      "text": "Plantronics Bluetooth Excelent Buy.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0410",
+      "text": "I came over from Verizon because cingulair has nicer cell phones.... the first thing I noticed was the really bad service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0411",
+      "text": "I'll be looking for a new earpiece.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0412",
+      "text": "I highly recommend this device to everyone!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0413",
+      "text": "Jawbone Era is awesome too!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0414",
+      "text": "We received a WHITE colored battery that goes DEAD after a couple hoursTHe original used to last a week - but still lasts longer than thereplacement",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0415",
+      "text": "After a year the battery went completely dead on my headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0416",
+      "text": "I have used several phone in two years, but this one is the best.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0417",
+      "text": "An Awesome New Look For Fall 2000!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0418",
+      "text": "This is the first phone I've had that has been so cheaply made.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0419",
+      "text": "Att is not clear, sound is very distorted and you have to yell when you talk.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0420",
+      "text": "The plastic breaks really easy on this clip.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0421",
+      "text": "Price is good too.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0422",
+      "text": "Don't make the same mistake I did.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0423",
+      "text": "Oh and I forgot to also mention the weird color effect it has on your phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0424",
+      "text": "I'm using it with an iriver SPINN (with case) and it fits fine.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0425",
+      "text": "Also the area where my unit broke).- I'm not too fond of the magnetic strap.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0426",
+      "text": "Overall, I am psyched to have a phone which has all my appointments and contacts in and gets great reception.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0427",
+      "text": "every thing on phone work perfectly, she like it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0428",
+      "text": "Another note about this phone's appearance is that it really looks rather bland, especially in the all black model.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0429",
+      "text": "IT'S REALLY EASY.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0430",
+      "text": "My Sanyo has survived dozens of drops on blacktop without ill effect.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0431",
+      "text": "Fantastic earphones.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0432",
+      "text": "It finds my cell phone right away when I enter the car.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0433",
+      "text": "Low Quality.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0434",
+      "text": "I highly recommend this modest priced cellular phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0435",
+      "text": "But it does get better reception and clarity than any phone I've had before.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0436",
+      "text": "Warning - Stay away.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0437",
+      "text": "I wish I could return the unit and get back my money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0438",
+      "text": "Awsome Device Works Great!!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0439",
+      "text": "I used to talk on it for 1 - 1 1/2 hours and the battery would be literally drained and dying.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0440",
+      "text": "If you don't find it, too bad, as again the unit comes with one earpad only.I would not recommend this to anyone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0441",
+      "text": "Very Displeased.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0442",
+      "text": "I might have gotten a defect, but I would not risk buying it again because of the built quality alone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0443",
+      "text": "They made this case too small and is very difficult to install.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0444",
+      "text": "Restored my phone to like new performance.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0445",
+      "text": "I would recommend purchasing the Jabra JX-10 series 2 which works flawlessly with my Moto Q, go figure.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0446",
+      "text": "I searched the Internet, and found this one to be the best value.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0447",
+      "text": "Does not fit.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0448",
+      "text": "Very happy with this product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0449",
+      "text": "The screen size is big, key pad lit well enough, and the camera quality is excellent for a camera phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0450",
+      "text": "There's really nothing bad I can say about this headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0451",
+      "text": "i'm glad i found this product on amazon it is hard to find, it wasn't high priced.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0452",
+      "text": "Portable and it works.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0453",
+      "text": "My colleague & I now get great reception.A little expensive, but performance is great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0454",
+      "text": "I even fully charged it before I went to bed and turned off blue tooth and wi-fi and noticed that it only had 20 % left in the morning.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0455",
+      "text": "I've also had problems with the phone reading the memory card in which I always turn it on and then off again.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0456",
+      "text": "Not good when wearing a hat or sunglasses.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0457",
+      "text": "Timely shipment and quality product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0458",
+      "text": "Nice solid keyboard.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0459",
+      "text": "Very well made and fits my Surefire GX2 perfectly.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0460",
+      "text": "Horrible phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0461",
+      "text": "BT50 battery junk!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0462",
+      "text": "We would recommend these to others.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0463",
+      "text": "Cant get the software to work with my computer.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0464",
+      "text": "Disappointed!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0465",
+      "text": "poor voice clarity.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0466",
+      "text": "The battery works great!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0467",
+      "text": "No buyers remorse on this one!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0468",
+      "text": "Very disappointed in AccessoryOne.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0469",
+      "text": "I find this inexcusable and so will probably be returning this phone and perhaps changing carriers.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0470",
+      "text": "Looks great and is strong.\"",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0471",
+      "text": "I have had TMobile service for 2 or 3 years now, and I am pretty happy with it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0472",
+      "text": "The update procedure is difficult and cumbersome.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0473",
+      "text": "Disappointment.. I hate anything that goes in my ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0474",
+      "text": "Great software for Motorolas.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0475",
+      "text": "The delivery was on time.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0476",
+      "text": "Very easy to use.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0477",
+      "text": "Uncomfortable In the Ear, Don't use with LG VX9900 (EnV).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0478",
+      "text": "The volume switch rocketed out of the unit to a destination unknown.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0479",
+      "text": "It holds a charge for a long time, is reasonably comfortable under long-wearing conditions and the quality of sound is tremendous.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0480",
+      "text": "I'd like to return it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0481",
+      "text": "The keyboard is really worthwhile in usefulness and is sturdy enough I don't expect any problems.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0482",
+      "text": "Verizon's bills, however, are difficult to understand even though their pricing plans are simple.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0483",
+      "text": "After charging overnight, these batteries work great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0484",
+      "text": "You won't regret it!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0485",
+      "text": "I love this phone!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0486",
+      "text": "A Disappointment.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0487",
+      "text": "Its not user friendly.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0488",
+      "text": "Unfortunately the ability to actually know you are receiving a call is a rather important feature and this phone is pitiful in that respect.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0489",
+      "text": "Then I exchanged for the same phone, even that had the same problem.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0490",
+      "text": "This results in the phone being either stuck at max volume or mute.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0491",
+      "text": "This PDA rocks.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0492",
+      "text": "It is super charged up for use as a small hybrid palmtop/camera/cellphone, and excels in those roles.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0493",
+      "text": "I would definitely recommend the Jabra BT250v for those who are looking for comfort, clarity and a great price!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0494",
+      "text": "I had Verizon 2 years ago and really liked their service.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0495",
+      "text": "Pretty piece of junk.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0496",
+      "text": "Plug was the wrong size.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0497",
+      "text": "Works as described.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0498",
+      "text": "Save your money.... I've had this item for 11 months now.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0499",
+      "text": "Bad Purchase.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0500",
+      "text": "WELL IM SATISFIED.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0501",
+      "text": "The bose noise cancelling is amazing, which is very important for a NYC commuter.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0502",
+      "text": "This battery is an excellent bargain!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0503",
+      "text": "Defective crap.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0504",
+      "text": "I would have given no star if I was able.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0505",
+      "text": "I wear glasses and it fits fine with them.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0506",
+      "text": "The sound quality for the device is unacceptable.Unless you are in a really quiet area, you almost hear nothing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0507",
+      "text": "I would not recommend this item to anyone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0508",
+      "text": "The holster that arrived did not match the photo in the ad.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0509",
+      "text": "great...no problems at all!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0510",
+      "text": "As an earlier review noted, plug in this charger and nothing happens.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0511",
+      "text": "This frog phone charm is adorable and very eye catching.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0512",
+      "text": "You never know if you pushed it hard enough or the right number of times for the function you want or not.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0513",
+      "text": "The sound is clear and the people I talk to on it are amazed at the quality too.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0514",
+      "text": "I got the aluminum case for my new Palm VX and it worked really well--it has protected my handheld perfectly so far.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0515",
+      "text": "very good product, well made.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0516",
+      "text": "Mobile Phone Tools are a must have.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0517",
+      "text": "I am very impressed with the job that Motorola did on the sturdiness of this phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0518",
+      "text": "I received my orders well within the shipping timeframe, everything was in good working order and overall, I am very excited to have this source.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0519",
+      "text": "The phone is sturdy and waterproof.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0520",
+      "text": "I am not impressed with this and i would not recommend this item to anyone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0521",
+      "text": "My only complaint is the standard sound volume is a little low even when turned up to 5(of 5)",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0522",
+      "text": "Thanks again to Amazon for having the things I need for a good price!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0523",
+      "text": "I ended up sliding it on the edge of my pants or back pockets instead.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0524",
+      "text": "I had to go to a store and bought a new NOKIA phone which is working great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0525",
+      "text": "Works great!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0526",
+      "text": "REALLY UGLY.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0527",
+      "text": "horrible, had to switch 3 times.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0528",
+      "text": "The noise shield is incrediable.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0529",
+      "text": "No real improvement.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0530",
+      "text": "Razr Battery - Good buy.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0531",
+      "text": "Keep up the good work Amazon!!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0532",
+      "text": "They refuse to refund or replace.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0533",
+      "text": "Unfortunately it's easy to accidentally activate them with the gentle-touch buttons if you accidentally touch the phone to your face while listening.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0534",
+      "text": "So I basically threw my money out the window for nothing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0535",
+      "text": "Great case and price!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0536",
+      "text": "All it took was one drop from about 6 inches above the kitchen counter and it was cracked.I am not impressed and I am not laughing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0537",
+      "text": "Bluetooth range is good - a few days ago I left my phone in the trunk, got a call, and carried the conversation without a hitch.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0538",
+      "text": "Small, sleek, impressive looking, practical setup with ample storage in place.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0539",
+      "text": "The eargels channel the sound directly into your ear and seem to increase the sound volume and clarity.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0540",
+      "text": "none of the new ones have ever quite worked properly.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0541",
+      "text": "I am glad I purchased it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0542",
+      "text": "I've missed numerous calls because of this reason.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0543",
+      "text": "Perhaps my phone is defective, but people cannot hear me when I use this.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0544",
+      "text": "Don't buy this product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0545",
+      "text": "sucked, most of the stuff does not work with my phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0546",
+      "text": "No shifting, no bubbling, no peeling, not even a scratch, NOTHING!I couldn't be more happier with my new one for the Droid.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0547",
+      "text": "Worst software ever used.... If I could give this zero stars I would.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0548",
+      "text": "Trying to make a call on these is an exercise in frustration.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0549",
+      "text": "The case is a flimsy piece of plastic and has no front or side protection whatsoever.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0550",
+      "text": "I own a Jabra Earset and was very happy with it, but the sound quality, especially outgoing, on this is better.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0551",
+      "text": "I love the camera, it's really pretty good quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0552",
+      "text": "Thank you for such great service.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0553",
+      "text": "Its a total package.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0554",
+      "text": "The seller is very understanding and patient, I would definitely buy from them again.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0555",
+      "text": "I give Wirefly 1 star.I will contact Cingular/AT&T; and inform them of this practice.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0556",
+      "text": "It's AGGRAVATING!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0557",
+      "text": "Great product for the price!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0558",
+      "text": "I have purchased these for both family and friends, and all enjoy their clarity and ease of use",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0559",
+      "text": "Virgin Wireless rocks and so does this cheap little phone!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0560",
+      "text": "None of it works, just don't buy it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0561",
+      "text": "Muddy, low quality sound, and the casing around the wire's insert was poorly super glued and slid off.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0562",
+      "text": "Please dont waste your money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0563",
+      "text": "All in all, I'm quite satisfied with this purchase.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0564",
+      "text": "If you are looking for a good quality Motorola Headset keep looking, this isn't it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0565",
+      "text": "Yet Plantronincs continues to use the same flawed charger design.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0566",
+      "text": "Disapointing Results.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0567",
+      "text": "Cumbersome design.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0568",
+      "text": "Great it was new packaged nice works good, no problems and it came in less time then I expected!!!!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0569",
+      "text": "Great Product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0570",
+      "text": "It's A PIECE OF CRAP!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0571",
+      "text": "My experience was terrible..... This was my fourth bluetooth headset, and while it was much more comfortable than my last Jabra (which I HATED!!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0572",
+      "text": "This fixes all the problems.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0573",
+      "text": "Worst ever.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0574",
+      "text": "I am very happy",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0575",
+      "text": "I've had no trouble accessing the Internet, downloading ringtones or performing any of the functions.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0576",
+      "text": "I can barely ever hear on it and am constantly saying \"what?\"",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0577",
+      "text": "The battery life is highly unacceptable.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0578",
+      "text": "That company is a joke.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0579",
+      "text": "It does everything the description said it would.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0580",
+      "text": "Due to this happening on every call I was forced to stop using this headset.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0581",
+      "text": "It works great with a car charger, especially if you cannot plug in two adapters at the same time.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0582",
+      "text": "Verizon tech support walked my through a few procedures, none of which worked and I ended up having to do a hard re-set, wiping out all my data.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0583",
+      "text": "Voice Quality, Signal Strength, Dropped Calls.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0584",
+      "text": "It plays louder than any other speaker of this size; the price is so low that most would think the quality is lacking, however, it's not.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0585",
+      "text": "Better than expected.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0586",
+      "text": "It feels poorly constructed, the menus are difficult to navigate, and the buttons are so recessed that it is difficult to push them.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0587",
+      "text": "Battery is holding up well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0588",
+      "text": "Also difficult to put on.I'd recommend avoiding this product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0589",
+      "text": "I only used it two days, and it wasn't always easy to hear with.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0590",
+      "text": "I got the car charger and not even after a week the charger was broken...I went to plug it in and it started smoking.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0591",
+      "text": "Sprint - terrible customer service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0592",
+      "text": "Linked to my phone without effort.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0593",
+      "text": "THey are so cool!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0594",
+      "text": "Easy to use.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0595",
+      "text": "Better Than New.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0596",
+      "text": "What possesed me to get this junk, I have no idea...",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0597",
+      "text": "Piece of trash.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0598",
+      "text": "A pretty good product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0599",
+      "text": "This is a great phone!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0600",
+      "text": "For the price on Amazon, it is an excellent product, which I would highly recommend.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0601",
+      "text": "Their Research and Development division obviously knows what they're doing.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0602",
+      "text": "The real killer is the volume, and of course it breaking.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0603",
+      "text": "Those phones are working just fine now.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0604",
+      "text": "I am more than happy with this product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0605",
+      "text": "Poor Construction.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0606",
+      "text": "This is infuriating.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0607",
+      "text": "Overall, I would recommend this phone over the new Walkman.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0608",
+      "text": "Sprint charges for this service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0609",
+      "text": "It is cheap, and it feel and look just as cheap.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0610",
+      "text": "It fits my ear well and is comfortable on.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0611",
+      "text": "It doesn't work in Europe or Asia.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0612",
+      "text": "clipping this to your belt will deffinitely make you feel like 50 cent's up-and-coming.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0613",
+      "text": "I like design and look of Jabra behing the ear headsets and 5020 is pretty comfortible to wear 24 hours a day without pain in the ear.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0614",
+      "text": "I was amazed at the quick arrival of the two original lg cell phone batteries and and at a fraction of the price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0615",
+      "text": "the worst phone from samsung...crap..... this crappy Samsung E715.. is the worst i have ever seeen.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0616",
+      "text": "the charger worked for about a week and then completely stopped charging my phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0617",
+      "text": "Poor product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0618",
+      "text": "However I needed some better instructions.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0619",
+      "text": "You need two hands to operate the screen.This software interface is decade old and cannot compete with new software designs.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0620",
+      "text": "Worked very well paired with a Treo 700w and as a Skype headset on my PC (using a USB Bluetooth transceiver).",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0621",
+      "text": "Steer clear of this product and go with the genuine Palm replacementr pens, which come in a three-pack.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0622",
+      "text": "DO NOT BUY DO NOT BUYIT SUCKS",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0623",
+      "text": "This is a great product..... sure beats using your fingers!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0624",
+      "text": "Plus, I seriously do not believe it is worth its steep price point.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0625",
+      "text": "All the other cases I've tried normally fall apart after a few months but this one seems to be in for the long haul.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0626",
+      "text": "Very Dissapointing Performance.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0627",
+      "text": "Don't make the same mistake that I did and please don't buy this phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0628",
+      "text": "This phone might well be the worst I've ever had in any brand.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0629",
+      "text": "Case was more or less an extra that I originally put on but later discarded because it scratched my ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0630",
+      "text": "I recommend iGo to anyone with different brand cell phones/mp3 players in the family.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0631",
+      "text": "Don't bother - go to the store.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0632",
+      "text": "I posted more detailed comments under the grey or black phone, but i have the Fire Red and it's a great color!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0633",
+      "text": "I did not have any problem with this item and would order it again if needed.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0634",
+      "text": "You get what you pay for I guess.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0635",
+      "text": "Not only did the software do a great job of this, I could also make my own ringtones form my existing CDs without an internet connection.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0636",
+      "text": "im surprised this is a good quality car charger and there's not much reviews about it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0637",
+      "text": "These are fabulous!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0638",
+      "text": "However, BT headsets are currently not good for real time games like first-person shooters since the audio delay messes me up.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0639",
+      "text": "I used bitpim (a free program you can find on the internet)to transfer data to the phone.The price of the cable was excellent.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0640",
+      "text": "Disappointing accessory from a good manufacturer.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0641",
+      "text": "Performed awful -- muffled, tinny incoming sound and severe echo for those on the other end of the call.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0642",
+      "text": "Very wind-resistant.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0643",
+      "text": "Obviously they have a terrible customer service, so you get what you pay for.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0644",
+      "text": "They do not last forever, but is not overly expensive to replace.Easy to operate and the sound is much better than others I have tried.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0645",
+      "text": "I contacted the company and they told me that, although the unit was still under warranty, if I couldn't produce my receipt I was out of luck.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0646",
+      "text": "Linksys should have some way to exchange a bad phone for a refurb unit or something!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0647",
+      "text": "Phone is sturdy as all nokia bar phones are.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0648",
+      "text": "Great phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0649",
+      "text": "When I placed my treo into the case, not only was it NOT snug, but there was A LOT of extra room on the sides.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0650",
+      "text": "I'm pleased.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0651",
+      "text": "Battery is terrible.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0652",
+      "text": "I found the product to be easy to set up and use.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0653",
+      "text": "The earpiece on this is too large or too heavy...it keeps falling out of my ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0654",
+      "text": "Utter crap.. Sound quality is TERRIBLE.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0655",
+      "text": "The charger arrived within the promised timeframe, but it did not work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0656",
+      "text": "No ear loop needed, it's tiny and the sound is great.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0657",
+      "text": "Finally, after three or four times the spring of the latch broke and I could not use it any longer on the visor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0658",
+      "text": "The handsfree part works fine, but then the car tries to download the address book, and the Treo reboots.Overall, I still rate this device high.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0659",
+      "text": "Talk about USELESS customer service.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0660",
+      "text": "It felt too light and \"tinny.\".",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0661",
+      "text": "This does not fit the Palm Tungsten E2 and it broke the first time I tried to plug it in.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0662",
+      "text": "I'm happy about this purchase- good quality and low price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0663",
+      "text": "I love the look and feel of Samsung flipphones.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0664",
+      "text": "Its well-designed and very sharp -- the blue is a very nice color.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0665",
+      "text": "Does everything it should and more.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0666",
+      "text": "I could not recommend these more.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0667",
+      "text": "Nice Sound.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0668",
+      "text": "Looks good in the picture, but this case was a huge disappointment!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0669",
+      "text": "Much less than the jawbone I was going to replace it with.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0670",
+      "text": "Setup went very smoothly.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0671",
+      "text": "its extremely slow and takes forever to do anything with it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0672",
+      "text": "A must study for anyone interested in the \"worst sins\" of industrial design.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0673",
+      "text": "The first thing that happened was that the tracking was off.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0674",
+      "text": "It is well made, easy to access the phone and has a handy, detachable belt clip.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0675",
+      "text": "Then I had to continue pairing it periodically since it somehow kept dropping.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0676",
+      "text": "Can't upload ringtones from a third party.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0677",
+      "text": "Bluetooth does not work, phone locks up, screens just flash up and now it just makes calls randomly while in my pocket locked.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0678",
+      "text": "Truly awful.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0679",
+      "text": "It works fine on my Motorola 325 cellphone, and a lot better than the worn-out battery did.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0680",
+      "text": "The volume for the ringer is REAL good (you have choices how loud).",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0681",
+      "text": "And none of the tones is acceptable.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0682",
+      "text": "camera color balance is AWFUL.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0683",
+      "text": "This product is clearly not ready for prime time, I don't care how cool it looks, if you can't tell a call is coming in it's worthless.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0684",
+      "text": "I love the ringtones because they are so upbeat!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0685",
+      "text": "Chinese Forgeries Abound!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0686",
+      "text": "Easy to pair with my Samsung Cell.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0687",
+      "text": "The instructions didn't explain that a microphone jack could be used.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0688",
+      "text": "i would advise to not purchase this item it never worked very well.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0689",
+      "text": "Too bad you have to pay up to $$$ a month for the service!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0690",
+      "text": "Works well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0691",
+      "text": "The nokia CA-42 USB cable did not work with my phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0692",
+      "text": "Clear crisp sound.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0693",
+      "text": "I have to use the smallest earpieces provided, but it stays on pretty well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0694",
+      "text": "The biggest complaint I have is, the battery drains superfast.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0695",
+      "text": "The design might be ergonomic in theory but I could not stand having these in my ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0696",
+      "text": "Do NOT buy if you want to use the holster.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0697",
+      "text": "The phone can also take great pictures and even video clips.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0698",
+      "text": "It doesn't make you look cool.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0699",
+      "text": "Because both ears are occupied, background is not distracting at all.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0700",
+      "text": "Comfortable fit - you need your headset to be comfortable for at least an hour at a time, if not for an entire day.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0701",
+      "text": "Also, the phone doesn't seem to accept anything except CBR mp3s, preferably ripped by Windows Media Player.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0702",
+      "text": "You can't beat the price on these.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0703",
+      "text": "* Comes with a strong light that you can use to light up your camera shots, and even flash SOS signals (seriously!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0704",
+      "text": "lightweight and works well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0705",
+      "text": "So just beware.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0706",
+      "text": "I love this cable - it allows me to connect any mini-USB device to my PC.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0707",
+      "text": "So anyone near you will hear part of your conversation.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0708",
+      "text": "This is cool because most cases are just open there allowing the screen to get all scratched up.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0709",
+      "text": "I bought this phone as a replacement for my StarTac and have regretted it since.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0710",
+      "text": "Appears to actually outperform the original battery from China that came with my V325i.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0711",
+      "text": "Can't store anything but phone numbers to SIM.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0712",
+      "text": "It lasts less than 3o minutes, if I actually try to use the phone.My wife has the same phone with the same problem.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0713",
+      "text": "Poor quality.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0714",
+      "text": "jabra ear gels \"R\" the best!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0715",
+      "text": "Not worth it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0716",
+      "text": "The phone crashed completely and now I have to get it replaced.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0717",
+      "text": "It quit working after I'd used it for about 18 months, so I just purchased another one because this is the best headset I've ever owned.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0718",
+      "text": "Unfortunately it will not recharge my iPhone 4s, despite connecting it from multiple power sources (iMac, external battery, wall outlet, etc).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0719",
+      "text": "It was a great phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0720",
+      "text": "if you simply want a small flip phone -- look elsewhere as the extra bells & whistles are mediocre.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0721",
+      "text": "Good value, works fine - power via USB, car, or wall outlet.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0722",
+      "text": "My phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0723",
+      "text": "This is simply the BEST bluetooth headset for sound quality!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0724",
+      "text": "Think it over when you plan to own this one!This sure is the last MOTO phone for me!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0725",
+      "text": "In the span of an hour, I had two people exclaim \"Whoa - is that the new phone on TV?!?",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0726",
+      "text": "I have always used corded headsets and the freedom from the wireless is very helpful.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0727",
+      "text": "This case has passed the one year mark and while it shows signs of wear, it is 100% functional.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0728",
+      "text": "Other than that, the leather is nice and soft; the fit is very tight; the cut out for the face is a good shape.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0729",
+      "text": "It has everything I need and I couldn't ask for more.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0730",
+      "text": "After receiving and using the product for just 2 days it broke.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0731",
+      "text": "This product is great... it makes working a lot easier I can go to the copier while waiting on hold for something.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0732",
+      "text": "None of the three sizes they sent with the headset would stay in my ears.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0733",
+      "text": "T-Mobile has the best customer service anywhere.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0734",
+      "text": "Arrived quickly and much less expensive than others being sold.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0735",
+      "text": "We have tried 2 units and they both failed within 2 months.. Pros",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0736",
+      "text": "Provides good protection and looks classy, too.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0737",
+      "text": "Krussel Always good.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0738",
+      "text": "The tracfonewebsite is user friendly and makes it easy toactivate, etc.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0739",
+      "text": "The design is very good.4.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0740",
+      "text": "I great reception all the time.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0741",
+      "text": "I would highly recommend this product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0742",
+      "text": "Couldn't use the unit with sunglasses, not good in Texas!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0743",
+      "text": "It dit not work most of the time with my Nokia 5320.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0744",
+      "text": "Bought mainly for the charger, which broke soon after purchasing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0745",
+      "text": "If you like a loud buzzing to override all your conversations, then this phone is for you!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0746",
+      "text": "Fantastic buy and will get again for whatever my next phone is",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0747",
+      "text": "stay away from this store, be careful.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0748",
+      "text": "This BlueAnt Supertooth hands-free phone speaker is AWESOME.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0749",
+      "text": "Does not fit.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0750",
+      "text": ".... Item arrived quickly and works great with my Metro PCS Samsung SCH-r450 slider phone and Sony Premium Sound in ear plugs.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0751",
+      "text": "It is light, has plenty of battery capacity, and is very confortable to wear for somewhat extended periods of time.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0752",
+      "text": "disappointing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0753",
+      "text": "Blue Ant is easy to use.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0754",
+      "text": "Cheap but hey it works.. Was pleasantly suprised given the low cost of this item.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0755",
+      "text": "The camera on the phone may be used as a dustpan when indoors... I'd rather be using a disposable then this.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0756",
+      "text": "Then a few days later the a puff of smoke came out of the phone while in use.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0757",
+      "text": "It's very convenient and simple to use - gets job done & makes the car ride so much smoother.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0758",
+      "text": "The nano stated it.My son was dissapointed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0759",
+      "text": "The sound quality is excellent as well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0760",
+      "text": "Its the best headset I have used.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0761",
+      "text": "Would not reccommend.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0762",
+      "text": "They have been around for years and carries the highest quality of anti-glare screen protector that I have found to date.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0763",
+      "text": "Just what I wanted.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0764",
+      "text": "This particular model would not work with my Motorola Q smartphone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0765",
+      "text": "wont work right or atleast for me.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0766",
+      "text": "in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0767",
+      "text": "But now that it is \"out of warranty\" the same problems reoccure.Bottom line... put your money somewhere else... Cingular will not support it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0768",
+      "text": "I really wanted the Plantronics 510 to be the right one, but it has too many issues for me.The good",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0769",
+      "text": "Great product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0770",
+      "text": "Crisp and Clear.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0771",
+      "text": "AFter the first charge kept going dead after 12 minutes.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0772",
+      "text": "VERY cheap plastic, creaks like an old wooden floor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0773",
+      "text": "I get absolutely horrible reception in my apartment, where with other phones I have not had this problem.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0774",
+      "text": "The reception has been generally good.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0775",
+      "text": "Excellent sound, battery life and inconspicuous to boot!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0776",
+      "text": "Great bluetooth!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0777",
+      "text": "I highly recommend this case.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0778",
+      "text": "WORTHWHILE.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0779",
+      "text": "This is a great deal.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0780",
+      "text": "After my phone got to be about a year old, it's been slowly breaking despite much care on my part.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0781",
+      "text": "I am sorry I made this purchase.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0782",
+      "text": "I bought these hoping I could make my Bluetooth headset fit better but these things made it impossible to wear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0783",
+      "text": "Treo and T-Mobile refused to replace it again and forced me to buy another phone without any kind of upgrade discount.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0784",
+      "text": "It was horrible!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0785",
+      "text": "I don't think it would hold it too securly on your belt.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0786",
+      "text": "This allows the possibility of double booking for the same date and time after the first.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0787",
+      "text": "They work about 2 weeks then break.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0788",
+      "text": "It is simple to use and I like it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0789",
+      "text": "It's a great tool for entertainment, communication, and data management.Oh, be sure to use ActiveSync 4.2 for optimal data synchronization results!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0790",
+      "text": "I can't use this case because the smell is disgusting.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0791",
+      "text": "NOT WHAT I WANTED.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0792",
+      "text": "I own 2 of these cases and would order another.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0793",
+      "text": "Great Phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0794",
+      "text": "I bought this battery with a coupon from Amazon and I'm very happy with my purchase.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0795",
+      "text": "The internet access was fine, it the rare instance that it worked.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0796",
+      "text": "Perfect for the PS3.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0797",
+      "text": "Five star Plus, plus.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0798",
+      "text": "A good quality bargain.. I bought this after I bought a cheapy from Big Lots that sounded awful and people on the other end couldn't hear me.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0799",
+      "text": "$50 Down the drain.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0800",
+      "text": "I tried talking real loud but shouting on the telephone gets old and I was still told it wasn't great.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0801",
+      "text": "Good , works fine.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0802",
+      "text": "For the price this was a great deal.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0803",
+      "text": "Great price, too!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0804",
+      "text": "If there is a wind, it is completely useless.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0805",
+      "text": "Yes it's shiny on front side - and I love it!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0806",
+      "text": "Does Not Work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0807",
+      "text": "At first I thought I was grtting a good deal at $7.44, until I plugged it into my phone (V3c Razr).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0808",
+      "text": "The reception through this headset is excellent.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0809",
+      "text": "2 thumbs up to this seller",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0810",
+      "text": "I have a Verizon LG phone and they work well together, good reception and range that exceeds 20 feet line of sight.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0811",
+      "text": "Improper description.... I had to return it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0812",
+      "text": "#1 It Works - #2 It is Comfortable.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0813",
+      "text": "Battery charge-life is quite long.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0814",
+      "text": "The Jabra EarGels fit my ears very well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0815",
+      "text": "Battery has no life.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0816",
+      "text": "I checked everywhere and there is no feature for it which is really disappointing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0817",
+      "text": "Product is exactly as described.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0818",
+      "text": "Gets a signal when other Verizon phones won't.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0819",
+      "text": "Doesn't do the job.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0820",
+      "text": "I would recommend it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0821",
+      "text": "Plan on ordering from them again and again.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0822",
+      "text": "That being said, for a phone, the camera is very nice; many cool effects to play with, and video is decent as well.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0823",
+      "text": "I have been very satisfied with this cell phone from day one.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0824",
+      "text": "They keep getting better and better (this is my third one and I've had numerous Palms too).",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0825",
+      "text": "Awkward to use and unreliable.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0826",
+      "text": "The shipping time was also very quick!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0827",
+      "text": "Not as good as I had hoped.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0828",
+      "text": "Good case!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0829",
+      "text": "Doesn't Work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0830",
+      "text": "Really good product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0831",
+      "text": "Unfortunately it did not work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0832",
+      "text": "All three broke within two months of use.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0833",
+      "text": "dont buy it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0834",
+      "text": "My father has the V265, and the battery is dying.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0835",
+      "text": "However, the ear pads come off easily and after only one week I lost one.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0836",
+      "text": "The calls drop, the phone comes on and off at will, the screen goes black and the worst of all it stops ringing intermittently.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0837",
+      "text": "Horrible, horrible protector.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0838",
+      "text": "I don't like this Nokia either.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0839",
+      "text": "Reaching for the bottom row is uncomfortable, and the send and end keys are not where I expect them to be.3.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0840",
+      "text": "I have bought this Nokia cell phone a few weeks ago and it was a nightmare.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0841",
+      "text": "It would take too long to describe how bad my customer service experience has been with Amazon.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0842",
+      "text": "the only VERY DISAPPOINTING thing was there was NO SPEAKERPHONE!!!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0843",
+      "text": "Terrible.. My car will not accept this cassette.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0844",
+      "text": "Product is useless, since it does not have enough charging current to charge the 2 cellphones I was planning to use it with.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0845",
+      "text": "It's not what it says it is.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0846",
+      "text": "Stay Away From the Q!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0847",
+      "text": "Used and dirty.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0848",
+      "text": "Very unreliable service from T-mobile !",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0849",
+      "text": "Not good enough for the price.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0850",
+      "text": "I bought two of them and neither will charge.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0851",
+      "text": "It looks very nice.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0852",
+      "text": "This is an excellent tool, especially when paired with your phone's auto-answer.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0853",
+      "text": "I have read other's reviews here but I haven't had any problem with it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0854",
+      "text": "These products cover up the important light sensor above the ear outlet.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0855",
+      "text": "Comfortable in my hand.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0856",
+      "text": "Just does not work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0857",
+      "text": "Poor Reliability.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0858",
+      "text": "(It works!)",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0859",
+      "text": "If I take a picture, the battery drops a bar, and starts beeping, letting me know its dieing.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0860",
+      "text": "Terrible product, and waste of money!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0861",
+      "text": "Last time buying from you.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0862",
+      "text": "It was a waste of my money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0863",
+      "text": "So far it has worked like a charm.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0864",
+      "text": "I have only had it for a few weeks, but so far, so good.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0865",
+      "text": "But, in any case, the best part is, you can download these pictures to your laptop using IR, or even send pictures from your laptop to the phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0866",
+      "text": "Would recommend this item.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0867",
+      "text": "It's been my choice headset for years.Great sound; good volume; good noise cancellation.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0868",
+      "text": "Nice case, feels good in your hands.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0869",
+      "text": "The item received was Counterfeit.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0870",
+      "text": "Just really good.. So far, probably the best BT headset I have ever had.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0871",
+      "text": "Works fine.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0872",
+      "text": "I received my headset in good time and was happy with it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0873",
+      "text": "I was very pleased to see that I could replace my well travled swivel holster for my Blackberry flip.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0874",
+      "text": "My sister has one also and she loves it.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0875",
+      "text": "Good Quality.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0876",
+      "text": "This is by far the worst purchase I've made on Amazon.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0877",
+      "text": "Excellent dual-purpose headset.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0878",
+      "text": "Excellent!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0879",
+      "text": "Does not work for listening to music with the cingular 8125.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0880",
+      "text": "It seems completely secure, both holding on to my belt, and keeping the iPhone inside.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0881",
+      "text": "The bottowm line...another worthless, cheap gimmick from Sprint.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0882",
+      "text": "Having trouble with volume.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0883",
+      "text": "The only good thing was that it fits comfortably on small ears.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0884",
+      "text": "WARNING - DO NOT BUY!!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0885",
+      "text": "I am pairing this with my iphone, and I could not be happier with it so far.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0886",
+      "text": "When it opens, the battery connection is broken and the device is turned off.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0887",
+      "text": "I didn't want the clip going over the top of my ear, causing discomfort.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0888",
+      "text": "Best headset ever!!!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0889",
+      "text": "Don't trust their website and don't expect any helpful support.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0890",
+      "text": "It was that loud.Glad to say that the Plantronics 510 maintains a flawless connection to my cell and with no static during normal use.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0891",
+      "text": "The speaker is of low quality so as making the ring tones sound very cheap.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0892",
+      "text": "Fits comfortably, came with three sizes of earbud tips.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0893",
+      "text": "Excellent product for the price.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0894",
+      "text": "Bad Reception.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0895",
+      "text": "This product is very High quality Chinese CRAP!!!!!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0896",
+      "text": "It was quite comfortable in the ear.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0897",
+      "text": "Great phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0898",
+      "text": "Don't buy this product - It fails!.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0899",
+      "text": "Everything about this product is wrong.First",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0900",
+      "text": "The pairing of the two devices was so easy it barely took a couple minutes before I started making calls with the voice dialing feature.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0901",
+      "text": "This was utterly confusing at first, which caused me to lose a couple of very, very important contacts.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0902",
+      "text": "Terrible phone holder.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0903",
+      "text": "The cutouts and buttons are placed perfectly.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0904",
+      "text": "I love being able to use one headset for both by land-line and cell.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0905",
+      "text": "Problem is that the ear loops are made of weak material and break easily.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0906",
+      "text": "Not nearly as good looking as the AMAZON picture makes it look.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0907",
+      "text": "But despite these few flaws, this case is of exceptional quality and well worth the additional costs of owning an official OEM product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0908",
+      "text": "How stupid is that?",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0909",
+      "text": "I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0910",
+      "text": "Seller shipped quickly and much cheaper than the competitors.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0911",
+      "text": "Good show, Samsung.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0912",
+      "text": "So I bought about 10 of these and saved alot of money.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0913",
+      "text": "It always cuts out and makes a beep beep beep sound then says signal failed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0914",
+      "text": "Couldn't figure it out",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0915",
+      "text": "My phone sounded OK ( not great - OK), but my wife's phone was almost totally unintelligible, she couldn't understand a word being said on it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0916",
+      "text": "So I had to take the battery out of the phone put it all back together and then restart it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0917",
+      "text": "While I managed to bend the leaf spring back in place, the metal now has enough stress that it will break on the next drop.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0918",
+      "text": "Leopard Print is wonderfully wild!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0919",
+      "text": "Works for me.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0920",
+      "text": "Saggy, floppy piece of junk.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0921",
+      "text": "much better than the hard plastic cases.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0922",
+      "text": "It also had a new problem.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0923",
+      "text": "Happy so far!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0924",
+      "text": "cool phone.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0925",
+      "text": "Works good.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0926",
+      "text": "Motorola finally got the voice quality of a bluetooth headset right.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0927",
+      "text": "It looses connection to the phone even when it is within a couple feet between the two.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0928",
+      "text": "but it is great, i would really recommend it",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0929",
+      "text": "Makes it easier to keep up with my bluetooth when I'm not wearing it.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0930",
+      "text": "As I said above....PRETTY USELESS!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0931",
+      "text": "Never got it!!!!!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0932",
+      "text": "This pair of headphones is the worst that I have ever had sound-wise.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0933",
+      "text": "[...] down the drain because of a weak snap!",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0934",
+      "text": "Does not charge the Cingular (ATT) 8525 phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0935",
+      "text": "You get extra minutes so that you can carry out the call and not get cut off.\"",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0936",
+      "text": "However, after about a year, the fliptop started to get loose and wobbly and eventually my screen went black and I couldn't receive and place calls.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0937",
+      "text": "I kept catching the cable on the seat and I had to pull the phone out to turn it on an off.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0938",
+      "text": "The headset fulfills my requirements so I am happy with my purchase.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0939",
+      "text": "Logitech Bluetooth Headset is a 10!.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0940",
+      "text": "I like the fact that it rests lightly against your ear, rather than inside.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0941",
+      "text": "A lot of websites have been rating this a very good phone and so do I.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0942",
+      "text": "I have tried these cables with my computer and my iPod and it works just fine.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0943",
+      "text": "The mic there is a joke, and the volume is quite low.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0944",
+      "text": "I'm returning them.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0945",
+      "text": "I does not maintain a connection with the computer while it is on my lap.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0946",
+      "text": "It is easy to turn on and off when you are in the car and the volume controls are quite accessable.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0947",
+      "text": "I have had mine for about a year and this Christmas I bought some for the rest of the family.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0948",
+      "text": "Otherwise, easy to install and use, clear sound.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0949",
+      "text": "nice leather.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0950",
+      "text": "I had to purchase a different case.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0951",
+      "text": "It is a joy to use.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0952",
+      "text": "Very much disappointed with this company.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0953",
+      "text": "Very satisifed with that.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0954",
+      "text": "It didn't charge for me.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0955",
+      "text": "This is the phone to get for 2005.... I just bought my S710a and all I can say is WOW!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0956",
+      "text": "Buttons are too small.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0957",
+      "text": "Just reading on the specs alone makes you say WOW.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0958",
+      "text": "Love it.. Great armband.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0959",
+      "text": "I really like this product over the Motorola because it is allot clearer on the ear piece and the mic.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0960",
+      "text": "However, the keypads are so tinny that I sometimes reach the wrong buttons.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0961",
+      "text": "I exchanged the sony ericson z500a for this and I'm pretty happy with that decision.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0962",
+      "text": "I was very impressed with the price of the cases.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0963",
+      "text": "Also makes it easier to hold on to.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0964",
+      "text": "I use this product in a motor control center where there is a lot of high voltage humming from the equipment, and it works great!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0965",
+      "text": "It's pretty easy.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0966",
+      "text": "I cannot make calls at certain places.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0967",
+      "text": "however, my girl was complain that some time the phone doesn't wake up like normal phone does.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0968",
+      "text": "Beautiful styling though.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0969",
+      "text": "This company charge me a restocking fee and still not given me my refund back.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0970",
+      "text": "I'm trying to return it for a refund.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0971",
+      "text": "I plugged it in only to find out not a darn thing worked.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0972",
+      "text": "Excellent product.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0973",
+      "text": "Earbud piece breaks easily.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0974",
+      "text": "Lousy product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0975",
+      "text": "This phone tries very hard to do everything but fails at it's very ability to be a phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0976",
+      "text": "It is the best charger I have seen on the market yet.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0977",
+      "text": "SWEETEST PHONE!!!",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0978",
+      "text": ":-)Oh, the charger seems to work fine.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0979",
+      "text": "It fits so securely that the ear hook does not even need to be used and the sound is better directed through your ear canal.",
+      "label": 1,
+      "sentiment": "positive"
+    },
+    {
+      "respondentId": "uci-amazon-0980",
+      "text": "Not enough volume.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0981",
+      "text": "Echo Problem....Very unsatisfactory",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0982",
+      "text": "you could only take 2 videos at a time and the quality was very poor.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0983",
+      "text": "don't waste your money.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0984",
+      "text": "I am going to have to be the first to negatively review this product.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0985",
+      "text": "Adapter does not provide enough charging current.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0986",
+      "text": "There was so much hype over this phone that I assumed it was the best, my mistake.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0987",
+      "text": "You also cannot take pictures with it in the case because the lense is covered.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0988",
+      "text": "Phone falls out easily.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0989",
+      "text": "It didn't work, people can not hear me when I talk.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0990",
+      "text": "The text messaging feature is really tricky to use.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0991",
+      "text": "I'm really disappointed all I have now is a charger that doesn't work.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0992",
+      "text": "Painful on the ear.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0993",
+      "text": "Lasted one day and then blew up.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0994",
+      "text": "disappointed.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0995",
+      "text": "Kind of flops around.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0996",
+      "text": "The screen does get smudged easily because it touches your ear and face.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0997",
+      "text": "What a piece of junk.. I lose more calls on this phone.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0998",
+      "text": "Item Does Not Match Picture.",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-0999",
+      "text": "The only thing that disappoint me is the infra red port (irda).",
+      "label": 0,
+      "sentiment": "negative"
+    },
+    {
+      "respondentId": "uci-amazon-1000",
+      "text": "You can not answer calls with the unit, never worked once!",
+      "label": 0,
+      "sentiment": "negative"
+    }
+  ]
+}

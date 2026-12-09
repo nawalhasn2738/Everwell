@@ -194,15 +194,19 @@ export async function runLiveLocal(config, { fresh = false, evaluationDir = 'eva
     const output = { mode: status.mode, provider: 'ollama', config, generatedAt: new Date().toISOString(), elapsedSeconds: (performance.now()-start)/1000,
       sourceFile: dataset.sourceFile, sourceHash: dataset.sourceHash, sampleSize: dataset.responses.length, metadata, hardware: status.hardware, requestCounts: counts, verification, review, result,
       recoveredBySplitting:status.recoveredBySplitting,legacyCacheReplays:status.legacyCacheReplays,splitEvents:status.splitEvents };
-    await writeFile(join(evaluationDir, paths.analysis), JSON.stringify(output, null, 2)+'\n');
-    await writeFile(join(evaluationDir, paths['alignment.template']), JSON.stringify(alignmentTemplate(output), null, 2)+'\n');
-    await writeFile(join(evaluationDir, paths['alignment-review']), reviewMarkdown(output));
     Object.assign(status, { status: 'completed', stage: 'verified', progress: 100, actualProcessedResponses: dataset.responses.length, scoring: 'awaiting-user-reviewed-alignment', verification,
       retainedThemes: result.themes.length, discoveredCandidateClusters: review.length, discoveryDiagnostics: result.diagnostics });
     try {
       const response = await request(`${config.ollamaBaseUrl}/api/ps`, { signal: AbortSignal.timeout(10000), redirect: 'error' });
       if (response.ok) status.loadedModels = (await response.json()).models?.map(m => ({ name: m.name, digest: m.digest, size: m.size, sizeVram: m.size_vram, contextLength: m.context_length }));
     } catch { status.loadedModels = 'unavailable'; }
+    // Persist the completed request snapshot after the optional /api/ps call,
+    // so analysis and status agree on all requests (including failed metadata).
+    output.requestCounts=structuredClone(counts);
+    output.elapsedSeconds=(performance.now()-start)/1000;
+    await writeFile(join(evaluationDir, paths.analysis), JSON.stringify(output, null, 2)+'\n');
+    await writeFile(join(evaluationDir, paths['alignment.template']), JSON.stringify(alignmentTemplate(output), null, 2)+'\n');
+    await writeFile(join(evaluationDir, paths['alignment-review']), reviewMarkdown(output));
     await saveStatus();
     return { status, paths, output };
   } catch (error) {

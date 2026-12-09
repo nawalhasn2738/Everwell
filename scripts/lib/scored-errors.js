@@ -1,4 +1,13 @@
 import {quoteExists} from '../../src/verification/quotes.js';
+export function sentimentByCategory(result,truth){
+  const byId=new Map(result.responses.map(r=>[r.id,r]));
+  if(byId.size!==result.responses.length||byId.size!==truth.responses.length||truth.responses.some(r=>!byId.has(r.respondentId)))throw Error('Sentiment category coverage mismatch');
+  return Object.fromEntries([...new Set(truth.responses.flatMap(r=>r.themes))].map(category=>{
+    const rows=truth.responses.filter(r=>r.themes.includes(category));
+    const wrongIds=rows.filter(r=>byId.get(r.respondentId).sentiment!==r.sentiment).map(r=>r.respondentId);
+    return [category,{support:rows.length,correct:rows.length-wrongIds.length,accuracy:(rows.length-wrongIds.length)/rows.length,wrongIds}];
+  }));
+}
 export function explainScoredErrors({metrics,result,clusters,sources,mappings}){
   const sourceById=new Map(sources.map(r=>[r.id,r]));
   const losses=clusters.flatMap(cluster=>{

@@ -1137,5 +1137,5 @@
   "sentimentErrorsWithSupportCandidate": 1,
   "allSentimentErrorsHavePersonalisationAssignment": true,
   "interpretation": "Candidate loss establishes omitted classification membership, not a discovery miss. A secondary clause appearing in another theme evidence shows the text was available. Internal model causation cannot be proven from output. Sentiment annotation conventions may disagree with neutral request language; truth labels remain unchanged.",
-  "generatedAt": "2026-12-08T17:18:35.926Z"
+  "generatedAt": "2026-12-09T08:01:39.512Z"
 }

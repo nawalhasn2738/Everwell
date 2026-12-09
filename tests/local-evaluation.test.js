@@ -114,6 +114,9 @@ test('CLI integration: mocked HTTP exercises all 300 rows, separate files, safe 
     const run=await runLiveLocal(config,{evaluationDir:dir,cacheDir,fetchImpl:http,onProgress:()=>{},maxSeconds:600});
     assert.equal(run.status.status,'completed'); assert.equal(run.output.result.sampleSize,300);
     assert.equal(run.status.actualProcessedResponses,300); assert.equal(run.status.requestCounts.total,calls);
+    const persistedAnalysis=JSON.parse(await readFile(join(dir,run.paths.analysis),'utf8'));
+    assert.deepEqual(persistedAnalysis.requestCounts,run.status.requestCounts);
+    assert.equal(persistedAnalysis.requestCounts.byEndpoint['/api/ps'],1);
     assert.equal(await readFile(join(dir,'phase3-live-status.json'),'utf8'),'old OpenAI status must remain');
     const template=JSON.parse(await readFile(join(dir,run.paths['alignment.template']),'utf8'));
     assert.equal(template.reviewed,false); assert.ok(Object.values(template.mappings).every(v=>v===null));

@@ -1,0 +1,305 @@
+{
+  "mode": "LIVE-BATCHED-LLM-DISCOVERY-AWAITING-ALIGNMENT-NOT-SCORED",
+  "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+  "config": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-discovery-batched-extraction-v1",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v2-split",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 5,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "batched-llm-themes-v1",
+    "mergePromptVersion": "everwell-discovery-proposal-merge-v1",
+    "discoveryBatchSize": 25,
+    "proposalRecoveryVersion": "source-ownership-feedback-v1",
+    "mergeContractVersion": "proposal-assignment-map-v3"
+  },
+  "clusterFingerprint": "e919db40d6eaf7b3347e138a42b5ac158d84838972314529832f9488141e54a4",
+  "reviewed": false,
+  "categories": [
+    "ui_clutter",
+    "personalisation",
+    "pricing",
+    "trust",
+    "support_delay"
+  ],
+  "mappings": {
+    "d1": null,
+    "d2": null,
+    "d3": null,
+    "d4": null,
+    "d5": null,
+    "d6": null,
+    "d7": null
+  },
+  "clusters": [
+    {
+      "label": "UI Clutter",
+      "description": "Multiple respondents find the user interface to be cluttered.",
+      "proposalIds": [
+        "b1-p1",
+        "b3-p1"
+      ],
+      "id": "d1",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-002",
+          "text": "The UI feels cluttered and checkout has too many steps."
+        },
+        {
+          "responseId": "r-008",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-051",
+          "text": "The UI feels cluttered and checkout has too many steps."
+        },
+        {
+          "responseId": "r-057",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        }
+      ],
+      "evidenceRespondents": 4,
+      "assignedSize": null
+    },
+    {
+      "label": "Slow Support",
+      "description": "Several respondents mention that support is slow to respond.",
+      "proposalIds": [
+        "b1-p2",
+        "b3-p2"
+      ],
+      "id": "d2",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-008",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-059",
+          "text": "The UI feels cluttered and checkout has too many steps. Great, another week waiting for a reply. Wonderful service!"
+        },
+        {
+          "responseId": "r-015",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-057",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        }
+      ],
+      "evidenceRespondents": 4,
+      "assignedSize": null
+    },
+    {
+      "label": "UI and Checkout Issues",
+      "description": "Respondents find the user interface cluttered and the checkout process too lengthy.",
+      "proposalIds": [
+        "b2-p1",
+        "b4-p1",
+        "b5-p1"
+      ],
+      "id": "d3",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-026",
+          "text": "The UI feels cluttered and checkout has too many steps."
+        },
+        {
+          "responseId": "r-036",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-088",
+          "text": "The UI feels cluttered and checkout has too many steps. Great, another week waiting for a reply. Wonderful service!"
+        },
+        {
+          "responseId": "r-076",
+          "text": "The UI feels cluttered and checkout has too many steps."
+        },
+        {
+          "responseId": "r-101",
+          "text": "The UI feels cluttered and checkout has too many steps."
+        }
+      ],
+      "evidenceRespondents": 6,
+      "assignedSize": null
+    },
+    {
+      "label": "Support Response Time",
+      "description": "Respondents are dissatisfied with the long wait times for support responses.",
+      "proposalIds": [
+        "b2-p2",
+        "b4-p2",
+        "b5-p2",
+        "b10-p2",
+        "b11-p2",
+        "b12-p2"
+      ],
+      "id": "d4",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-029",
+          "text": "The UI feels cluttered and checkout has too many steps. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-030",
+          "text": "The UI feels cluttered and checkout has too many steps. Great, another week waiting for a reply. Wonderful service!"
+        },
+        {
+          "responseId": "r-087",
+          "text": "The UI feels cluttered and checkout has too many steps."
+        },
+        {
+          "responseId": "r-232",
+          "text": "The subscription is too expensive for the value offered. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-233",
+          "text": "The subscription is too expensive for the value offered. Great, another week waiting for a reply. Wonderful service!"
+        }
+      ],
+      "evidenceRespondents": 12,
+      "assignedSize": null
+    },
+    {
+      "label": "Tailored Recommendations",
+      "description": "Respondents desire personalized suggestions.",
+      "proposalIds": [
+        "b6-p1",
+        "b7-p1",
+        "b8-p1",
+        "b9-p1"
+      ],
+      "id": "d5",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-126",
+          "text": "I want tailored recommendations and customer reviews."
+        },
+        {
+          "responseId": "r-127",
+          "text": "I want tailored recommendations and customer reviews. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-151",
+          "text": "I want tailored recommendations and customer reviews."
+        },
+        {
+          "responseId": "r-166",
+          "text": "I want tailored recommendations and customer reviews."
+        },
+        {
+          "responseId": "r-176",
+          "text": "I want tailored recommendations and customer reviews."
+        }
+      ],
+      "evidenceRespondents": 8,
+      "assignedSize": null
+    },
+    {
+      "label": "Slow Response Time",
+      "description": "Respondents are dissatisfied with long wait times for support.",
+      "proposalIds": [
+        "b6-p2",
+        "b7-p2",
+        "b8-p2",
+        "b9-p2"
+      ],
+      "id": "d6",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-146",
+          "text": "I want tailored recommendations and customer reviews. Great, another week waiting for a reply. Wonderful service!"
+        },
+        {
+          "responseId": "r-148",
+          "text": "I want tailored recommendations and customer reviews. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-204",
+          "text": "Support also takes days to respond. Great, another week waiting for a reply. Wonderful service!"
+        },
+        {
+          "responseId": "r-211",
+          "text": "Support also takes days to respond."
+        },
+        {
+          "responseId": "r-155",
+          "text": "I want tailored recommendations and customer reviews. Support also takes days to respond."
+        }
+      ],
+      "evidenceRespondents": 8,
+      "assignedSize": null
+    },
+    {
+      "label": "Subscription Cost",
+      "description": "Respondents find the subscription too expensive for the value offered.",
+      "proposalIds": [
+        "b10-p1",
+        "b11-p1",
+        "b12-p1"
+      ],
+      "id": "d7",
+      "keep": true,
+      "samples": [
+        {
+          "responseId": "r-226",
+          "text": "The subscription is too expensive for the value offered."
+        },
+        {
+          "responseId": "r-232",
+          "text": "The subscription is too expensive for the value offered. Support also takes days to respond."
+        },
+        {
+          "responseId": "r-251",
+          "text": "The subscription is too expensive for the value offered."
+        },
+        {
+          "responseId": "r-252",
+          "text": "The subscription is too expensive for the value offered."
+        },
+        {
+          "responseId": "r-276",
+          "text": "The subscription is too expensive for the value offered."
+        }
+      ],
+      "evidenceRespondents": 6,
+      "assignedSize": null
+    }
+  ],
+  "candidatePolicy": "After user alignment confirmation, every retained merged theme is a candidate for each substantive respondent; the SAME classification/quote/coverage guards and backend statistics must be used. No classification performed yet.",
+  "sizeLimitation": "Evidence respondents are distinct sampled source respondents from proposals, not final cluster membership or population prevalence."
+}

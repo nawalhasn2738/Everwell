@@ -1,8 +1,11 @@
 node_modules
 .git
 .env
+.env.*
+!.env.example
 coverage
 *.log
 uploads
 tmp
 evaluation/diagnostics
+evaluation/*-continuation-plan.lock.json

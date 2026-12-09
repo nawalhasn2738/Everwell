@@ -1,0 +1,211 @@
+{
+  "status": "failed",
+  "mode": "LIVE-BATCHED-LLM-DISCOVERY-NOT-FULL-PIPELINE",
+  "startedAt": "2026-12-09T10:06:39.713Z",
+  "config": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-discovery-batched-extraction-v1",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v2-split",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 5,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "batched-llm-themes-v1",
+    "mergePromptVersion": "everwell-discovery-proposal-merge-v1",
+    "discoveryBatchSize": 25
+  },
+  "classificationConfig": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v2-split",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 5,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "cacheMode": "validated-cache-allowed",
+  "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+  "sourceRows": 300,
+  "hardware": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "logicalCpus": 8,
+    "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "memoryBytes": 17046265856,
+    "nodeVersion": "v24.14.0",
+    "gpu": "Not directly detected; Ollama loaded-model memory is recorded separately."
+  },
+  "requestCounts": {
+    "total": 14,
+    "succeeded": 14,
+    "failed": 0,
+    "byEndpoint": {
+      "/api/version": 1,
+      "/api/tags": 1,
+      "/api/chat": 12
+    }
+  },
+  "stages": [
+    {
+      "purpose": "propose-batch-1",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-2",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-3",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-4",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-5",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-6",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-7",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-8",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-9",
+      "attempt": 1,
+      "accepted": true
+    },
+    {
+      "purpose": "propose-batch-10",
+      "attempt": 1,
+      "accepted": false,
+      "reason": "Proposal evidence is not owned by supplied source"
+    },
+    {
+      "purpose": "propose-batch-10",
+      "attempt": 2,
+      "accepted": false,
+      "reason": "Proposal evidence is not owned by supplied source"
+    },
+    {
+      "purpose": "propose-batch-10",
+      "attempt": 3,
+      "accepted": false,
+      "reason": "Proposal evidence is not owned by supplied source"
+    }
+  ],
+  "scoring": "not_available",
+  "elapsedSeconds": 1505.1137883,
+  "ollamaVersion": "0.40.21",
+  "models": [
+    {
+      "configuredName": "qwen2.5:7b-instruct",
+      "installedName": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "sizeBytes": 4683087332,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584,
+        "runner": "ggml"
+      }
+    },
+    {
+      "configuredName": "nomic-embed-text",
+      "installedName": "nomic-embed-text:latest",
+      "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "sizeBytes": 274302450,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nomic-bert",
+        "families": [
+          "nomic-bert"
+        ],
+        "parameter_size": "137M",
+        "quantization_level": "F16",
+        "context_length": 2048,
+        "embedding_length": 768,
+        "runner": "ggml"
+      }
+    }
+  ],
+  "completedBatches": 9,
+  "proposalCount": 18,
+  "reason": "Proposal evidence is not owned by supplied source"
+}

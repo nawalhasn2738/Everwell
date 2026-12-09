@@ -1,0 +1,33 @@
+{
+  "mode": "UCI-AMAZON-TSV-CONVERSION-NOT-LIVE-EVALUATION",
+  "sourceHash": "6ca35992b49ad262c19b9026b7a79413fa9ca58ee55e3b94b49f27027aa891cc",
+  "inputRows": 1000,
+  "outputRows": 1000,
+  "limit": 1000,
+  "truncated": false,
+  "mapping": {
+    "respondent_id": "generated from original TSV row number",
+    "text": "review",
+    "birth_year": "missing; Unknown generation",
+    "region": "missing",
+    "rating": "missing",
+    "likes": "missing",
+    "dislikes": "missing"
+  },
+  "note": "First rows in source order; no random sampling, planted labels, sentiment conversion or inferred demographics. App ingestion still validates the converted file.",
+  "sourceFormat": "sentence<TAB>binary_label, no header",
+  "generatedRespondentIds": true,
+  "idRule": "uci-amazon- plus one-based zero-padded source row number",
+  "labels": "Original 0/1 labels retained separately; never included in model input.",
+  "questionnaire": {
+    "synthetic": true,
+    "companyProfile": "SYNTHETIC evaluation context: consumer product reviews; no real company facts supplied.",
+    "goals": "SYNTHETIC evaluation goal: summarize review feedback without demographic assumptions."
+  },
+  "attribution": "Kotzias, D. (2015). Sentiment Labelled Sentences. UCI Machine Learning Repository. DOI:10.24432/C57604. CC BY 4.0.",
+  "limitations": [
+    "Short sentences selected for clear positive/negative polarity.",
+    "Binary labels; no neutral truth class.",
+    "No demographics; no generation inference or theme precision/recall."
+  ]
+}

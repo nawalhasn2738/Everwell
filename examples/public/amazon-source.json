@@ -1,0 +1,9 @@
+{
+  "sourceUrl": "https://archive.ics.uci.edu/static/public/331/sentiment%2Blabelled%2Bsentences.zip",
+  "member": "sentiment labelled sentences/amazon_cells_labelled.txt",
+  "sha256": "47003fc0a0d4840b00e96e715b6189bad09e7443a3da41c4cbe12ffc79f86ae3",
+  "bytes": 58226,
+  "authorization": "User explicitly selected the unmodified official Amazon source.",
+  "license": "CC BY 4.0",
+  "citation": "Kotzias (2015), DOI:10.24432/C57604"
+}

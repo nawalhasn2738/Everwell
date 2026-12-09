@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-09T13:31:15.777Z",
+  "node": "v24.14.0",
+  "regression": {
+    "total": 413,
+    "pass": 412,
+    "fail": 0,
+    "skipped": 1,
+    "command": "npm test",
+    "log": "evaluation/testing/node24-final.log",
+    "completedAt": "2026-12-09T13:27:19.828Z"
+  },
+  "initialRegression": {
+    "total": 409,
+    "pass": 409,
+    "fail": 0,
+    "skipped": 0,
+    "command": "npm test",
+    "log": "evaluation/testing/node24-initial.log",
+    "completedAt": "2026-12-09T13:18:37.373Z"
+  },
+  "native": {
+    "status": "blocked: no disposable TEST_DATABASE_URL or Docker runtime available",
+    "fullSuite": "not run",
+    "concurrency": "skipped; not executed on native PostgreSQL",
+    "log": "evaluation/testing/native-concurrency.log"
+  },
+  "docker": {
+    "status": "blocked: docker command unavailable",
+    "command": "docker compose up --build -d",
+    "log": "evaluation/testing/docker-boot.log"
+  },
+  "abuse": {
+    "mode": "LIVE-APP-PROBES-NOT-RUN",
+    "counts": {
+      "pass": 0,
+      "fail": 0,
+      "blocked": 132
+    },
+    "file": "evaluation/testing/live-app-abuse.json"
+  },
+  "manual": "not executed; user checklist provided",
+  "newVerifiedApplicationDefects": [],
+  "knownLimitations": [
+    "Only database.test.js, ingestion-http.test.js and native-queue-concurrency.test.js select native PostgreSQL via TEST_DATABASE_URL; other unit/fixture suites retain PGlite.",
+    "Native concurrency and deployed abuse resistance cannot be assessed without infrastructure.",
+    "Saved live injection findings remain partly met, not a newly rerun result."
+  ]
+}

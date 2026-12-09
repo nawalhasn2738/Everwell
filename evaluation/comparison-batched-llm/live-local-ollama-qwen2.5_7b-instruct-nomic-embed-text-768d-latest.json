@@ -1,0 +1,10 @@
+{
+  "statusFile": "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T110342346Z-status.json",
+  "alignmentFile": "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T110342346Z-alignment.template.json",
+  "classificationStatusFile": "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T114140222Z-classified-status.json",
+  "classifiedAnalysisFile": "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T114140222Z-classified-analysis.json",
+  "classifiedMetricsFile": "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T114140222Z-classified-metrics.json",
+  "priorClassificationAttempts": [
+    "evaluation/comparison-batched-llm/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-20261209T113848082Z-classified-status.json"
+  ]
+}

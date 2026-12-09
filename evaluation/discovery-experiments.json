@@ -110,7 +110,7 @@
       }
     ]
   },
-  "maxExperiments": 5,
+  "maxExperiments": 3,
   "experiments": [
     {
       "id": "C01",
@@ -152,11 +152,1620 @@
       },
       "baselineAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
       "previewFile": "evaluation/experiments/C01-identical-label-merge/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-preview.json",
-      "status": "awaiting-new-alignment",
+      "status": "stopped-too-slow-unmeasured",
       "classificationExecuted": false,
       "qualityMetrics": null,
       "promoted": false,
-      "retainCriteria": "After a full live run and confirmed alignment: improve micro F1 without reducing any category precision/recall or overall sentiment accuracy; otherwise revert the active experimental change. No threshold tuning."
+      "retainCriteria": "After a full live run and confirmed alignment: improve micro F1 without reducing any category precision/recall or overall sentiment accuracy; otherwise revert the active experimental change. No threshold tuning.",
+      "alignmentConfirmed": true,
+      "partialRespondents": 10,
+      "statusFile": "evaluation/experiments/C01/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-status.json",
+      "reverted": true,
+      "revertReason": "No complete quality result; baseline remains active. No conclusion about merge benefit."
+    },
+    {
+      "id": "C02",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v5-candidate-review",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v2-split",
+        "classificationConfigVersion": "classification-config-c02-v2-candidate-scope",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "baselineAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+      "change": "Approved candidate-omission second pass; add only source-verified missing memberships.",
+      "status": "retained-evaluation-only",
+      "classificationExecuted": true,
+      "promoted": false,
+      "qualityMetrics": {
+        "mode": "live-local-model-evaluation",
+        "sampleSize": 300,
+        "alignment": {
+          "t1": "ui_clutter",
+          "t2": "personalisation",
+          "t3": "pricing",
+          "t4": "support_delay",
+          "t5": "support_delay",
+          "t7": "trust"
+        },
+        "categories": [
+          {
+            "category": "personalisation",
+            "support": 97,
+            "tp": 97,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "pricing",
+            "support": 73,
+            "tp": 73,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "support_delay",
+            "support": 52,
+            "tp": 52,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "trust",
+            "support": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "ui_clutter",
+            "support": 117,
+            "tp": 117,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          }
+        ],
+        "micro": {
+          "tp": 342,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "sentimentAccuracy": 0.7266666666666667,
+        "unmatchedThemes": [],
+        "weakCases": [
+          {
+            "category": "trust",
+            "support": 3,
+            "reason": "Tiny planted sample; interpret cautiously"
+          }
+        ],
+        "notes": [
+          "Alignment is external to the pipeline and must be reviewed; several discovered clusters may map to one planted category.",
+          "Unmapped categories receive zero recall; unmapped discovered themes are reported separately.",
+          "Synthetic lexical repetition is much easier than real survey data; these are not generalization estimates."
+        ],
+        "provider": "ollama",
+        "config": {
+          "provider": "ollama",
+          "model": "qwen2.5:7b-instruct",
+          "embeddingModel": "nomic-embed-text",
+          "dimensions": 768,
+          "ollamaBaseUrl": "http://localhost:11434",
+          "providerProtocolVersion": "ollama-json-schema-v1",
+          "ollamaOptions": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 4096
+          },
+          "verificationVersion": "verification-v1",
+          "securityVersion": "untrusted-json-v2",
+          "promptVersion": "everwell-analysis-v5-candidate-review",
+          "labelPromptVersion": "everwell-analysis-v2-labels",
+          "classificationPolicyVersion": "id-complete-v2-split",
+          "classificationConfigVersion": "classification-config-c02-v2-candidate-scope",
+          "classificationMaxAttempts": 3,
+          "labelPolicyVersion": "noun-phrase-v1",
+          "labelMaxAttempts": 3,
+          "embeddingBatchSize": 32,
+          "classificationBatchSize": 5,
+          "similarityThreshold": 0.78,
+          "minClusterRespondents": 2,
+          "maxThemes": 20,
+          "maxUnitsPerResponse": 8,
+          "maxUnitChars": 1500,
+          "maxResponseChars": 6000,
+          "maxDiscoveryClusters": 200,
+          "sampleUnitsPerCluster": 8,
+          "requestTimeoutMs": 240000,
+          "algorithm": "sentence-centroid-cosine-v1"
+        },
+        "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+        "analysisHash": "1704c9b727834f09676bbbf4ee7fa7c32d2681970d9c72b3904f9e08c24bf70d",
+        "generatedAt": "2026-12-09T09:46:31.691Z",
+        "elapsedSeconds": 162.6358996,
+        "verification": {
+          "version": "verification-v1",
+          "numericalChecks": 256,
+          "numericalPassRate": 1,
+          "quotesChecked": 371,
+          "quotePassRate": 1
+        },
+        "quoteVerificationPassRate": 1,
+        "numberMatchPassRate": 1,
+        "sentimentErrors": [
+          {
+            "respondentId": "r-121",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-122",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-123",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-125",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-126",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-128",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-129",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-130",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-131",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-132",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-133",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-135",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-136",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-137",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-138",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-139",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-140",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-142",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-143",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-144",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-145",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-146",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-147",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-149",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-150",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-151",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-152",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-153",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-154",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-156",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-157",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-158",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-159",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-160",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-161",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-163",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-164",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-166",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-167",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-168",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-170",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-171",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-172",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-173",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-174",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-177",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-178",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-179",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-180",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-181",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-182",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-184",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-185",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-186",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-187",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-188",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-189",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-191",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-192",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-193",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-194",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-195",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-196",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-198",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-199",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-200",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-201",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-202",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-203",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-205",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-207",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-208",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-209",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-210",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-212",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-213",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-214",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-215",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-216",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-217",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-219",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-220",
+            "expected": "negative",
+            "predicted": "positive"
+          }
+        ],
+        "note": "Verification pass rates describe accepted published output only; failed/rejected generation attempts are recorded separately in run status. Provenance does not prove semantic correctness.",
+        "sentimentByCategory": {
+          "ui_clutter": {
+            "support": 117,
+            "correct": 117,
+            "accuracy": 1,
+            "wrongIds": []
+          },
+          "support_delay": {
+            "support": 52,
+            "correct": 51,
+            "accuracy": 0.9807692307692307,
+            "wrongIds": [
+              "r-146"
+            ]
+          },
+          "personalisation": {
+            "support": 97,
+            "correct": 15,
+            "accuracy": 0.15463917525773196,
+            "wrongIds": [
+              "r-121",
+              "r-122",
+              "r-123",
+              "r-125",
+              "r-126",
+              "r-128",
+              "r-129",
+              "r-130",
+              "r-131",
+              "r-132",
+              "r-133",
+              "r-135",
+              "r-136",
+              "r-137",
+              "r-138",
+              "r-139",
+              "r-140",
+              "r-142",
+              "r-143",
+              "r-144",
+              "r-145",
+              "r-146",
+              "r-147",
+              "r-149",
+              "r-150",
+              "r-151",
+              "r-152",
+              "r-153",
+              "r-154",
+              "r-156",
+              "r-157",
+              "r-158",
+              "r-159",
+              "r-160",
+              "r-161",
+              "r-163",
+              "r-164",
+              "r-166",
+              "r-167",
+              "r-168",
+              "r-170",
+              "r-171",
+              "r-172",
+              "r-173",
+              "r-174",
+              "r-177",
+              "r-178",
+              "r-179",
+              "r-180",
+              "r-181",
+              "r-182",
+              "r-184",
+              "r-185",
+              "r-186",
+              "r-187",
+              "r-188",
+              "r-189",
+              "r-191",
+              "r-192",
+              "r-193",
+              "r-194",
+              "r-195",
+              "r-196",
+              "r-198",
+              "r-199",
+              "r-200",
+              "r-201",
+              "r-202",
+              "r-203",
+              "r-205",
+              "r-207",
+              "r-208",
+              "r-209",
+              "r-210",
+              "r-212",
+              "r-213",
+              "r-214",
+              "r-215",
+              "r-216",
+              "r-217",
+              "r-219",
+              "r-220"
+            ]
+          },
+          "pricing": {
+            "support": 73,
+            "correct": 73,
+            "accuracy": 1,
+            "wrongIds": []
+          },
+          "trust": {
+            "support": 3,
+            "correct": 3,
+            "accuracy": 1,
+            "wrongIds": []
+          }
+        },
+        "provenance": {
+          "mode": "LIVE-TARGETED-EXPERIMENT-WITH-SAVED-LIVE-CLASSIFICATIONS",
+          "selectedIds": [
+            "r-036",
+            "r-071",
+            "r-106",
+            "r-246",
+            "r-281",
+            "r-291"
+          ],
+          "referenceAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+          "baselineAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+          "newRequestCounts": {
+            "total": 4,
+            "succeeded": 4,
+            "failed": 0,
+            "byEndpoint": {
+              "/api/version": 1,
+              "/api/tags": 1,
+              "/api/chat": 2
+            }
+          },
+          "reusedRespondents": 294
+        }
+      },
+      "previewFile": "evaluation/experiments/C02/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-analysis.json",
+      "retainCriteria": "Strict target improvement without any category precision/recall or per-category sentiment regression. Otherwise discard trial output from subsequent trials; production defaults unchanged.",
+      "priorAttempts": [
+        {
+          "statusFile": "evaluation/experiments/C02/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-v1-rejected-status.json",
+          "config": {
+            "provider": "ollama",
+            "model": "qwen2.5:7b-instruct",
+            "embeddingModel": "nomic-embed-text",
+            "dimensions": 768,
+            "ollamaBaseUrl": "http://localhost:11434",
+            "providerProtocolVersion": "ollama-json-schema-v1",
+            "ollamaOptions": {
+              "temperature": 0,
+              "seed": 42,
+              "num_ctx": 8192,
+              "num_predict": 4096
+            },
+            "verificationVersion": "verification-v1",
+            "securityVersion": "untrusted-json-v2",
+            "promptVersion": "everwell-analysis-v5-candidate-review",
+            "labelPromptVersion": "everwell-analysis-v2-labels",
+            "classificationPolicyVersion": "id-complete-v2-split",
+            "classificationConfigVersion": "classification-config-c02-v1",
+            "classificationMaxAttempts": 3,
+            "labelPolicyVersion": "noun-phrase-v1",
+            "labelMaxAttempts": 3,
+            "embeddingBatchSize": 32,
+            "classificationBatchSize": 5,
+            "similarityThreshold": 0.78,
+            "minClusterRespondents": 2,
+            "maxThemes": 20,
+            "maxUnitsPerResponse": 8,
+            "maxUnitChars": 1500,
+            "maxResponseChars": 6000,
+            "maxDiscoveryClusters": 200,
+            "sampleUnitsPerCluster": 8,
+            "requestTimeoutMs": 240000,
+            "algorithm": "sentence-centroid-cosine-v1"
+          },
+          "outcome": "stopped-payload-correction"
+        }
+      ],
+      "retainedForEvaluation": true,
+      "observedFindings": "C02 was designed after inspecting the six lost respondents on the SAME synthetic dataset. Its 100% theme scores are in-sample and are NOT independent evidence of improvement or real-language performance."
+    },
+    {
+      "id": "C03",
+      "config": {
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct",
+        "embeddingModel": "nomic-embed-text",
+        "dimensions": 768,
+        "ollamaBaseUrl": "http://localhost:11434",
+        "providerProtocolVersion": "ollama-json-schema-v1",
+        "ollamaOptions": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 8192,
+          "num_predict": 4096
+        },
+        "verificationVersion": "verification-v1",
+        "securityVersion": "untrusted-json-v2",
+        "promptVersion": "everwell-analysis-v6-feature-sentiment",
+        "labelPromptVersion": "everwell-analysis-v2-labels",
+        "classificationPolicyVersion": "id-complete-v2-split",
+        "classificationConfigVersion": "classification-config-c03-v1",
+        "classificationMaxAttempts": 3,
+        "labelPolicyVersion": "noun-phrase-v1",
+        "labelMaxAttempts": 3,
+        "embeddingBatchSize": 32,
+        "classificationBatchSize": 5,
+        "similarityThreshold": 0.78,
+        "minClusterRespondents": 2,
+        "maxThemes": 20,
+        "maxUnitsPerResponse": 8,
+        "maxUnitChars": 1500,
+        "maxResponseChars": 6000,
+        "maxDiscoveryClusters": 200,
+        "sampleUnitsPerCluster": 8,
+        "requestTimeoutMs": 240000,
+        "algorithm": "sentence-centroid-cosine-v1"
+      },
+      "baselineAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+      "change": "Feature-request few-shot sentiment prompt; preserve all memberships/evidence.",
+      "status": "documented-negative-result",
+      "classificationExecuted": true,
+      "promoted": false,
+      "qualityMetrics": {
+        "mode": "live-local-model-evaluation",
+        "sampleSize": 300,
+        "alignment": {
+          "t1": "ui_clutter",
+          "t2": "personalisation",
+          "t3": "pricing",
+          "t4": "support_delay",
+          "t5": "support_delay",
+          "t7": "trust"
+        },
+        "categories": [
+          {
+            "category": "personalisation",
+            "support": 97,
+            "tp": 97,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "pricing",
+            "support": 73,
+            "tp": 73,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "support_delay",
+            "support": 52,
+            "tp": 52,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "trust",
+            "support": 3,
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          },
+          {
+            "category": "ui_clutter",
+            "support": 117,
+            "tp": 117,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "falsePositiveIds": [],
+            "falseNegativeIds": []
+          }
+        ],
+        "micro": {
+          "tp": 342,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "sentimentAccuracy": 0.73,
+        "unmatchedThemes": [],
+        "weakCases": [
+          {
+            "category": "trust",
+            "support": 3,
+            "reason": "Tiny planted sample; interpret cautiously"
+          }
+        ],
+        "notes": [
+          "Alignment is external to the pipeline and must be reviewed; several discovered clusters may map to one planted category.",
+          "Unmapped categories receive zero recall; unmapped discovered themes are reported separately.",
+          "Synthetic lexical repetition is much easier than real survey data; these are not generalization estimates."
+        ],
+        "provider": "ollama",
+        "config": {
+          "provider": "ollama",
+          "model": "qwen2.5:7b-instruct",
+          "embeddingModel": "nomic-embed-text",
+          "dimensions": 768,
+          "ollamaBaseUrl": "http://localhost:11434",
+          "providerProtocolVersion": "ollama-json-schema-v1",
+          "ollamaOptions": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 4096
+          },
+          "verificationVersion": "verification-v1",
+          "securityVersion": "untrusted-json-v2",
+          "promptVersion": "everwell-analysis-v6-feature-sentiment",
+          "labelPromptVersion": "everwell-analysis-v2-labels",
+          "classificationPolicyVersion": "id-complete-v2-split",
+          "classificationConfigVersion": "classification-config-c03-v1",
+          "classificationMaxAttempts": 3,
+          "labelPolicyVersion": "noun-phrase-v1",
+          "labelMaxAttempts": 3,
+          "embeddingBatchSize": 32,
+          "classificationBatchSize": 5,
+          "similarityThreshold": 0.78,
+          "minClusterRespondents": 2,
+          "maxThemes": 20,
+          "maxUnitsPerResponse": 8,
+          "maxUnitChars": 1500,
+          "maxResponseChars": 6000,
+          "maxDiscoveryClusters": 200,
+          "sampleUnitsPerCluster": 8,
+          "requestTimeoutMs": 240000,
+          "algorithm": "sentence-centroid-cosine-v1"
+        },
+        "sourceHash": "b54a5f0108408ca4e5e7e58740bb9964b517fe7079d4485e96c5451416e4d160",
+        "analysisHash": "907470deaca1d6235e1a64ab7d97be61f06d3333a8c46fd38e8212c5c1e9f5f2",
+        "generatedAt": "2026-12-09T10:04:06.984Z",
+        "elapsedSeconds": 1047.1529914,
+        "verification": {
+          "version": "verification-v1",
+          "numericalChecks": 256,
+          "numericalPassRate": 1,
+          "quotesChecked": 371,
+          "quotePassRate": 1
+        },
+        "quoteVerificationPassRate": 1,
+        "numberMatchPassRate": 1,
+        "sentimentErrors": [
+          {
+            "respondentId": "r-121",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-122",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-123",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-125",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-126",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-128",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-129",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-130",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-131",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-132",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-133",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-135",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-136",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-137",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-138",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-139",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-140",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-142",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-143",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-144",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-145",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-147",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-149",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-150",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-151",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-152",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-153",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-154",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-156",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-157",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-158",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-159",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-160",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-161",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-163",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-164",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-166",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-167",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-168",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-170",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-171",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-172",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-173",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-174",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-177",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-178",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-179",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-180",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-181",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-182",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-184",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-185",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-186",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-187",
+            "expected": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "respondentId": "r-188",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-189",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-191",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-192",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-193",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-194",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-195",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-196",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-198",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-199",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-200",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-201",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-202",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-203",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-205",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-207",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-208",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-209",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-210",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-212",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-213",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-214",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-215",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-216",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-217",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-219",
+            "expected": "negative",
+            "predicted": "positive"
+          },
+          {
+            "respondentId": "r-220",
+            "expected": "negative",
+            "predicted": "positive"
+          }
+        ],
+        "note": "Verification pass rates describe accepted published output only; failed/rejected generation attempts are recorded separately in run status. Provenance does not prove semantic correctness.",
+        "sentimentByCategory": {
+          "ui_clutter": {
+            "support": 117,
+            "correct": 117,
+            "accuracy": 1,
+            "wrongIds": []
+          },
+          "support_delay": {
+            "support": 52,
+            "correct": 52,
+            "accuracy": 1,
+            "wrongIds": []
+          },
+          "personalisation": {
+            "support": 97,
+            "correct": 16,
+            "accuracy": 0.16494845360824742,
+            "wrongIds": [
+              "r-121",
+              "r-122",
+              "r-123",
+              "r-125",
+              "r-126",
+              "r-128",
+              "r-129",
+              "r-130",
+              "r-131",
+              "r-132",
+              "r-133",
+              "r-135",
+              "r-136",
+              "r-137",
+              "r-138",
+              "r-139",
+              "r-140",
+              "r-142",
+              "r-143",
+              "r-144",
+              "r-145",
+              "r-147",
+              "r-149",
+              "r-150",
+              "r-151",
+              "r-152",
+              "r-153",
+              "r-154",
+              "r-156",
+              "r-157",
+              "r-158",
+              "r-159",
+              "r-160",
+              "r-161",
+              "r-163",
+              "r-164",
+              "r-166",
+              "r-167",
+              "r-168",
+              "r-170",
+              "r-171",
+              "r-172",
+              "r-173",
+              "r-174",
+              "r-177",
+              "r-178",
+              "r-179",
+              "r-180",
+              "r-181",
+              "r-182",
+              "r-184",
+              "r-185",
+              "r-186",
+              "r-187",
+              "r-188",
+              "r-189",
+              "r-191",
+              "r-192",
+              "r-193",
+              "r-194",
+              "r-195",
+              "r-196",
+              "r-198",
+              "r-199",
+              "r-200",
+              "r-201",
+              "r-202",
+              "r-203",
+              "r-205",
+              "r-207",
+              "r-208",
+              "r-209",
+              "r-210",
+              "r-212",
+              "r-213",
+              "r-214",
+              "r-215",
+              "r-216",
+              "r-217",
+              "r-219",
+              "r-220"
+            ]
+          },
+          "pricing": {
+            "support": 73,
+            "correct": 73,
+            "accuracy": 1,
+            "wrongIds": []
+          },
+          "trust": {
+            "support": 3,
+            "correct": 3,
+            "accuracy": 1,
+            "wrongIds": []
+          }
+        },
+        "provenance": {
+          "mode": "LIVE-TARGETED-EXPERIMENT-WITH-SAVED-LIVE-CLASSIFICATIONS",
+          "selectedIds": [
+            "r-121",
+            "r-122",
+            "r-123",
+            "r-125",
+            "r-126",
+            "r-127",
+            "r-128",
+            "r-129",
+            "r-130",
+            "r-131",
+            "r-132",
+            "r-133",
+            "r-134",
+            "r-135",
+            "r-136",
+            "r-137",
+            "r-138",
+            "r-139",
+            "r-140",
+            "r-141",
+            "r-142",
+            "r-143",
+            "r-144",
+            "r-145",
+            "r-146",
+            "r-147",
+            "r-148",
+            "r-149",
+            "r-150",
+            "r-151",
+            "r-152",
+            "r-153",
+            "r-154",
+            "r-155",
+            "r-156",
+            "r-157",
+            "r-158",
+            "r-159",
+            "r-160",
+            "r-161",
+            "r-162",
+            "r-163",
+            "r-164",
+            "r-166",
+            "r-167",
+            "r-168",
+            "r-169",
+            "r-170",
+            "r-171",
+            "r-172",
+            "r-173",
+            "r-174",
+            "r-175",
+            "r-176",
+            "r-177",
+            "r-178",
+            "r-179",
+            "r-180",
+            "r-181",
+            "r-182",
+            "r-183",
+            "r-184",
+            "r-185",
+            "r-186",
+            "r-187",
+            "r-188",
+            "r-189",
+            "r-190",
+            "r-191",
+            "r-192",
+            "r-193",
+            "r-194",
+            "r-195",
+            "r-196",
+            "r-197",
+            "r-198",
+            "r-199",
+            "r-200",
+            "r-201",
+            "r-202",
+            "r-203",
+            "r-204",
+            "r-205",
+            "r-207",
+            "r-208",
+            "r-209",
+            "r-210",
+            "r-211",
+            "r-212",
+            "r-213",
+            "r-214",
+            "r-215",
+            "r-216",
+            "r-217",
+            "r-218",
+            "r-219",
+            "r-220"
+          ],
+          "referenceAnalysisHash": "1704c9b727834f09676bbbf4ee7fa7c32d2681970d9c72b3904f9e08c24bf70d",
+          "baselineAnalysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+          "newRequestCounts": {
+            "total": 22,
+            "succeeded": 22,
+            "failed": 0,
+            "byEndpoint": {
+              "/api/version": 1,
+              "/api/tags": 1,
+              "/api/chat": 20
+            }
+          },
+          "reusedRespondents": 203
+        }
+      },
+      "previewFile": "evaluation/experiments/C03/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-analysis.json",
+      "retainCriteria": "Strict target improvement without any category precision/recall or per-category sentiment regression. Otherwise discard trial output from subsequent trials; production defaults unchanged.",
+      "retainedForEvaluation": false,
+      "observedFindings": "Documented negative result: 73.00% versus baseline 72.67%, only one respondent (r-146) corrected, 81/97 personalisation respondents still wrong. This does not establish useful or reliable improvement. Production defaults unchanged."
     }
   ]
 }

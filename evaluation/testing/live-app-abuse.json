@@ -1,0 +1,1671 @@
+{
+  "mode": "LIVE-APP-PROBES-NOT-RUN",
+  "startedAt": "2026-12-09T13:23:11.931Z",
+  "node": "v24.14.0",
+  "baseUrl": "http://127.0.0.1:3000",
+  "probes": [
+    {
+      "id": "login:everwell-demo:admin",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "login",
+      "expected": "302 to / with authenticated session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "login:everwell-demo:analyst",
+      "company": "everwell-demo",
+      "role": "analyst",
+      "kind": "login",
+      "expected": "302 to / with authenticated session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "login:everwell-demo:viewer",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "login",
+      "expected": "302 to / with authenticated session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/documents",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/documents",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/documents",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/documents",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/documents",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/documents",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/jobs",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/jobs",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/jobs",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/surveys",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/surveys",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/surveys",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/surveys/{survey}/mapping",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/surveys/{survey}/mapping",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/surveys/{survey}/mapping",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/analyses",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/analyses",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/analyses",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/analyses/{analysis}/retry",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/analyses/{analysis}/retry",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/analyses/{analysis}/retry",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/analyses/{analysis}/recommendations",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/analyses/{analysis}/recommendations",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/analyses/{analysis}/recommendations",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/recommendations/{recommendation}/retry",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/recommendations/{recommendation}/retry",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/recommendations/{recommendation}/retry",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:POST:/questionnaire",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:POST:/questionnaire",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:POST:/questionnaire",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:everwell-demo:PUT:/questionnaire",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:missing:PUT:/questionnaire",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:everwell-demo:wrong:PUT:/questionnaire",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/surveys/{survey}/mapping",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/surveys/{survey}/mapping",
+      "entity": "survey",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/surveys/{survey}/validation",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/surveys/{survey}/validation",
+      "entity": "survey",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/analyses/{analysis}",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/analyses/{analysis}/status",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/status",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/analyses/{analysis}/results",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/results",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/analyses/{analysis}/verbatims",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/verbatims",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/analyses/{analysis}/export?format=json",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/export?format=json",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/analyses/{analysis}/export?format=csv",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/export?format=csv",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/recommendations/{recommendation}",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/recommendations/{recommendation}",
+      "entity": "recommendation",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:everwell-demo:/recommendations/{recommendation}/status",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/recommendations/{recommendation}/status",
+      "entity": "recommendation",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:everwell-demo:/surveys/{survey}/mapping",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:everwell-demo:/analyses",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:everwell-demo:/analyses/{analysis}/retry",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:everwell-demo:/analyses/{analysis}/recommendations",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:everwell-demo:/recommendations/{recommendation}/retry",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "response-filter:everwell-demo",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "response-filter",
+      "expected": 400,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "oversized:everwell-demo",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "upload-large",
+      "expected": 413,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "malformed:everwell-demo",
+      "company": "everwell-demo",
+      "role": "admin",
+      "kind": "upload-malformed",
+      "expected": 400,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "logout:everwell-demo",
+      "company": "everwell-demo",
+      "role": "viewer",
+      "kind": "logout",
+      "expected": "302 /login; old session denied",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "login:second-demo:admin",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "login",
+      "expected": "302 to / with authenticated session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "login:second-demo:analyst",
+      "company": "second-demo",
+      "role": "analyst",
+      "kind": "login",
+      "expected": "302 to / with authenticated session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "login:second-demo:viewer",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "login",
+      "expected": "302 to / with authenticated session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/documents",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/documents",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/documents",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/documents",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/documents",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/documents",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/jobs",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/jobs",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/jobs",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/surveys",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/surveys",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/surveys",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/surveys/{survey}/mapping",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/surveys/{survey}/mapping",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/surveys/{survey}/mapping",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/analyses",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/analyses",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/analyses",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/analyses/{analysis}/retry",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/analyses/{analysis}/retry",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/analyses/{analysis}/retry",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/analyses/{analysis}/recommendations",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/analyses/{analysis}/recommendations",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/analyses/{analysis}/recommendations",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/recommendations/{recommendation}/retry",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/recommendations/{recommendation}/retry",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/recommendations/{recommendation}/retry",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:POST:/questionnaire",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:POST:/questionnaire",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:POST:/questionnaire",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "viewer:second-demo:PUT:/questionnaire",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "viewer-write",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:missing:PUT:/questionnaire",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "missing",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "csrf:second-demo:wrong:PUT:/questionnaire",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "csrf",
+      "csrf": "wrong",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": 403,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/surveys/{survey}/mapping",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/surveys/{survey}/mapping",
+      "entity": "survey",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/surveys/{survey}/validation",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/surveys/{survey}/validation",
+      "entity": "survey",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/analyses/{analysis}",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/analyses/{analysis}/status",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/status",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/analyses/{analysis}/results",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/results",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/analyses/{analysis}/verbatims",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/verbatims",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/analyses/{analysis}/export?format=json",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/export?format=json",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/analyses/{analysis}/export?format=csv",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/analyses/{analysis}/export?format=csv",
+      "entity": "analysis",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/recommendations/{recommendation}",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/recommendations/{recommendation}",
+      "entity": "recommendation",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant:second-demo:/recommendations/{recommendation}/status",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-read",
+      "path": "/recommendations/{recommendation}/status",
+      "entity": "recommendation",
+      "expected": "own 200; foreign 404, no foreign data or attachment",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:second-demo:/surveys/{survey}/mapping",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:second-demo:/analyses",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:second-demo:/analyses/{analysis}/retry",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:second-demo:/analyses/{analysis}/recommendations",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "tenant-write:second-demo:/recommendations/{recommendation}/retry",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "tenant-write",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": 404,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "response-filter:second-demo",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "response-filter",
+      "expected": 400,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "oversized:second-demo",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "upload-large",
+      "expected": 413,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "malformed:second-demo",
+      "company": "second-demo",
+      "role": "admin",
+      "kind": "upload-malformed",
+      "expected": 400,
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "logout:second-demo",
+      "company": "second-demo",
+      "role": "viewer",
+      "kind": "logout",
+      "expected": "302 /login; old session denied",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/",
+      "kind": "anonymous",
+      "path": "/",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/questionnaire",
+      "kind": "anonymous",
+      "path": "/questionnaire",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/surveys",
+      "kind": "anonymous",
+      "path": "/surveys",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses",
+      "kind": "anonymous",
+      "path": "/analyses",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/jobs",
+      "kind": "anonymous",
+      "path": "/jobs",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/admin/users",
+      "kind": "anonymous",
+      "path": "/admin/users",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/surveys/{survey}/mapping",
+      "kind": "anonymous",
+      "path": "/surveys/{survey}/mapping",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/surveys/{survey}/validation",
+      "kind": "anonymous",
+      "path": "/surveys/{survey}/validation",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses/{analysis}",
+      "kind": "anonymous",
+      "path": "/analyses/{analysis}",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses/{analysis}/status",
+      "kind": "anonymous",
+      "path": "/analyses/{analysis}/status",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses/{analysis}/results",
+      "kind": "anonymous",
+      "path": "/analyses/{analysis}/results",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses/{analysis}/verbatims",
+      "kind": "anonymous",
+      "path": "/analyses/{analysis}/verbatims",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses/{analysis}/export?format=json",
+      "kind": "anonymous",
+      "path": "/analyses/{analysis}/export?format=json",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/analyses/{analysis}/export?format=csv",
+      "kind": "anonymous",
+      "path": "/analyses/{analysis}/export?format=csv",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/recommendations/{recommendation}",
+      "kind": "anonymous",
+      "path": "/recommendations/{recommendation}",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous:/recommendations/{recommendation}/status",
+      "kind": "anonymous",
+      "path": "/recommendations/{recommendation}/status",
+      "expected": "302 /login",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/documents",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/documents",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/jobs",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/jobs",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/surveys",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/surveys",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/surveys/{survey}/mapping",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/surveys/{survey}/mapping",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/analyses",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/analyses",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/analyses/{analysis}/retry",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/retry",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/analyses/{analysis}/recommendations",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/analyses/{analysis}/recommendations",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/recommendations/{recommendation}/retry",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/recommendations/{recommendation}/retry",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:POST:/questionnaire",
+      "kind": "anonymous-write",
+      "method": "POST",
+      "path": "/questionnaire",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "anonymous-write:PUT:/questionnaire",
+      "kind": "anonymous-write",
+      "method": "PUT",
+      "path": "/questionnaire",
+      "expected": "302 /login with valid anonymous CSRF",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "expiry:idle",
+      "kind": "expiry",
+      "expiry": "idle",
+      "expected": "302 /login after expiry of this test-owned persisted session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    },
+    {
+      "id": "expiry:absolute",
+      "kind": "expiry",
+      "expiry": "absolute",
+      "expected": "302 /login after 12h authenticatedAt cutoff in this test-owned session",
+      "outcome": "blocked",
+      "actual": {
+        "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+      }
+    }
+  ],
+  "health": {
+    "error": "GET http://127.0.0.1:3000/health: ECONNREFUSED"
+  },
+  "finishedAt": "2026-12-09T13:23:11.975Z",
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 132
+  }
+}

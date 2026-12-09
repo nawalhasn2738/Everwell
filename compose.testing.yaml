@@ -1,0 +1,16 @@
+services:
+  test-db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: everwell_test
+      POSTGRES_PASSWORD: ${TEST_POSTGRES_PASSWORD:?Set a disposable test-only TEST_POSTGRES_PASSWORD}
+      POSTGRES_DB: everwell_test
+    ports:
+      - "127.0.0.1:55432:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U everwell_test -d everwell_test"]
+      interval: 2s
+      timeout: 3s
+      retries: 30

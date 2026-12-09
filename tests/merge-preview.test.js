@@ -15,3 +15,10 @@ test('experiment registry caps trials at five and cannot silently rewrite a hist
   for(let i=2;i<=5;i++)log=registerDiscoveryExperiment(log,{...row,id:`C0${i}`});
   assert.throws(()=>registerDiscoveryExperiment(log,{...row,id:'C06'}),/Maximum five/);
 });
+test('experiment registry preserves the stricter three-trial user limit even when refreshing an existing preview',()=>{
+  const row={id:'C01',baselineAnalysisHash:'b',config:{version:'v1'}};
+  let log=registerDiscoveryExperiment({maxExperiments:3},row);
+  log=registerDiscoveryExperiment(log,{...row,id:'C02'});log=registerDiscoveryExperiment(log,{...row,id:'C03'});
+  assert.equal(registerDiscoveryExperiment(log,row).maxExperiments,3);
+  assert.throws(()=>registerDiscoveryExperiment(log,{...row,id:'C04'}),/Maximum 3/);
+});

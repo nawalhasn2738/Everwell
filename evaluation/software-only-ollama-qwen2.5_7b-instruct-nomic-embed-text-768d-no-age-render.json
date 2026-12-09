@@ -1,0 +1,10 @@
+{
+  "mode": "SOFTWARE-FIXTURE-RENDER-NOT-LIVE-PUBLIC-DATA",
+  "modelRequests": 0,
+  "sampleSize": 2,
+  "knownAgeRespondents": 0,
+  "nonemptyKnownSegments": 0,
+  "segmentTableRendered": true,
+  "segmentViewUnavailable": false,
+  "note": "Backend does not invent ages. Existing UI does not suppress segment table for all-Unknown source."
+}

@@ -1,0 +1,10 @@
+{
+  "completedAt": "2026-12-09T13:12:02.135Z",
+  "command": "node --test --test-concurrency=1 tests/*.test.js",
+  "tests": 409,
+  "pass": 409,
+  "fail": 0,
+  "skipped": 0,
+  "durationMs": 53114.4108,
+  "log": "tmp/final-delivery-regression.txt"
+}

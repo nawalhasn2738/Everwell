@@ -25,7 +25,9 @@ export function mergePreview({clusters,labels,sources,config,sourceHash,baseline
 }
 export function registerDiscoveryExperiment(log,row){
   const records=log?.experiments||[],old=records.find(r=>r.id===row.id);
+  const maximum=log?.maxExperiments??5;
+  if(!Number.isInteger(maximum)||maximum<1||maximum>5)throw Error('Invalid experiment limit');
   if(old&&(old.baselineAnalysisHash!==row.baselineAnalysisHash||hash(old.config)!==hash(row.config)))throw Error('Experiment ID cannot be reused for a different version/input');
-  if(!old&&records.length>=5)throw Error('Maximum five discovery experiments');
-  return{...log,maxExperiments:5,experiments:old?records.map(r=>r.id===row.id?row:r):[...records,row]};
+  if(!old&&records.length>=maximum)throw Error(maximum===5?'Maximum five discovery experiments':`Maximum ${maximum} authorized discovery experiments`);
+  return{...log,maxExperiments:maximum,experiments:old?records.map(r=>r.id===row.id?row:r):[...records,row]};
 }
