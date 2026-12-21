@@ -7,6 +7,8 @@ import { storedFailure } from '../security/errors.js';
 
 export function createAnalysisRepository(pool) {
   return {
+    latestCompleted: (companyId, surveyId) => withTenant(pool, companyId, async db =>
+      (await db.query("SELECT id FROM analyses WHERE company_id=$1 AND survey_id=$2 AND status='completed' ORDER BY created_at DESC,id DESC LIMIT 1", [companyId, surveyId])).rows[0]?.id || null),
     list: companyId => withTenant(pool, companyId, async db => (await db.query('SELECT a.id,a.survey_id,a.status,a.progress,a.stage,a.created_at,a.last_error,s.filename FROM analyses a JOIN surveys s ON s.company_id=a.company_id AND s.id=a.survey_id WHERE a.company_id=$1 ORDER BY a.created_at DESC LIMIT 100', [companyId])).rows.map(row => ({ ...row, last_error: storedFailure(row.last_error) }))),
     find: (companyId, id) => withTenant(pool, companyId, async db => {
       const row = (await db.query('SELECT * FROM analyses WHERE company_id=$1 AND id=$2', [companyId, id])).rows[0];

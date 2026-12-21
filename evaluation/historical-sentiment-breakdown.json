@@ -1,0 +1,598 @@
+{
+  "scope": "Historical reviewed 300-row evaluation; no new inference or held-out claim",
+  "analysisHash": "0e3063298955bd4022462d480ca0fea395116579591b10352003fd5fccb6bb9b",
+  "configuration": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v2-split",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 5,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "sampleSize": 300,
+  "correct": 218,
+  "overallAccuracy": 0.7266666666666667,
+  "overallAccuracyInterval": {
+    "method": "Wilson binomial 95%",
+    "lower": 0.6736074258805683,
+    "upper": 0.7739944271643041
+  },
+  "confusionMatrix": {
+    "positive": {
+      "positive": 3,
+      "negative": 0,
+      "neutral": 0
+    },
+    "negative": {
+      "positive": 25,
+      "negative": 207,
+      "neutral": 57
+    },
+    "neutral": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 8
+    }
+  },
+  "confusionMatrixAxes": {
+    "rows": "expected",
+    "columns": "predicted"
+  },
+  "bySentiment": {
+    "positive": {
+      "support": 3,
+      "correct": 3,
+      "accuracy": 1,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.4385029682449546,
+        "upper": 1
+      },
+      "adequatelySampled": false,
+      "status": "insufficient-sample",
+      "precision": 0.10714285714285714,
+      "recall": 1,
+      "f1": 0.19354838709677416
+    },
+    "negative": {
+      "support": 289,
+      "correct": 207,
+      "accuracy": 0.7162629757785467,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.6617153411461436,
+        "upper": 0.7651367873174599
+      },
+      "adequatelySampled": true,
+      "status": "failed",
+      "precision": 1,
+      "recall": 0.7162629757785467,
+      "f1": 0.8346774193548386
+    },
+    "neutral": {
+      "support": 8,
+      "correct": 8,
+      "accuracy": 1,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.6755924351161198,
+        "upper": 1
+      },
+      "adequatelySampled": false,
+      "status": "insufficient-sample",
+      "precision": 0.12307692307692308,
+      "recall": 1,
+      "f1": 0.21917808219178084
+    }
+  },
+  "byCategory": {
+    "personalisation": {
+      "support": 97,
+      "correct": 15,
+      "accuracy": 0.15463917525773196,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.09601122102239842,
+        "upper": 0.2395795093821221
+      },
+      "adequatelySampled": true,
+      "status": "failed"
+    },
+    "pricing": {
+      "support": 73,
+      "correct": 73,
+      "accuracy": 1,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.9500079920442688,
+        "upper": 0.9999999999999998
+      },
+      "adequatelySampled": true,
+      "status": "passed"
+    },
+    "support_delay": {
+      "support": 52,
+      "correct": 51,
+      "accuracy": 0.9807692307692307,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.8987948887210774,
+        "upper": 0.9965971919290547
+      },
+      "adequatelySampled": true,
+      "status": "passed"
+    },
+    "trust": {
+      "support": 3,
+      "correct": 3,
+      "accuracy": 1,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.4385029682449546,
+        "upper": 1
+      },
+      "adequatelySampled": false,
+      "status": "insufficient-sample"
+    },
+    "ui_clutter": {
+      "support": 117,
+      "correct": 117,
+      "accuracy": 1,
+      "accuracyInterval": {
+        "method": "Wilson binomial 95%",
+        "lower": 0.9682107543372667,
+        "upper": 1
+      },
+      "adequatelySampled": true,
+      "status": "passed"
+    }
+  },
+  "errors": [
+    {
+      "id": "r-121",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-122",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-123",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-125",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-126",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-128",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-129",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-130",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-131",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-132",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-133",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-135",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-136",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-137",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-138",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-139",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-140",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-142",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-143",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-144",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-145",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-146",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-147",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-149",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-150",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-151",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-152",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-153",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-154",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-156",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-157",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-158",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-159",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-160",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-161",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-163",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-164",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-166",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-167",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-168",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-170",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-171",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-172",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-173",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-174",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-177",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-178",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-179",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-180",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-181",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-182",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-184",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-185",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-186",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-187",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-188",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-189",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-191",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-192",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-193",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-194",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-195",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-196",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-198",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-199",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-200",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-201",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-202",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-203",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-205",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-207",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-208",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-209",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-210",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-212",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-213",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-214",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-215",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "r-216",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-217",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-219",
+      "expected": "negative",
+      "predicted": "positive"
+    },
+    {
+      "id": "r-220",
+      "expected": "negative",
+      "predicted": "positive"
+    }
+  ],
+  "targets": {
+    "overall": 0.85,
+    "category": 0.8,
+    "minimumCategorySample": 30,
+    "sampleMinimumApproved": false
+  },
+  "overallStatus": "failed",
+  "categoryStatus": "failed",
+  "predictionsSha256": "fe18e74a155df6b99e594f27518d76539324f11ae994aa75abe0d9e42e755a8e"
+}

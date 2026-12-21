@@ -8,6 +8,7 @@ import session from 'express-session';
 import { randomUUID } from 'node:crypto';
 import { migrate } from '../scripts/migrate.js';
 import { provisionRoles } from '../scripts/roles.js';
+import { databaseTestCredentials } from './fixtures/database-credentials.js';
 import { createApp } from '../src/app.js';
 import { withTenant } from '../src/db.js';
 import { createSurveyRepository } from '../src/repositories/surveys.js';
@@ -39,7 +40,7 @@ test('Phase 3 database, queue and HTTP integration', async t => {
   };
   try {
     await migrate(pool);
-    await provisionRoles(pool, { everwell_app: 'test-app-password-long-enough', everwell_worker: 'test-worker-password-long-enough' });
+    await provisionRoles(pool, databaseTestCredentials({}));
     for (const slug of ['a', 'b']) {
       const companyId = (await pool.query('INSERT INTO companies(slug,name) VALUES($1,$1) RETURNING id', [slug])).rows[0].id;
       if (slug === 'a') companyA = companyId; else companyB = companyId;

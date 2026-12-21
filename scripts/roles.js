@@ -12,11 +12,24 @@ export async function provisionRoles(pool, passwords) {
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
+    const { rows: [setupRole] } = await client.query('SELECT rolsuper FROM pg_roles WHERE rolname=current_user');
     for (const [role, password] of Object.entries(passwords)) {
       if (!(await client.query('SELECT 1 FROM pg_roles WHERE rolname=$1', [role])).rowCount) {
         await client.query(`CREATE ROLE ${pg.escapeIdentifier(role)} LOGIN`);
       }
-      await client.query(`ALTER ROLE ${pg.escapeIdentifier(role)} NOSUPERUSER NOBYPASSRLS NOCREATEDB NOCREATEROLE PASSWORD ${pg.escapeLiteral(password)}`);
+      if (!setupRole.rolsuper) {
+        // Managed Postgres administrators cannot set superuser/BYPASSRLS flags,
+        // even to false. SQL-created roles default to both false. Refuse any
+        // existing elevated role instead of silently accepting its privileges.
+        const { rows: [target] } = await client.query(`WITH RECURSIVE memberships AS (
+          SELECT oid,rolsuper,rolbypassrls FROM pg_roles WHERE rolname=$1
+          UNION SELECT parent.oid,parent.rolsuper,parent.rolbypassrls FROM pg_roles parent
+          JOIN pg_auth_members m ON m.roleid=parent.oid JOIN memberships child ON child.oid=m.member
+        ) SELECT bool_or(rolsuper OR rolbypassrls) AS elevated FROM memberships`, [role]);
+        if (!target || target.elevated !== false) throw new Error('Runtime role has elevated direct or inherited privileges; provisioning refused');
+      }
+      const restrictions = setupRole.rolsuper ? 'NOSUPERUSER NOBYPASSRLS ' : '';
+      await client.query(`ALTER ROLE ${pg.escapeIdentifier(role)} ${restrictions}NOCREATEDB NOCREATEROLE PASSWORD ${pg.escapeLiteral(password)}`);
     }
     await client.query(`
       REVOKE CREATE ON SCHEMA public FROM PUBLIC;

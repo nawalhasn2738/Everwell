@@ -13,8 +13,16 @@ import { ingestionConfig } from '../src/ingestion/config.js';
 import { runAnalysis } from '../src/analysis/engine.js';
 import { hash } from '../src/analysis/util.js';
 import { testProvider, memoryCache } from './fixtures/analysis-provider.js';
+import { compatibleLegacyConfig } from '../scripts/lib/classification-resume.js';
 
 const config = analysisConfig({ LLM_PROVIDER: 'ollama' });
+
+test('changed mixed-sentiment semantics cannot replay historical v1 classifications as current', () => {
+  const previous = { ...config, classificationPolicyVersion: 'id-complete-v1' };
+  delete previous.classificationConfigVersion;
+  assert.equal(compatibleLegacyConfig(config, previous), false);
+  assert.equal(compatibleLegacyConfig({ ...config, classificationConfigVersion: 'classification-config-v2-split' }, previous), true);
+});
 test('CLI evaluation budget stays ten minutes by default and supports explicit bounded long runs',()=>{
   assert.equal(evaluationTimeBudget(['--live']),600);assert.equal(evaluationTimeBudget(['--live','--max-seconds=10800']),10800);
 });
@@ -138,6 +146,7 @@ test('failed run writes sanitized local-only status with no analysis, template o
   }finally{await rm(dir,{recursive:true,force:true});}
 });
 test('split live orchestration records recovery and read-only legacy provenance without relabelling old cache',async()=>{
+  const config = { ...analysisConfig({ LLM_PROVIDER: 'ollama', CLASSIFICATION_BATCH_SIZE: '5' }), classificationConfigVersion: 'classification-config-v2-split' };
   const dir=await mkdtemp(join(tmpdir(),'everwell-split-resume-')),fixtureProvider=testProvider(768),oldConfig={...config,classificationPolicyVersion:'id-complete-v1'};delete oldConfig.classificationConfigVersion;
   let current=false;
   const http=async(url,options)=>{

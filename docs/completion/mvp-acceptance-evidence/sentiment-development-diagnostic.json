@@ -1,0 +1,29 @@
+{
+  "scope": "Development diagnostic, not independent validation after the subsequent schema correction",
+  "dataset": "heldout-sentiment-v1",
+  "attempts": [
+    {
+      "status": "incomplete",
+      "elapsedSeconds": 170.243,
+      "acceptedPredictions": 0,
+      "calls": 3,
+      "metrics": null
+    },
+    {
+      "status": "incomplete",
+      "elapsedSeconds": 106.222,
+      "acceptedPredictions": 0,
+      "calls": 3,
+      "metrics": null
+    }
+  ],
+  "rejectionReasons": [
+    "Invalid model output: theme was not a response candidate",
+    "Invalid model output: theme was not a response candidate",
+    "Invalid model output: theme was not a response candidate"
+  ],
+  "lastStructuredOutput": "{\n  \"responses\": [\n    {\n      \"id\": \"heldout-021\",\n      \"relevant\": true,\n      \"sentiment\": \"positive\",\n      \"mixed\": false,\n      \"themes\": [\n        {\n          \"id\": \"subscription value\",\n          \"sentiment\": \"positive\",\n          \"mixed\": false,\n          \"evidence\": \"The subscription is excellent value and I am pleased with its affordable price.\"\n        }\n      ]\n    }\n  ]\n}",
+  "rootCause": "Model invented a theme ID despite an empty candidate list; existing source/candidate validator rejected it.",
+  "correction": "New candidate-ids-v1 schema constrains emitted theme IDs, including maxItems=0 with no candidates. Historical snapshots keep their old schema.",
+  "remaining": "A separate frozen reserve dataset must be evaluated without subsequent tuning."
+}

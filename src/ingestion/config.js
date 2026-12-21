@@ -13,7 +13,7 @@ function integer(env, name, fallback, min, max) {
 export function ingestionConfig(env = process.env) {
   const bands = env.GENERATION_BANDS_JSON ? JSON.parse(env.GENERATION_BANDS_JSON) : structuredClone(DEFAULT_BANDS);
   if (!Array.isArray(bands) || !bands.length || bands.length > 20 || bands.some(b =>
-    typeof b.name !== 'string' || !b.name.trim() || b.name.length > 60 || b.name === 'Unknown'
+    typeof b.name !== 'string' || !b.name.trim() || b.name.trim() !== b.name || b.name.length > 60 || ['unknown', 'overall'].includes(b.name.toLowerCase())
     || !Number.isInteger(b.minYear) || b.minYear < 1800
     || (b.maxYear !== null && (!Number.isInteger(b.maxYear) || b.maxYear < b.minYear)))
     || new Set(bands.map(b => b.name)).size !== bands.length

@@ -5,11 +5,19 @@ import { readCsv, ingestionError } from '../ingestion/csv.js';
 import { validateDataset } from '../ingestion/validate.js';
 import { hash } from '../analysis/util.js';
 
-export function createIngestionService(repository, settings, uploadDir) {
+export function createIngestionService(repository, settings, uploadDir, uploadStore) {
   const directory = resolve(uploadDir);
   const filePath = key => {
     if (!/^[0-9a-f-]{36}\.csv$/.test(key)) throw new Error('Invalid stored file key');
     return join(directory, key);
+  };
+  const store = uploadStore || {
+    async put(companyId, key, bytes) {
+      await mkdir(directory, { recursive: true, mode: 0o700 });
+      await writeFile(filePath(key), bytes, { flag: 'wx', mode: 0o600 });
+    },
+    get: (companyId, key) => readFile(filePath(key)),
+    remove: (companyId, key) => unlink(filePath(key)),
   };
   const writer = user => {
     if (!['admin', 'analyst'].includes(user.role)) throw ingestionError('Permission denied', 403);
@@ -25,18 +33,17 @@ export function createIngestionService(repository, settings, uploadDir) {
       const snapshot = { ...settings, referenceYear };
       const csv = readCsv(file.buffer, snapshot);
       const id = randomUUID(), fileKey = `${id}.csv`;
-      await mkdir(directory, { recursive: true, mode: 0o700 });
-      await writeFile(filePath(fileKey), file.buffer, { flag: 'wx', mode: 0o600 });
+      await store.put(user.company_id, fileKey, file.buffer);
       try {
         await repository.create(user.company_id, user.id, { id, filename, fileKey, fileBytes: file.buffer.length, fileSha256: createHash('sha256').update(file.buffer).digest('hex'), headers: csv.headers, settings: snapshot });
-      } catch (error) { await unlink(filePath(fileKey)); throw error; }
+      } catch (error) { await store.remove(user.company_id, fileKey); throw error; }
       return id;
     },
     async map(user, id, mapping) {
       writer(user);
       const survey = await repository.find(user.company_id, id);
       if (!survey) throw ingestionError('Not found', 404);
-      const raw = await readFile(filePath(survey.file_key));
+      const raw = await store.get(user.company_id, survey.file_key);
       if (createHash('sha256').update(raw).digest('hex') !== survey.file_sha256) throw ingestionError('Stored file integrity check failed. Upload the source CSV again.', 409);
       const result = validateDataset(readCsv(raw, survey.settings), mapping, survey.settings);
       await repository.saveValidation(user.company_id, user.id, id, result);
@@ -48,7 +55,7 @@ export function createIngestionService(repository, settings, uploadDir) {
       if (!survey) throw ingestionError('Not found', 404);
       if (survey.status === 'uploaded') return survey;
       let raw;
-      try { raw = await readFile(filePath(survey.file_key)); }
+      try { raw = await store.get(user.company_id, survey.file_key); }
       catch { throw ingestionError('Survey verification failed: original source unavailable.', 409); }
       if (createHash('sha256').update(raw).digest('hex') !== survey.file_sha256) throw ingestionError('Survey verification failed: source integrity mismatch.', 409);
       const expected = validateDataset(readCsv(raw, survey.settings), survey.mapping, survey.settings);

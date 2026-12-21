@@ -9,3 +9,10 @@ evaluation/*-continuation-plan.lock.json
 uploads/
 tmp/
 evaluation/diagnostics/
+.neon
+
+# Browser QA artifacts and any explicit local account configuration
+playwright-report/
+test-results/
+blob-report/
+.env.e2e*

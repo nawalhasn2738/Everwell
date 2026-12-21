@@ -1,5 +1,11 @@
 # Testing record
 
+Current closeout (21 December 2026): [final MVP acceptance matrix](completion/final-mvp-acceptance.md) and [checkpoint review](completion/final-mvp-checkpoint.md) supersede dated status summaries below. Current full regression: 435 passed, zero failed, one native-only skip; build passed 134 JavaScript modules, 20 EJS templates and policy/function types. Historical native results are retained separately; no native migration/setup/deletion suite was rerun on hosted QA in this closeout. Current browser evidence is recorded in the final acceptance record. Overall product acceptance remains blocked by analytical-quality and semantic hostile-input evidence gaps.
+
+Latest browser update (20 December 2026): [permanent Playwright QA](completion/playwright-browser-qa-report.md) genuinely executed all six screens with Chromium at desktop/narrow widths: 30 passed, zero failed, two deliberate duplicate-write skips, 23 PNGs and four verified browser downloads. Fourteen automated accessibility/focus/layout audits passed; full accessibility compliance is not claimed. Existing software suite remains separate: final run 435 passed, one native-only skip (including three report-privacy regressions); build passed. The earlier in-app-host blocker below is historical and is no longer a prerequisite for repository browser QA. [Setup and safety gates](BROWSER_QA.md).
+
+Current execution update (19 December 2026): see [the phased MVP results](completion/mvp-free-ollama-progress.md). The older counts and infrastructure blocks below are historical. Native QA subsequently passed 21 checks on Neon PostgreSQL 18.7; local real Ollama analysis passed. Current regression uses an explicitly empty dotenv file so it cannot select hosted TEST_DATABASE_URL. Browser QA remains blocked by runtime startup; HTTP passes are not browser passes. Do not repeat native setup/migrations merely because the older section says unavailable.
+
 Generated 2026-12-09T13:31:15.777Z. Host Node **v24.14.0**, Windows PowerShell. This report distinguishes software tests, actual HTTP attempts, blocked infrastructure, and unexecuted manual checks. No guards, truth labels, thresholds, RLS or application queue logic were changed; no commits/pushes.
 
 ## Results
@@ -288,3 +294,7 @@ Source: MVP plan, page 3 (FR-01–FR-11), page 11 (definition of done). [Origina
 | Additional criterion | Status | Evidence and caveat |
 | --- | --- | --- |
 | prompt-injection resistance | partly met | Saved live probe: no observed disclosure or schema breaks; seven instruction-only inputs accepted as UI feedback; 11 of 12 controls rejected, making pairs mostly incomparable. Not whole-pipeline resistance proof. |
+
+## Non-browser continuation ? 19 December 2026
+
+Latest exact tests, full 1,000-row analysis measurements, fresh-login export recovery and reserve sentiment status are in [mvp-acceptance-continuation.md](completion/mvp-acceptance-continuation.md). Current software lane: 433 total, 432 passed, zero failed, one native-only skip; build 134 JavaScript modules and 20 EJS templates. Both native database setup and browser QA remain separate from these embedded/HTTP regressions; no hosted migrations or seeds were rerun.

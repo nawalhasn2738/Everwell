@@ -1,0 +1,17 @@
+# Ollama 1,000-row benchmark: prepared, not executed
+
+Preparation was gated on the successful real-model four-row analysis `f4c7cf65-5459-4f9b-8eb8-cf751fa635df`. No benchmark job has been submitted.
+
+Artifacts: `examples/benchmarks/ollama-1000/survey.csv`, separate `planted-truth.json`, and SHA-256 `manifest.json`. There are 1,000 unique respondent IDs and 40 distinct synthetic texts; each of navigation, support, pricing and features has 250 planted rows. Reference year: 2026. Repetition is intentional for a row-throughput workload and must be disclosed in comparisons. This is not reviewed semantic ground truth or a diverse-language corpus.
+
+Before execution, positively identify an approved disposable QA branch and its existing schema, restricted credentials, and local model availability. Do not use persistent development or production data, rerun migrations/seeds, reset data, overwrite previous snapshots, or share this worker with unrelated jobs. Separate local QA app/worker configuration must target that branch consistently. Existing `verify-ollama.js` is a small-run harness, not a 1,000-row runner; do not claim it executed this dataset.
+
+Use `LLM_PROVIDER=ollama`, Qwen `qwen2.5:7b-instruct`, Nomic `nomic-embed-text:latest`, dimensions 768, and initially the proven batch size one with 240-second request timeout. Record exact model digests, hardware/CPU/GPU, model options, row/unique-text counts, cache state and application revision. Existing seeds/roles need no recreation. Confirm no unrelated claimable jobs before starting.
+
+Upload **only** `survey.csv` through the actual app; map respondent_id, birth_year, region and text, set reference year 2026, verify all 1,000 respondents remain after validation, then enqueue a new analysis. Keep planted truth outside model input. Run the actual queue worker, record per-stage elapsed time, successful/failed calls, retries/splits, cache hits, dimensions, attempt counts, peak memory if observable, and verified publication/export. No paid-provider fallback is allowed.
+
+Choose an explicit wall-clock/resource budget before execution. CPU-only single-response calls measured 63–80 seconds in the small run: 1,000 responses may require many hours; this is not a measured benchmark forecast. If the budget is exceeded, record incomplete status and stop the owned synthetic job safely without publishing partial coverage. Do not label a truncated run as success or increase timeouts past lease safety to force completion.
+
+Acceptance requires: 1,000 source respondents and complete classification coverage; finite persisted 768-dimensional Ollama vectors; real Qwen labels/classifications; verified exact-source evidence; deterministic totals/shares/segments; non-superuser/non-bypass app and worker; foreign-tenant and Viewer denial; no partial publication; and verified JSON/CSV export. Synthetic topic support and sentiment expectations are diagnostic only until a human reviews and aligns generated labels. No precision/recall or semantic accuracy claim may precede that review.
+
+For reproducibility, distinguish cold application cache from warm cache and warm model weights. Do not delete shared cache rows to manufacture a cold run: use a fresh approved environment or report the existing cache state. Keep previous fixture hashes and outputs intact. A later rerun must identify which cache/provider/model dimensions were reused. Report failures, time-budget stops and unverified coverage explicitly.

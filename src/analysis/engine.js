@@ -20,7 +20,7 @@ export async function runAnalysis({ survey, responses, questionnaire, config, pr
     await checkpoint('embeddings', 10 + Math.floor(vectors.size / Math.max(unique.length, 1) * 25));
     const missing = [];
     for (const [digest, text] of batch) {
-      const key = hash({ provider: config.provider || 'openai', model: config.embeddingModel, dimensions: config.dimensions, digest });
+      const key = hash({ provider: config.provider || 'openai', apiBackend: config.apiBackend, model: config.embeddingModel, dimensions: config.dimensions, digest });
       const vector = await cache.getEmbedding(key);
       if (vector) { vectors.set(digest, normalize(vector, config.dimensions)); embeddingHits++; }
       else missing.push({ digest, key, text });
@@ -86,6 +86,6 @@ export async function runAnalysis({ survey, responses, questionnaire, config, pr
   classifications.push(...classified.classifications); llmHits+=classified.llmCacheHits;
   await checkpoint('statistics', 95);
   return finalizeClassifications({responses,labels,classifications,settings:survey.settings,config,diagnostics:{
-    ...unitDiagnostics,...clusterDiagnostics,unitCount:units.length,uniqueEmbeddingInputs:unique.length,discoveredClusters:activeClusters.length,keptLabels:labels.length,embeddingCacheHits:embeddingHits,llmCacheHits:llmHits,...mergeDiagnostics,...(modernLabels?{labelAttempts}:{})
+    ...unitDiagnostics,...clusterDiagnostics,unitCount:units.length,uniqueEmbeddingInputs:unique.length,discoveredClusters:activeClusters.length,keptLabels:labels.length,embeddingCacheHits:embeddingHits,llmCacheHits:llmHits,classificationReusedResponses:classified.classificationReusedResponses,...mergeDiagnostics,...(modernLabels?{labelAttempts}:{})
   }});
 }

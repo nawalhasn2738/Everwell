@@ -4,7 +4,9 @@ import { createPool, assertRuntimeRole } from '../db.js';
 import { logger } from '../logger.js';
 import { processNextJob } from './queue.js';
 
-const pool = createPool(readConfig().databaseUrl);
+const config = readConfig();
+if (process.env.APP_DATABASE_URL && !process.env.WORKER_DATABASE_URL) throw new Error('WORKER_DATABASE_URL is required when a separate application connection is configured');
+const pool = createPool(process.env.WORKER_DATABASE_URL || config.databaseUrl);
 pool.on('error', err => logger.error({ err }, 'Worker database pool error'));
 await assertRuntimeRole(pool);
 let stopping = false;

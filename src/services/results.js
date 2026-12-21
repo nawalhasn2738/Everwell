@@ -21,11 +21,12 @@ export function filterVerbatims(bundle, query) {
     filters: { theme, segment, sentiment, response }, generations };
 }
 
-const parameterKeys = ['provider','providerProtocolVersion','ollamaOptions','labelPromptVersion','labelPolicyVersion','labelMaxAttempts','classificationPolicyVersion','classificationMaxAttempts','algorithm','dimensions','similarityThreshold','minClusterRespondents','maxThemes','maxUnitsPerResponse','maxUnitChars','maxResponseChars','embeddingBatchSize','classificationBatchSize','maxDiscoveryClusters','sampleUnitsPerCluster','requestTimeoutMs','verificationVersion','securityVersion'];
+const parameterKeys = ['provider','apiBackend','gatewayBaseUrl','providerProtocolVersion','ollamaOptions','labelPromptVersion','labelPolicyVersion','labelMaxAttempts','classificationPolicyVersion','classificationConfigVersion','classificationSchemaVersion','classificationReuseVersion','provenanceVersion','classificationMaxAttempts','algorithm','dimensions','similarityThreshold','minClusterRespondents','maxThemes','maxUnitsPerResponse','maxUnitChars','maxResponseChars','embeddingBatchSize','classificationBatchSize','maxDiscoveryClusters','sampleUnitsPerCluster','requestTimeoutMs','verificationVersion','securityVersion'];
 export function exportBundle(bundle) {
   const { analysis, result, recommendation } = bundle;
   return {
     exportVersion: 'everwell-export-v1',
+    provenance: result.provenance || { status: 'not-captured', note: 'Historical run; model digests and evaluation provenance were not captured.' },
     analysis: { id: analysis.id, surveyId: analysis.survey_id, surveyName: bundle.survey.filename, status: analysis.status, createdAt: analysis.created_at,
       model: analysis.model, embeddingModel: analysis.embedding_model, promptVersion: analysis.prompt_version, questionnaireVersion: analysis.questionnaire_version,
       parameters: Object.fromEntries(parameterKeys.filter(key => analysis.params[key] !== undefined).map(key => [key, analysis.params[key]])) },
@@ -55,7 +56,7 @@ export function exportCsv(data) {
   const rows = [];
   const add = row => rows.push(columns.map(key => csvCell({ analysis_id: data.analysis.id, recommendation_run_id: data.recommendationRun?.id || '', ...row }[key])).join(','));
   add({ record_type: 'method', id: data.analysis.id, sample_size: data.sampleSize, low_sample: data.lowSample, method: data.method, limitations: data.limitations,
-    references: { analysis: data.analysis, lowSampleThreshold: data.lowSampleThreshold, verification: data.verification, recommendationStatus: data.recommendationRun?.status || 'not_generated' } });
+    references: { analysis: data.analysis, provenance: data.provenance, lowSampleThreshold: data.lowSampleThreshold, verification: data.verification, recommendationStatus: data.recommendationRun?.status || 'not_generated' } });
   for (const [sentiment, count] of Object.entries(data.sentiment)) add({ record_type: 'sentiment_total', sentiment, count, sample_size: data.sampleSize });
   for (const theme of data.themes) {
     add({ record_type: 'theme', id: theme.id, theme_id: theme.id, text: theme.label, count: theme.count, share: theme.share, sample_size: data.sampleSize,

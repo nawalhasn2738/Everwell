@@ -13,6 +13,7 @@ import session from 'express-session';
 import request from 'supertest';
 import { migrate } from '../scripts/migrate.js';
 import { provisionRoles } from '../scripts/roles.js';
+import { databaseTestCredentials } from './fixtures/database-credentials.js';
 import { createApp } from '../src/app.js';
 import { createLogger } from '../src/logger.js';
 import { createRepositories } from '../src/repositories/index.js';
@@ -37,7 +38,7 @@ test('Phase 5 full-stack security and verification boundaries', async t => {
   const appConfig = { sessionSecret: 'private-session-secret-for-security-tests', cookieSecure: false, trustProxy: false, production: false, ingestion: settings, uploadDir: directory, analysis: config };
   const user = () => ({ company_id: companyA, id: adminA, role: 'admin' });
   try {
-    await migrate(pool); await provisionRoles(pool, { everwell_app: 'test-app-password-long-enough', everwell_worker: 'test-worker-password-long-enough' });
+    await migrate(pool); await provisionRoles(pool, databaseTestCredentials({}));
     for (const slug of ['a', 'b']) {
       const company = (await pool.query('INSERT INTO companies(slug,name) VALUES($1,$1) RETURNING id', [slug])).rows[0].id;
       if (slug === 'a') companyA = company; else companyB = company;

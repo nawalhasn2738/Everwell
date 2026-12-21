@@ -1,0 +1,29 @@
+{
+  "id": "heldout-sentiment-v2",
+  "assessmentDate": "2026-12-19",
+  "role": "held-out-validation",
+  "frozenBeforeInference": true,
+  "responses": 30,
+  "uniqueTexts": 30,
+  "responsesSha256": "77fb5e4b042628679ffd6e4557fc406bd510f49ae67bf6cdbcc23c2b68f9a768",
+  "truthSha256": "378258aeb4f93a13300455786d9b0ad683364e5361cd7627b0f1cb28aef96e5c",
+  "minimumCategorySample": 30,
+  "sampleMinimumApproved": false,
+  "targets": {
+    "overall": 0.85,
+    "adequatelySampledCategory": 0.8
+  },
+  "labelSource": "New coding-assistant-authored synthetic labels; no independent human adjudication.",
+  "prerequisiteFix": "candidate-ids-v1 schema, fixed before constructing or inferring this reserve set",
+  "limitations": [
+    "Ten examples per sentiment class and topic category; category samples are insufficient under the provisional minimum thirty.",
+    "Held out from task-specific tuning, not proven absent from model pretraining.",
+    "Classification with no candidate themes; no end-to-end discovery quality claim.",
+    "No prompt, configuration or label tuning is allowed from these validation results."
+  ],
+  "configurationSha256": "082a8b674515446f883c05ca16b8fccc5f4c65977541caba90b2c47ff9ad9d30",
+  "expectedModelDigests": {
+    "chat": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "embedding": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+  }
+}

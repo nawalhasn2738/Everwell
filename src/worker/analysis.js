@@ -3,6 +3,7 @@ import { createAnalysisProvider } from '../analysis/provider.js';
 import { runAnalysis } from '../analysis/engine.js';
 import { withTenant } from '../db.js';
 import { publicMessage } from '../security/errors.js';
+import { captureProvenance } from '../analysis/provenance.js';
 
 export async function processAnalysisJob(pool, job, { providerFactory = createAnalysisProvider } = {}) {
   const client = await pool.connect();
@@ -21,7 +22,11 @@ export async function processAnalysisJob(pool, job, { providerFactory = createAn
     try {
       if (job.attempts > 3) { await repository.fail('Analysis retry limit reached', false); return; }
       const { analysis, survey, responses } = await repository.load();
-      const result = await runAnalysis({ survey, responses, questionnaire: analysis.questionnaire, config: analysis.params, provider: providerFactory(analysis.params), cache: repository.cache, checkpoint: repository.checkpoint });
+      const provider = providerFactory(analysis.params);
+      const provenance = analysis.params.provenanceVersion
+        ? provider.provenance ? await provider.provenance() : analysis.params.provider !== 'ollama' ? await captureProvenance(analysis.params) : { version: 'analysis-provenance-v1', provider: 'ollama', model: analysis.model, embeddingModel: analysis.embedding_model, identityStatus: 'not-exposed-by-provider', evaluation: { status: 'not-certified' } } : null;
+      const result = await runAnalysis({ survey, responses, questionnaire: analysis.questionnaire, config: analysis.params, provider, cache: repository.cache, checkpoint: repository.checkpoint });
+      if (provenance) result.provenance = provenance;
       await repository.complete(result);
     } catch (error) {
       // Do not persist arbitrary SDK/provider errors, source cells, credentials,

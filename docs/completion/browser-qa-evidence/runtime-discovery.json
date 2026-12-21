@@ -1,0 +1,21 @@
+{
+  "assessmentDate": "2026-12-19",
+  "timezone": "Asia/Karachi",
+  "requestedBrowser": "iab",
+  "setupAttemptsThisSession": 1,
+  "setupReturnedAgent": true,
+  "selectionResult": {
+    "isError": true,
+    "text": "Browser is not available: iab"
+  },
+  "troubleshootingTopicRead": "bootstrap-troubleshooting",
+  "inventoryCalls": 1,
+  "inventoryResult": [],
+  "browserRestored": false,
+  "browserInteractions": 0,
+  "screenshots": 0,
+  "downloads": 0,
+  "priorKernelErrorReproduced": false,
+  "recoveryPerformed": "Reused existing agent; read supported troubleshooting; inspected browser list once; stopped.",
+  "diagnosticLimit": "No browser backend exposed. Host registration/session cause and any failing filesystem path are unknown. No agent-side repair procedure supplied."
+}

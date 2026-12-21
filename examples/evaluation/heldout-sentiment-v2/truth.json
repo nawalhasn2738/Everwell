@@ -1,0 +1,212 @@
+[
+  {
+    "id": "reserve-011",
+    "sentiment": "negative",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-029",
+    "sentiment": "neutral",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-008",
+    "sentiment": "positive",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-010",
+    "sentiment": "positive",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-015",
+    "sentiment": "negative",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-022",
+    "sentiment": "neutral",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-003",
+    "sentiment": "positive",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-025",
+    "sentiment": "neutral",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-020",
+    "sentiment": "negative",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-027",
+    "sentiment": "neutral",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-004",
+    "sentiment": "positive",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-006",
+    "sentiment": "positive",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-018",
+    "sentiment": "negative",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-012",
+    "sentiment": "negative",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-002",
+    "sentiment": "positive",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-009",
+    "sentiment": "positive",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-014",
+    "sentiment": "negative",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-021",
+    "sentiment": "neutral",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-005",
+    "sentiment": "positive",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-017",
+    "sentiment": "negative",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-026",
+    "sentiment": "neutral",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-001",
+    "sentiment": "positive",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-013",
+    "sentiment": "negative",
+    "categories": [
+      "usability"
+    ]
+  },
+  {
+    "id": "reserve-007",
+    "sentiment": "positive",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-024",
+    "sentiment": "neutral",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-030",
+    "sentiment": "neutral",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-019",
+    "sentiment": "negative",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-028",
+    "sentiment": "neutral",
+    "categories": [
+      "value"
+    ]
+  },
+  {
+    "id": "reserve-016",
+    "sentiment": "negative",
+    "categories": [
+      "service"
+    ]
+  },
+  {
+    "id": "reserve-023",
+    "sentiment": "neutral",
+    "categories": [
+      "usability"
+    ]
+  }
+]

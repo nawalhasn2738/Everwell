@@ -1,0 +1,95 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { analysisConfig } from '../src/analysis/config.js';
+import { ingestionConfig } from '../src/ingestion/config.js';
+import { runAnalysis } from '../src/analysis/engine.js';
+import { classifyResponseInputs } from '../src/analysis/classify-responses.js';
+import { verifyAnalysisResult } from '../src/verification/analysis.js';
+import { captureProvenance } from '../src/analysis/provenance.js';
+import { hash } from '../src/analysis/util.js';
+import { memoryCache, testProvider } from './fixtures/analysis-provider.js';
+import { scoreSentiment } from '../scripts/lib/sentiment-evaluation.js';
+import { classificationRequestSchema } from '../src/analysis/classification.js';
+import { validateClassifications } from '../src/analysis/schemas.js';
+import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+
+const config = analysisConfig({ CLASSIFICATION_BATCH_SIZE: '1', CLASSIFICATION_EXACT_REUSE: 'true' });
+const settings = { ...ingestionConfig({}), referenceYear: 2026 };
+test('reserve evaluation freezes unique source text, balanced labels and exact configuration before inference', async () => {
+  const root = 'examples/evaluation/heldout-sentiment-v2/';
+  const manifest = JSON.parse(await readFile(root + 'manifest.json', 'utf8'));
+  const source = await readFile(root + 'responses.json'), labels = await readFile(root + 'truth.json');
+  const protocol = JSON.parse(await readFile(root + 'protocol.json', 'utf8'));
+  assert.equal(createHash('sha256').update(source).digest('hex'), manifest.responsesSha256);
+  assert.equal(createHash('sha256').update(labels).digest('hex'), manifest.truthSha256);
+  assert.equal(hash(protocol), manifest.configurationSha256);
+  assert.equal(protocol.classificationSchemaVersion, 'candidate-ids-v1');
+  const responses = JSON.parse(source), truth = JSON.parse(labels);
+  assert.equal(new Set(responses.map(r => r.text)).size, 30);
+  assert.ok(responses.every(r => Object.keys(r).sort().join(',') === 'id,text'));
+  assert.deepEqual(responses.map(r => r.id), truth.map(r => r.id));
+  for (const sentiment of ['positive', 'negative', 'neutral']) assert.equal(truth.filter(r => r.sentiment === sentiment).length, 10);
+  assert.equal(manifest.role, 'held-out-validation');
+});
+test('candidate constraints prevent empty-candidate theme generation without relaxing final validation', () => {
+  const input = { id: 'a', text: 'The subscription is excellent value.', candidates: [] };
+  const schema = classificationRequestSchema([input], config);
+  assert.equal(schema.properties.responses.items.properties.themes.maxItems, 0);
+  assert.equal(classificationRequestSchema([input]).properties.responses.items.properties.themes.maxItems, 40);
+  const withCandidates = classificationRequestSchema([{ ...input, candidates: ['t1'] }, { ...input, id: 'b', candidates: ['t2'] }], config);
+  assert.deepEqual(withCandidates.properties.responses.items.properties.themes.items.properties.id.enum, ['t1', 't2']);
+  assert.throws(() => validateClassifications({ responses: [{ id: 'a', relevant: true, sentiment: 'positive', mixed: false, themes: [{ id: 't1', sentiment: 'positive', mixed: false, evidence: input.text }] }] }, [input]), /not a response candidate/);
+});
+test('sentiment scores retain strict coverage, expected/predicted confusion and insufficient groups', () => {
+  const truth = [ { id: 'a', sentiment: 'positive', categories: ['support'] }, { id: 'b', sentiment: 'negative', categories: ['support'] }, { id: 'c', sentiment: 'neutral', categories: ['pricing'] } ];
+  const predictions = [{ id: 'a', sentiment: 'positive' }, { id: 'b', sentiment: 'neutral' }, { id: 'c', sentiment: 'neutral' }];
+  const score = scoreSentiment(truth, predictions);
+  assert.equal(score.overallAccuracy, 2 / 3); assert.equal(score.overallStatus, 'failed');
+  assert.equal(score.confusionMatrix.negative.neutral, 1);
+  assert.ok(score.overallAccuracyInterval.lower < 2 / 3 && score.overallAccuracyInterval.upper > 2 / 3);
+  assert.equal(score.bySentiment.neutral.precision, 0.5);
+  assert.equal(score.byCategory.support.accuracy, 0.5); assert.equal(score.byCategory.support.status, 'insufficient-sample');
+  assert.equal(score.categoryStatus, 'insufficient-sample');
+  for (const invalid of [predictions.slice(1), [...predictions, predictions[0]], [...predictions.slice(1), { id: 'foreign', sentiment: 'positive' }]]) assert.throws(() => scoreSentiment(truth, invalid), /coverage/);
+});
+test('exact-input reuse retains all 1000 respondents and verified source memberships', async () => {
+  const responses = Array.from({ length: 1000 }, (_, i) => ({ id: `r${i}`, text: i % 2 ? 'Support staff are helpful and friendly.' : 'The interface is cluttered and slow.', generation: i % 2 ? 'Gen Z' : 'Unknown' }));
+  const provider = testProvider();
+  const checkpoints = [];
+  const result = await runAnalysis({ survey: { settings }, responses, questionnaire: {}, config, provider, cache: memoryCache(), checkpoint: async (stage, progress) => checkpoints.push({ stage, progress }) });
+  assert.equal(provider.calls.classify, 2);
+  assert.equal(result.diagnostics.classificationReusedResponses, 998);
+  assert.equal(new Set(result.responses.map(r => r.id)).size, 1000);
+  assert.equal(result.sampleSize, 1000);
+  assert.equal(result.sentiment.positive, 500); assert.equal(result.sentiment.negative, 500);
+  assert.ok(checkpoints.filter(c => c.stage === 'sentiment').length <= 36);
+  verifyAnalysisResult(result, responses, settings, config);
+});
+test('reuse is versioned, candidate-sensitive and validates each original raw cell', async () => {
+  const text = 'The interface is cluttered and slow.';
+  const run = async (overrides = {}, candidates = [[], []], raw = text) => {
+    const provider = testProvider();
+    const inputs = ['a', 'b'].map((id, i) => ({ id, text, candidates: candidates[i] }));
+    const responses = inputs.map((r, i) => ({ ...r, raw_values: { text: i ? raw : text } }));
+    const result = await classifyResponseInputs({ inputs, responses, labels: [], questionnaire: {}, config: { ...config, ...overrides }, provider, cache: memoryCache(), safety: '', model: null });
+    return { result, calls: provider.calls.classify };
+  };
+  assert.equal((await run({ classificationReuseVersion: undefined })).calls, 2);
+  assert.equal((await run({}, [[], ['t1']])).calls, 2);
+  await assert.rejects(run({}, [['t1'], ['t1']], 'Different original raw source text.'), /exact source substring/);
+  const batched = await run({ classificationBatchSize: 2 }, [['t1'], ['t1']]);
+  assert.equal(batched.calls, 1); assert.equal(batched.result.classifications.length, 2);
+  batched.result.classifications[0].themes[0].evidence = 'Changed';
+  assert.equal(batched.result.classifications[1].themes[0].evidence, text);
+});
+test('provenance records allowlisted identities/config hash without certifying cached origins', async () => {
+  const local = analysisConfig({ LLM_PROVIDER: 'ollama' });
+  const digest = 'a'.repeat(64);
+  const provenance = await captureProvenance(local, { fetchImpl: async url => Response.json(url.endsWith('/version') ? { version: '0.13.1' } : { models: [{ name: 'qwen2.5:7b-instruct', digest, size: 100 }, { name: 'nomic-embed-text:latest', digest, size: 200 }] }) });
+  assert.equal(provenance.models.chat.digest, digest);
+  assert.equal(provenance.configurationSha256, hash(local));
+  assert.equal(provenance.evaluation.status, 'not-certified');
+  assert.match(provenance.limitations[0], /cached/);
+  assert.equal((await captureProvenance(local, { fetchImpl: async () => Response.json({}) })).identityStatus, 'unavailable');
+});

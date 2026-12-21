@@ -12,12 +12,15 @@ import request from 'supertest';
 import { parse } from 'csv-parse/sync';
 import { migrate } from '../scripts/migrate.js';
 import { provisionRoles } from '../scripts/roles.js';
+import { databaseTestCredentials } from './fixtures/database-credentials.js';
 import { createApp } from '../src/app.js';
 import { analysisConfig } from '../src/analysis/config.js';
 import { ingestionConfig } from '../src/ingestion/config.js';
 import { processNextJob } from '../src/worker/queue.js';
 import { testProvider } from './fixtures/analysis-provider.js';
 import { hash, login, token } from './helpers.js';
+import { createAnalysisRepository } from '../src/repositories/analyses.js';
+import { withTenant } from '../src/db.js';
 
 test('Phase 6 persisted six-screen workflow and verified exports', async t => {
   const database = new PGlite({ extensions: { vector } });
@@ -28,7 +31,7 @@ test('Phase 6 persisted six-screen workflow and verified exports', async t => {
   const store = new session.MemoryStore();
   try {
     await migrate(pool);
-    await provisionRoles(pool, { everwell_app: 'test-app-password-long-enough', everwell_worker: 'test-worker-password-long-enough' });
+    await provisionRoles(pool, databaseTestCredentials({}));
     for (const slug of ['a','b']) {
       const cid = (await pool.query('INSERT INTO companies(slug,name) VALUES($1,$1) RETURNING id', [slug])).rows[0].id;
       if (slug === 'a') company = cid;
@@ -89,6 +92,7 @@ test('Phase 6 persisted six-screen workflow and verified exports', async t => {
       await agent.get(`/analyses/${analysisId}`).expect(200).expect(/queued/).expect(/data-status-url/);
       const status = await agent.get(`/analyses/${analysisId}/status`).expect(200);
       assert.equal(status.body.status, 'queued');
+      await agent.get(`/analyses/latest/${surveyId}`).expect(404);
       for (const path of ['results','verbatims','export?format=json','export?format=csv']) await agent.get(`/analyses/${analysisId}/${path}`).expect(409);
       await agent.get('/analyses').expect(200).expect(/frontend.csv/).expect(/queued/);
       await agent.post('/questionnaire').type('form').send({ ...form, base_version: '2', goals: 'Later context' }).expect(302);
@@ -101,6 +105,15 @@ test('Phase 6 persisted six-screen workflow and verified exports', async t => {
       assert.match(page.text, /Company context version: 2/); assert.match(page.text, /Export verified JSON/);
       assert.match(page.text, /verbatims\?theme=t1&amp;response=/); assert.match(page.text, /Low sample/i);
       await agent.get('/analyses').expect(200).expect(/Results/).expect(/Verbatims/);
+      await agent.get(`/analyses/latest/${surveyId}`).expect(302).expect('Location', `/analyses/${analysisId}/results`);
+      const owner = await withTenant(pool, company, async db => (await db.query("SELECT * FROM users WHERE company_id=$1 AND role='admin'", [company])).rows[0]);
+      const newer = await createAnalysisRepository(pool).enqueue(owner, surveyId, analysisConfig({ CLUSTER_SIMILARITY_THRESHOLD: '0.8' }));
+      await agent.get(`/analyses/latest/${surveyId}`).expect(302).expect('Location', `/analyses/${analysisId}/results`);
+      await role();
+      await pool.query("UPDATE jobs SET status='failed' WHERE id=(SELECT job_id FROM analyses WHERE id=$1)", [newer]);
+      await pool.query("UPDATE analyses SET status='failed' WHERE id=$1", [newer]);
+      await role('everwell_app');
+      await agent.get(`/analyses/latest/${surveyId}`).expect(302).expect('Location', `/analyses/${analysisId}/results`);
       const link = page.text.match(/href="(\/analyses\/[^\"]+\/verbatims\?theme=t1&amp;response=[^\"]+)"/)[1].replaceAll('&amp;', '&');
       await agent.get(link.split('#')[0]).expect(200).expect(/Matched responses: 1 of 60/);
     });
@@ -144,6 +157,7 @@ test('Phase 6 persisted six-screen workflow and verified exports', async t => {
       }
       const { agent: other } = await login(app, 'admin', 'b');
       await other.get('/questionnaire').expect(200).expect(/Not saved yet/);
+      await other.get(`/analyses/latest/${surveyId}`).expect(404);
       for (const suffix of ['results','verbatims','status','export?format=json','export?format=csv']) {
         await other.get(`/analyses/${analysisId}/${suffix}${suffix.includes('?') ? '&' : '?'}company_id=${company}`).expect(404);
         await request(app).get(`/analyses/${analysisId}/${suffix}`).expect(302).expect('Location', '/login');

@@ -11,6 +11,7 @@ import session from 'express-session';
 import request from 'supertest';
 import { migrate } from '../scripts/migrate.js';
 import { provisionRoles } from '../scripts/roles.js';
+import { databaseTestCredentials } from './fixtures/database-credentials.js';
 import { createApp } from '../src/app.js';
 import { createSurveyRepository } from '../src/repositories/surveys.js';
 import { createIngestionService } from '../src/services/ingestion.js';
@@ -19,6 +20,7 @@ import { withTenant } from '../src/db.js';
 import { hash, login, token } from './helpers.js';
 
 test('Phase 2 HTTP and PostgreSQL integration', async t => {
+  const rolePasswords = databaseTestCredentials();
   const embedded = process.env.TEST_DATABASE_URL ? null : new PGlite({ extensions: { vector } });
   const pool = new pg.Pool(embedded ? { ...createPgConfig(embedded), max: 1 } : { connectionString: process.env.TEST_DATABASE_URL, max: 1 });
   const directory = await mkdtemp(join(tmpdir(), 'everwell-ingestion-'));
@@ -34,7 +36,7 @@ test('Phase 2 HTTP and PostgreSQL integration', async t => {
   };
   try {
     await migrate(pool);
-    await provisionRoles(pool, { everwell_app: 'app-test-password-123456', everwell_worker: 'worker-test-password-123456' });
+    await provisionRoles(pool, rolePasswords);
     companyA = (await pool.query("INSERT INTO companies(slug,name) VALUES($1,'Ingestion A') RETURNING id", [`ingest-a-${suffix}`])).rows[0].id;
     companyB = (await pool.query("INSERT INTO companies(slug,name) VALUES($1,'Ingestion B') RETURNING id", [`ingest-b-${suffix}`])).rows[0].id;
     for (const company of [companyA, companyB]) for (const role of ['admin', 'analyst', 'viewer']) {

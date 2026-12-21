@@ -6,7 +6,8 @@ import {analysisError} from '../src/analysis/util.js';
 import {validateClassifications} from '../src/analysis/schemas.js';
 import {memoryCache} from './fixtures/analysis-provider.js';
 import {compatibleLegacyConfig,legacyClassificationReplay} from '../scripts/lib/classification-resume.js';
-const config=analysisConfig({LLM_PROVIDER:'ollama'});
+// These tests cover the historical orchestration-only split/replay policy.
+const config={...analysisConfig({LLM_PROVIDER:'ollama'}),classificationConfigVersion:'classification-config-v2-split'};
 const inputs=['a','b','c','d','e'].map(id=>({id,text:`Original response ${id} has unique evidence.`,candidates:['t'],source:{id,text:`Original response ${id} has unique evidence.`,raw_values:{text:`Original response ${id} has unique evidence.`}}}));
 const good=rows=>({responses:rows.map(r=>({id:r.id,relevant:true,sentiment:'negative',mixed:false,themes:[{id:'t',sentiment:'negative',mixed:false,evidence:r.text}]}))});
 const args=(provider,extra={})=>({config,provider,cache:memoryCache(),inputs,data:{responses:inputs.map(({source,...r})=>r),themes:[{id:'t',label:'Experience'}],questionnaire:{}},instructions:classificationInstructions,...extra});

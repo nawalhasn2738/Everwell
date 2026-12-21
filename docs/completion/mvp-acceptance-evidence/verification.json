@@ -1,0 +1,72 @@
+{
+  "focused": {
+    "command": "node --test --test-isolation=none --test-concurrency=1 tests/frontend-http.test.js tests/acceptance-improvements.test.js",
+    "exit": 0,
+    "tests": 17,
+    "pass": 17,
+    "fail": 0,
+    "skipped": 0
+  },
+  "broaderPolicyFocus": {
+    "exit": 0,
+    "tests": 72,
+    "pass": 72,
+    "fail": 0,
+    "skipped": 0
+  },
+  "fullSuite": {
+    "command": "npm test",
+    "exit": 0,
+    "tests": 433,
+    "pass": 432,
+    "fail": 0,
+    "skipped": 1
+  },
+  "build": {
+    "command": "npm run build",
+    "exit": 0,
+    "result": "Build passed: 134 JavaScript modules, 20 EJS templates, Neon policy and function types. Express runs native JavaScript; no client bundler is required.\r"
+  },
+  "diffCheck": {
+    "command": "git diff --check",
+    "exit": 0,
+    "warning": "Existing .gitignore LF/CRLF warning only",
+    "finalAfterReport": true
+  },
+  "hostedSetupRun": false,
+  "benchmarkOrModelCallsDuringNpmTest": false,
+  "isolation": "Explicitly empty dotenv file; inherited TEST_DATABASE_URL removed; embedded disposable databases only",
+  "credentialScan": {
+    "scope": "Files authored or edited in this continuation, including source, reports and datasets",
+    "filesScanned": 39,
+    "credentialValuesPrinted": false,
+    "matchingFiles": [],
+    "passed": true
+  },
+  "finalQaIdentity": {
+    "target": {
+      "project": "wandering-sky-60616421",
+      "branch": "br-quiet-lab-bifm2056",
+      "name": "everwell-qa-integration-20261218",
+      "database": "neondb"
+    },
+    "verifiedAgainstCurrentCompute": true,
+    "endpointSha256": "4cb6a52b430a1fa58cce8ed5064a23975b01aa33398510a63c5b3bd6cc815e25",
+    "roles": [
+      {
+        "current_user": "everwell_app",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      },
+      {
+        "current_user": "everwell_worker",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      }
+    ],
+    "pendingOrRunningJobs": 0,
+    "observedAt": "2026-12-19T13:46:03.723Z"
+  }
+}

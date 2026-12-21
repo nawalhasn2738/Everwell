@@ -31,6 +31,9 @@ import { createQuestionnaireService } from './services/questionnaire.js';
 import { questionnaireRoutes } from './routes/questionnaire.js';
 import { createResultsRepository } from './repositories/results.js';
 import { resultsRoutes } from './routes/results.js';
+import { createNeonUploadStore } from './neon/storage.js';
+import { createNeonIdentityProvider } from './neon/auth.js';
+import { neonRoutes } from './neon/routes.js';
 
 export function createApp({ config, pool, repositories = createRepositories(pool), sessionStore, httpLogger = logger }) {
   const app = express();
@@ -57,7 +60,8 @@ export function createApp({ config, pool, repositories = createRepositories(pool
     resave: false, saveUninitialized: false, rolling: true,
     cookie: { ...cookie, maxAge: 30 * 60 * 1000 },
   }));
-  const auth = createAuthService(repositories);
+  const auth = createAuthService(repositories, config.neon?.authBaseUrl ? createNeonIdentityProvider(config.neon, config.sessionSecret) : null);
+  app.locals.neonAuthEnabled = Boolean(config.neon?.authBaseUrl);
   app.use(async (req, res, next) => {
     res.set('Cache-Control', 'no-store');
     res.locals.currentPath = req.path;
@@ -70,13 +74,14 @@ export function createApp({ config, pool, repositories = createRepositories(pool
   });
   const settings = config.ingestion || ingestionConfig();
   const surveys = createSurveyRepository(pool);
-  const ingestion = createIngestionService(surveys, settings, config.uploadDir || './uploads');
+  const ingestion = createIngestionService(surveys, settings, config.uploadDir || './uploads', config.neon?.storage ? createNeonUploadStore(config.neon.storage) : undefined);
   // Parse bounded multipart data after authentication/authorization, before the
   // global CSRF check. No file is written until CSRF succeeds in the route.
   app.post('/surveys', requireAuth, allowRoles('admin', 'analyst'),
     rateLimit({ windowMs: 15 * 60 * 1000, limit: 30, standardHeaders: 'draft-8', legacyHeaders: false }), csvUpload(settings));
   app.use(csrf);
   app.use(authRoutes(auth, cookie));
+  app.use('/integrations/neon', neonRoutes(config.neon));
   const playbook = config.playbook || loadPlaybook();
   const questionnaire = createQuestionnaireRepository(pool);
   app.use('/questionnaire', questionnaireRoutes(questionnaire, createQuestionnaireService(questionnaire, playbook), playbook));
@@ -93,7 +98,7 @@ export function createApp({ config, pool, repositories = createRepositories(pool
   app.use((error, req, res, next) => {
     req.log.error({ err: error }, 'Request failed');
     if (res.headersSent) return next(error);
-    const status = [400, 403, 404, 409, 413].includes(error.status) ? error.status : 500;
+    const status = [400, 403, 404, 409, 413, 503].includes(error.status) ? error.status : 500;
     res.status(status).render('error', { message: publicMessage(error), user: req.user || null });
   });
   return app;

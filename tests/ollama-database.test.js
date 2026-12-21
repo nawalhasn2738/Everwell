@@ -8,6 +8,7 @@ import { vector } from '@electric-sql/pglite-pgvector';
 import { createPgConfig } from '@electric-sql/pglite/node-postgres';
 import { migrate } from '../scripts/migrate.js';
 import { provisionRoles } from '../scripts/roles.js';
+import { databaseTestCredentials } from './fixtures/database-credentials.js';
 import { withTenant } from '../src/db.js';
 import { createAnalysisRepository } from '../src/repositories/analyses.js';
 import { createSurveyRepository } from '../src/repositories/surveys.js';
@@ -59,7 +60,7 @@ test('Ollama HTTP adapter works through the actual persisted worker pipeline', a
     return { ok: true, json: async () => ({ done: true, done_reason: 'stop', message: { role: 'assistant', content: JSON.stringify(value) } }) };
   };
   try {
-    await migrate(pool); await provisionRoles(pool, { everwell_app: 'app-test-password-long-enough', everwell_worker: 'worker-test-password-long-enough' });
+    await migrate(pool); await provisionRoles(pool, databaseTestCredentials({}));
     const company = (await pool.query("INSERT INTO companies(slug,name) VALUES('local','Local test') RETURNING id")).rows[0].id;
     otherCompany = (await pool.query("INSERT INTO companies(slug,name) VALUES('other','Other tenant') RETURNING id")).rows[0].id;
     const id = (await pool.query("INSERT INTO users(company_id,email,password_hash,role) VALUES($1,'admin@test.local',$2,'admin') RETURNING id", [company, hash])).rows[0].id;

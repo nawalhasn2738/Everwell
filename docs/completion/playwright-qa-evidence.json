@@ -1,0 +1,963 @@
+{
+  "assessmentDate": "2026-12-20",
+  "timezone": "Asia/Karachi",
+  "scope": "Actual repository Playwright Chromium QA; host in-app browser not used or repaired",
+  "versions": {
+    "node": "24.14.0",
+    "playwright": "1.66.1",
+    "axePlaywright": "4.14.1",
+    "chromium": "161.0.8219.4",
+    "fflate": "0.8.4"
+  },
+  "stats": {
+    "startTime": "2026-12-19T19:12:10.376Z",
+    "duration": 262409.05600000004,
+    "expected": 30,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "observations": {
+    "audits": 14,
+    "violations": 0,
+    "unexpectedPageErrors": 0,
+    "unexpectedConsoleErrors": 0,
+    "unexpectedHttpErrors": 0,
+    "unexpectedFailedRequests": 0
+  },
+  "preflight": {
+    "target": {
+      "project": "wandering-sky-60616421",
+      "branch": "br-quiet-lab-bifm2056",
+      "database": "neondb"
+    },
+    "endpointHash": "e5fa34a3c2bd9163da35839b3fa0cc06d52f775ee1c7b6e9403c4dc274727035",
+    "roles": [
+      {
+        "current_user": "everwell_app",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      },
+      {
+        "current_user": "everwell_worker",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      }
+    ],
+    "pendingOrRunningJobs": 0,
+    "baseURL": "http://127.0.0.1:3107",
+    "fixtures": {
+      "positive": {
+        "analysisId": "0592ee90-5095-40a4-92b0-695613afd4b7",
+        "surveyId": "5d5ad799-4d3a-4df1-bcc2-dd7e2ac9a26f",
+        "sampleSize": 12,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "lowSample": {
+        "analysisId": "f4c7cf65-5459-4f9b-8eb8-cf751fa635df",
+        "surveyId": "c0f34114-16f4-4ff0-86eb-9b9fefcdf3b7",
+        "sampleSize": 4,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "pagination": {
+        "analysisId": "00f0fff9-9f78-49a0-b398-1bf2a238aad2",
+        "surveyId": "f406f540-f0eb-4c73-a50d-b963fc44f22e",
+        "sampleSize": 1000,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    "observedAt": "2026-12-19T19:12:18.455Z",
+    "runId": "acceptance-final-afbc5806"
+  },
+  "postflight": {
+    "target": {
+      "project": "wandering-sky-60616421",
+      "branch": "br-quiet-lab-bifm2056",
+      "database": "neondb"
+    },
+    "endpointHash": "e5fa34a3c2bd9163da35839b3fa0cc06d52f775ee1c7b6e9403c4dc274727035",
+    "roles": [
+      {
+        "current_user": "everwell_app",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      },
+      {
+        "current_user": "everwell_worker",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      }
+    ],
+    "pendingOrRunningJobs": 0,
+    "baseURL": "http://127.0.0.1:3107",
+    "fixtures": {
+      "positive": {
+        "analysisId": "0592ee90-5095-40a4-92b0-695613afd4b7",
+        "surveyId": "5d5ad799-4d3a-4df1-bcc2-dd7e2ac9a26f",
+        "sampleSize": 12,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "lowSample": {
+        "analysisId": "f4c7cf65-5459-4f9b-8eb8-cf751fa635df",
+        "surveyId": "c0f34114-16f4-4ff0-86eb-9b9fefcdf3b7",
+        "sampleSize": 4,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "pagination": {
+        "analysisId": "00f0fff9-9f78-49a0-b398-1bf2a238aad2",
+        "surveyId": "f406f540-f0eb-4c73-a50d-b963fc44f22e",
+        "sampleSize": 1000,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    "observedAt": "2026-12-19T19:18:32.239Z",
+    "runId": "postflight-afbc5806",
+    "canary": {
+      "analysisId": "db2023cf-a238-434c-9fab-8d02dba1ddc2",
+      "status": "completed",
+      "sampleSize": 4,
+      "diagnostics": {
+        "unitCount": 0,
+        "keptLabels": 0,
+        "llmCacheHits": 0,
+        "labelAttempts": 0,
+        "overflowUnits": 0,
+        "skippedResponses": 4,
+        "suppressedThemes": 0,
+        "discardedClusters": 0,
+        "discoveredClusters": 0,
+        "embeddingCacheHits": 0,
+        "truncatedResponses": 0,
+        "uniqueEmbeddingInputs": 0,
+        "classificationReusedResponses": 0
+      },
+      "sourceRows": 4,
+      "inferenceForbidden": true
+    }
+  },
+  "tests": [
+    {
+      "testId": "2f683e8d6d220f4de23d-dd77e73e716fb35aa2be",
+      "file": "analyses.spec.mjs",
+      "test": "analyses navigation and persisted completed progress render",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 10825,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "04-analyses-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "2f683e8d6d220f4de23d-dd77e73e716fb35aa2be",
+      "file": "analyses.spec.mjs",
+      "test": "analyses navigation and persisted completed progress render",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 11539,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "04-analyses-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 390,
+              "documentWidth": 390
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "2f683e8d6d220f4de23d-98e23ae079aed989e33d",
+      "file": "analyses.spec.mjs",
+      "test": "new queued and failed runs preserve the latest completed result",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 28917,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "owned-progress-fixtures",
+          "data": {
+            "surveyId": "b0cf139c-0524-48f7-98a4-685bd3a12e7e",
+            "completedAnalysisId": "db2023cf-a238-434c-9fab-8d02dba1ddc2",
+            "controlledFailedAnalysisId": "6a350205-da44-41a3-a3f3-4d1b5dab2ba4",
+            "inferenceCallsAllowed": 0
+          }
+        }
+      ]
+    },
+    {
+      "testId": "2f683e8d6d220f4de23d-98e23ae079aed989e33d",
+      "file": "analyses.spec.mjs",
+      "test": "new queued and failed runs preserve the latest completed result",
+      "project": "chromium-narrow",
+      "expectedStatus": "skipped",
+      "actualStatus": "skipped",
+      "durationMs": 78,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Owned queued/failure job runs once; narrow project reads persisted progress without another job.",
+          "location": {
+            "file": "D:\\Documents\\Projects\\Everwell\\tests\\e2e\\analyses.spec.mjs",
+            "line": 16,
+            "column": 8
+          }
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "testId": "3842dacad0df568be5d4-7ffcce525e1728162b49",
+      "file": "login.spec.mjs",
+      "test": "login renders with keyboard, labels, focus and responsive layout",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 680,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "01-login-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "3842dacad0df568be5d4-7ffcce525e1728162b49",
+      "file": "login.spec.mjs",
+      "test": "login renders with keyboard, labels, focus and responsive layout",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 856,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "01-login-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 390,
+              "documentWidth": 390
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "3842dacad0df568be5d4-3836b72161bfffb74a15",
+      "file": "login.spec.mjs",
+      "test": "invalid login is rejected and unauthenticated protected navigation redirects",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 1993,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "3842dacad0df568be5d4-3836b72161bfffb74a15",
+      "file": "login.spec.mjs",
+      "test": "invalid login is rejected and unauthenticated protected navigation redirects",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 2959,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "3842dacad0df568be5d4-b68a12ec52e5f8f6548d",
+      "file": "login.spec.mjs",
+      "test": "valid login persists across navigation and logout removes protected access",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 5633,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "3842dacad0df568be5d4-b68a12ec52e5f8f6548d",
+      "file": "login.spec.mjs",
+      "test": "valid login persists across navigation and logout removes protected access",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 6655,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "b777e9d86a7a7e54c6f5-4e4850e5f4538be5d34d",
+      "file": "questionnaire.spec.mjs",
+      "test": "saved questionnaire renders and invalid required fields receive browser validation",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 4597,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "02-questionnaire-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "b777e9d86a7a7e54c6f5-4e4850e5f4538be5d34d",
+      "file": "questionnaire.spec.mjs",
+      "test": "saved questionnaire renders and invalid required fields receive browser validation",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 5651,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "02-questionnaire-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 390,
+              "documentWidth": 390
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "b777e9d86a7a7e54c6f5-970c80defe0527f555b9",
+      "file": "questionnaire.spec.mjs",
+      "test": "questionnaire submission appends a version and preserves historical analysis context",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 6201,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "b777e9d86a7a7e54c6f5-970c80defe0527f555b9",
+      "file": "questionnaire.spec.mjs",
+      "test": "questionnaire submission appends a version and preserves historical analysis context",
+      "project": "chromium-narrow",
+      "expectedStatus": "skipped",
+      "actualStatus": "skipped",
+      "durationMs": 56,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Persistent questionnaire edit executes once; the narrow project exercises the same form without another saved version.",
+          "location": {
+            "file": "D:\\Documents\\Projects\\Everwell\\tests\\e2e\\questionnaire.spec.mjs",
+            "line": 29,
+            "column": 8
+          }
+        }
+      ],
+      "evidence": []
+    },
+    {
+      "testId": "0b1e4a2e2a0560a6c8a0-a4f58ba5dc9f94336e40",
+      "file": "results.spec.mjs",
+      "test": "verified themes, sentiment, sample sizes and evidence-linked recommendations render",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 9568,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "05-results-recommendations-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "0b1e4a2e2a0560a6c8a0-a4f58ba5dc9f94336e40",
+      "file": "results.spec.mjs",
+      "test": "verified themes, sentiment, sample sizes and evidence-linked recommendations render",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 10191,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "05-results-recommendations-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 524,
+              "documentWidth": 524
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "0b1e4a2e2a0560a6c8a0-959b3e0ffc9b8f4c30b6",
+      "file": "results.spec.mjs",
+      "test": "low samples suppress recommendations and Viewer cannot access write/admin actions",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 12135,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "0b1e4a2e2a0560a6c8a0-959b3e0ffc9b8f4c30b6",
+      "file": "results.spec.mjs",
+      "test": "low samples suppress recommendations and Viewer cannot access write/admin actions",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 11829,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "c3460f1d697aa8671d63-bbcdbdda22f19ce6b425",
+      "file": "smoke.spec.mjs",
+      "test": "safe login smoke uses the verified QA application in a real browser",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 4874,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "c3460f1d697aa8671d63-bbcdbdda22f19ce6b425",
+      "file": "smoke.spec.mjs",
+      "test": "safe login smoke uses the verified QA application in a real browser",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 4844,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "4e0911eb5d4152dc1962-8e4a01b5a0834ffa785e",
+      "file": "startup.spec.mjs",
+      "test": "Chromium starts and executes a real page interaction",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 248,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "4e0911eb5d4152dc1962-8e4a01b5a0834ffa785e",
+      "file": "startup.spec.mjs",
+      "test": "Chromium starts and executes a real page interaction",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 194,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "c96ba8a547b86ca15722-45ecac4f7c3a82830708",
+      "file": "upload.spec.mjs",
+      "test": "CSV upload and mapping retain all respondents and show required mapping validation",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 18047,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "03-csv-upload-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        },
+        {
+          "name": "03-csv-mapping-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "c96ba8a547b86ca15722-45ecac4f7c3a82830708",
+      "file": "upload.spec.mjs",
+      "test": "CSV upload and mapping retain all respondents and show required mapping validation",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 19002,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "03-csv-upload-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 390,
+              "documentWidth": 390
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        },
+        {
+          "name": "03-csv-mapping-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 390,
+              "documentWidth": 390
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "c96ba8a547b86ca15722-24563cc446ae262ccaaa",
+      "file": "upload.spec.mjs",
+      "test": "malformed CSV and missing required response values are rejected in the UI",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 11395,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "c96ba8a547b86ca15722-24563cc446ae262ccaaa",
+      "file": "upload.spec.mjs",
+      "test": "malformed CSV and missing required response values are rejected in the UI",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 12342,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "a5951577e6531ce02bb4-61025f0274a69c764173",
+      "file": "verbatims.spec.mjs",
+      "test": "verbatims support filters, pagination and keyboard/responsive navigation",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 11519,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "06-verbatims-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 1440,
+              "documentWidth": 1440
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "a5951577e6531ce02bb4-61025f0274a69c764173",
+      "file": "verbatims.spec.mjs",
+      "test": "verbatims support filters, pagination and keyboard/responsive navigation",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 13659,
+      "annotations": [],
+      "evidence": [
+        {
+          "name": "06-verbatims-visual-accessibility",
+          "data": {
+            "focus": {
+              "focusVisible": true,
+              "outlineStyle": "solid",
+              "outlineWidth": "3px"
+            },
+            "keyboardSkipLinkActivated": true,
+            "layout": {
+              "viewport": 390,
+              "documentWidth": 390
+            },
+            "violations": [],
+            "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+          }
+        }
+      ]
+    },
+    {
+      "testId": "a5951577e6531ce02bb4-2b254dd5eef41234d2d2",
+      "file": "verbatims.spec.mjs",
+      "test": "HTML-like original source is escaped without executing or creating markup",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 2347,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "a5951577e6531ce02bb4-2b254dd5eef41234d2d2",
+      "file": "verbatims.spec.mjs",
+      "test": "HTML-like original source is escaped without executing or creating markup",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 2655,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "a5951577e6531ce02bb4-02aaf1a2303fa5b48f2f",
+      "file": "verbatims.spec.mjs",
+      "test": "JSON and CSV download in the browser and retain all expected source data",
+      "project": "chromium-desktop",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 7356,
+      "annotations": [],
+      "evidence": []
+    },
+    {
+      "testId": "a5951577e6531ce02bb4-02aaf1a2303fa5b48f2f",
+      "file": "verbatims.spec.mjs",
+      "test": "JSON and CSV download in the browser and retain all expected source data",
+      "project": "chromium-narrow",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "durationMs": 9976,
+      "annotations": [],
+      "evidence": []
+    }
+  ],
+  "screenshots": [
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-desktop/04-analyses.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-narrow/04-analyses.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-failed.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-queued.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-desktop/01-login.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-narrow/01-login.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/questionnaire-questionnair-4fcd7-historical-analysis-context-chromium-desktop/02-saved-version.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-desktop/02-questionnaire.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-narrow/02-questionnaire.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-desktop/05-results-recommendations.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-narrow/05-results-recommendations.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-desktop/login-smoke.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-narrow/login-smoke.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-desktop/browser-startup.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-narrow/browser-startup.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-mapping.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-upload.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-mapping.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-upload.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-desktop/06-escaped-source.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-narrow/06-escaped-source.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-desktop/06-verbatims.png",
+    "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-narrow/06-verbatims.png"
+  ],
+  "downloads": [
+    {
+      "path": "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.csv",
+      "bytes": 711247,
+      "sha256": "7b65664e8dbfff0f71fe1d00141169910a9e35224b4f34e3b958e278a0d81bd5"
+    },
+    {
+      "path": "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.json",
+      "bytes": 528880,
+      "sha256": "7e2e287efc4bf46150ec7c4a80d486c7f178f56a701214e84c3de1596013d144"
+    },
+    {
+      "path": "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.csv",
+      "bytes": 711247,
+      "sha256": "7b65664e8dbfff0f71fe1d00141169910a9e35224b4f34e3b958e278a0d81bd5"
+    },
+    {
+      "path": "tmp/e2e-artifacts/acceptance-final-afbc5806/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.json",
+      "bytes": 528880,
+      "sha256": "7e2e287efc4bf46150ec7c4a80d486c7f178f56a701214e84c3de1596013d144"
+    }
+  ],
+  "report": "tmp/e2e-artifacts/acceptance-final-afbc5806/report/index.html",
+  "rawJsonReport": "tmp/e2e-artifacts/acceptance-final-afbc5806/results.json",
+  "earlierRuns": {
+    "startup-afbc5806": {
+      "startTime": "2026-12-19T18:52:39.230Z",
+      "duration": 1782.5659999999998,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "smoke-afbc5806": {
+      "startTime": "2026-12-19T18:53:00.295Z",
+      "duration": 19832.545000000002,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "six-screen-first-afbc5806": {
+      "startTime": "2026-12-19T18:59:41.136Z",
+      "duration": 290655.032,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 6,
+      "flaky": 0
+    },
+    "focused-screen-afbc5806": {
+      "startTime": "2026-12-19T19:05:24.908Z",
+      "duration": 155015.817,
+      "expected": 9,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "narrow-first-afbc5806": {
+      "startTime": "2026-12-19T19:08:54.724Z",
+      "duration": 133645.38499999998,
+      "expected": 13,
+      "skipped": 2,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "questionnaire-narrow-fixed-afbc5806": {
+      "startTime": "2026-12-19T19:11:50.649Z",
+      "duration": 18659.229000000003,
+      "expected": 1,
+      "skipped": 1,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "softwareVerification": {
+    "status": "passed",
+    "tests": 436,
+    "pass": 435,
+    "fail": 0,
+    "skipped": 1,
+    "buildJsModules": 134,
+    "buildEjsTemplates": 20,
+    "diffCheck": "passed",
+    "durationMs": 38455.8866,
+    "testLog": "tmp/e2e/verification/npm-test-final.log",
+    "buildLog": "tmp/e2e/verification/build-final.log"
+  },
+  "limits": [
+    "Only Chromium headless and emulated narrow viewport were executed; headed/non-Chromium/real-device behavior not tested.",
+    "Two narrow duplicate persistent mutations intentionally skipped; corresponding scenarios executed on desktop.",
+    "Automated axe and sampled keyboard/focus/layout checks are not full accessibility compliance.",
+    "Browser fixtures reuse completed real-model QA results; canary/progress work forbids inference.",
+    "Failure traces deliberately omit DOM/network snapshots, source files and real credential entry.",
+    "HTML step values require archive-aware finalization; interrupted reports must be sanitized before viewing or sharing."
+  ],
+  "preservation": {
+    "baselineFiles": 95,
+    "missing": [],
+    "intentionallyChanged": [
+      "docs/completion/browser-qa-closeout-report.md",
+      "docs/completion/completion-roadmap.md",
+      "docs/completion/mvp-acceptance-continuation.md",
+      "docs/completion/mvp-free-ollama-progress.md",
+      "docs/completion/qa-criteria-matrix.md",
+      ".gitignore",
+      "README.md",
+      "docs/TESTING.md",
+      "package-lock.json",
+      "package.json"
+    ],
+    "priorDependencyChanges": [],
+    "newDependencyEntries": [
+      "node_modules/@axe-core/playwright",
+      "node_modules/@playwright/test",
+      "node_modules/axe-core",
+      "node_modules/fflate",
+      "node_modules/playwright",
+      "node_modules/playwright-core"
+    ]
+  },
+  "artifactPrivacyScan": {
+    "generatedRuns": 8,
+    "artifactFiles": 191,
+    "sourceFilesScanned": 35,
+    "credentialMatches": [],
+    "uniqueFailureTraces": 7,
+    "traceNetworkBytes": 0,
+    "traceDomSnapshotEvents": 0,
+    "changedDownloadHashes": [],
+    "credentialValuesPrinted": false
+  },
+  "privacyRegression": {
+    "run": "privacy-smoke-afbc5806",
+    "stats": {
+      "startTime": "2026-12-19T19:31:57.471Z",
+      "duration": 28576.947999999997,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "unitRegressions": 3,
+    "automaticReportRedaction": "passed",
+    "earlierHtmlReportsSanitized": 6,
+    "outcomesAndAssetsPreserved": true
+  },
+  "artifactPathGuard": {
+    "invalidRunNameRejected": true,
+    "pathTraversalRejected": true
+  },
+  "gitStatus": {
+    "branch": "main",
+    "modifiedTrackedPaths": 39,
+    "untrackedEntries": 35,
+    "commitPushDeployment": "none"
+  }
+}

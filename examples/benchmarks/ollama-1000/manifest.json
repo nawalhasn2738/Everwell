@@ -1,0 +1,25 @@
+{
+  "status": "prepared_not_executed",
+  "rows": 1000,
+  "uniqueTextInputs": 40,
+  "referenceYear": 2026,
+  "topicCounts": {
+    "navigation": 250,
+    "support": 250,
+    "pricing": 250,
+    "features": 250
+  },
+  "files": {
+    "survey.csv": "862e10c91a4aca9dcdff0680cde04c10dca9258a62a6908d9a7811ce86d05c0c",
+    "planted-truth.json": "5aefa3dc5937235b70f9d5429cb25a3a2d40781d6e9127d739a2809cdb14d54a"
+  },
+  "smallRunPrerequisite": {
+    "analysisId": "f4c7cf65-5459-4f9b-8eb8-cf751fa635df",
+    "status": "passed"
+  },
+  "limitations": [
+    "Repeated synthetic wording; row/queue load benchmark, not a diverse-language quality benchmark.",
+    "Planted expectations require reviewed label alignment before accuracy claims.",
+    "No 1000-row analysis or timing/quality score has been executed."
+  ]
+}

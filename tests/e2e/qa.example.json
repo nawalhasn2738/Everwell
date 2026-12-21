@@ -1,0 +1,10 @@
+{
+  "allowQaWrites": false,
+  "baseURL": "http://127.0.0.1:3107",
+  "databaseEnv": "TEST_DATABASE_URL",
+  "target": { "project": "wandering-sky-60616421", "branch": "br-quiet-lab-bifm2056", "database": "neondb" },
+  "branchMetadataFile": "tmp/e2e/identity/branch.json",
+  "computeMetadataFile": "tmp/e2e/identity/compute.json",
+  "accounts": { "company": "everwell-demo", "foreignCompany": "second-demo", "admin": "admin@everwell.local", "viewer": "viewer@everwell.local" },
+  "fixtures": { "positive": "REPLACE_WITH_VERIFIED_COMPLETED_QA_ANALYSIS", "lowSample": "REPLACE_WITH_VERIFIED_COMPLETED_QA_ANALYSIS", "pagination": "REPLACE_WITH_VERIFIED_COMPLETED_QA_ANALYSIS" }
+}

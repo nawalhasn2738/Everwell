@@ -13,12 +13,19 @@
 <p>Supporting gaps: <% for (const gapId of recommendation.gapIds) { %><a href="#<%= encodeURIComponent(gapId) %>"><%= gapId %></a> <% } %><%= recommendation.gapIds.length ? '' : 'No company gap established; see supported survey evidence' %>.</p>
 <ul><% for (const quote of recommendation.quotes) { %><li><q><%= quote.text %></q> (<a href="/analyses/<%= run.analysis_id %>/verbatims?theme=<%= encodeURIComponent(quote.themeId) %>&amp;response=<%= encodeURIComponent(quote.responseId) %>#response-<%= quote.responseId %>">source response <%= quote.responseId %></a>, theme <%= quote.themeId %>)</li><% } %></ul>
 <% } %>
-<h3>Gap comparisons and coverage limits</h3>
-<% for (const gap of result.gaps) { %><article><h4 id="<%= encodeURIComponent(gap.id) %>"><%= gap.ruleId %> / <%= gap.scope %>: <%= gap.kind %></h4>
+<% const supported = gap => gap.certainty === 'supported_finding' && gap.contextRefs.length && gap.evidence.length; %>
+<% for (const group of [{ title: 'Evidence-backed gap comparisons', gaps: result.gaps.filter(supported) }, { title: 'Coverage and uncertainty', gaps: result.gaps.filter(gap => !supported(gap)) }]) { %>
+<h3><%= group.title %></h3>
+<% if (!group.gaps.length) { %><p>No entries in this category.</p><% } %>
+<% for (const gap of group.gaps) { %><article><h4 id="<%= encodeURIComponent(gap.id) %>"><%= gap.ruleId %> / <%= gap.scope %>: <%= gap.kind %></h4>
 <p><strong><%= gap.certainty === 'hypothesis' ? 'Hypothesis / uncertainty' : 'Evidence-backed survey finding compared with declared context' %></strong></p>
 <p><%= gap.description %></p><p>Sample size: <%= gap.sampleSize %>; eligible count: <%= gap.count %>; share: <%= (gap.share*100).toFixed(2) %>%; low sample: <%= gap.lowSample ? 'Yes — no segment conclusion' : 'No' %>.</p>
 <% if (gap.targetComplaintShare !== null) { %><p>Declared complaint-share target: <%= (gap.targetComplaintShare*100).toFixed(2) %>%.</p><% } %>
-<ul><% for (const ref of gap.contextRefs) { %><li>Questionnaire <%= gap.questionnaireVersion || 'not supplied' %>, <%= ref.pointer %>: <%= ref.value %></li><% } %></ul></article><% } %>
+<p><a href="/analyses/<%= run.analysis_id %>#company-context">Source analysis and saved company context</a></p>
+<ul><% for (const ref of gap.contextRefs) { %><li>Questionnaire <%= gap.questionnaireVersion || 'not supplied' %>, <%= ref.pointer %>: <%= ref.value %></li><% } %></ul>
+<ul><% for (const evidence of gap.evidence) { %><li><a href="/analyses/<%= run.analysis_id %>/verbatims?response=<%= encodeURIComponent(evidence.responseId) %>#response-<%= evidence.responseId %>">Source response</a>: <q><%= evidence.quote %></q></li><% } %></ul>
+</article><% } %>
+<% } %>
 <h3>Rule audit</h3><table><thead><tr><th>Rule</th><th>Scope</th><th>Sample</th><th>Eligible count</th><th>Share</th><th>Triggered</th><th>Reasons if blocked</th></tr></thead><tbody>
 <% for (const evaluation of result.evaluations) { %><tr><td><%= evaluation.ruleId %></td><td><%= evaluation.scope %></td><td><%= evaluation.sampleSize %></td><td><%= evaluation.count %></td><td><%= (evaluation.share*100).toFixed(2) %>%</td><td><%= evaluation.triggered ? 'Yes' : 'No' %></td><td><%= evaluation.reasons.join(', ') %></td></tr><% } %>
 </tbody></table>

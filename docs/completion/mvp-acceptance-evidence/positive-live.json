@@ -1,0 +1,1795 @@
+{
+  "target": {
+    "project": "wandering-sky-60616421",
+    "branch": "br-quiet-lab-bifm2056",
+    "database": "neondb"
+  },
+  "analysisId": "0592ee90-5095-40a4-92b0-695613afd4b7",
+  "jobId": "51b5a6b9-1938-4694-8fcf-a8a1bc21cc8e",
+  "recommendationId": "7f89ada6-13f6-4ba4-8f82-8d940d9bd0af",
+  "status": "passed",
+  "elapsedSeconds": 187.683,
+  "configuration": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text:latest",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v3-mixed-scope",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "classificationReuseVersion": "exact-source-candidates-v1",
+    "provenanceVersion": "analysis-provenance-v1",
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 1,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "calls": [
+    {
+      "path": "/api/embed",
+      "model": "nomic-embed-text:latest",
+      "http": 200,
+      "milliseconds": 1351,
+      "responseModel": "nomic-embed-text:latest",
+      "embeddingDimensions": [
+        768
+      ],
+      "totalDurationNs": 1348722500,
+      "loadDurationNs": 1309543600,
+      "responseSha256": "cfcd12958e725f42ae5ceb9284799d38380308bde3e03c382bdc73f0e85edab8"
+    },
+    {
+      "path": "/api/chat",
+      "model": "qwen2.5:7b-instruct",
+      "http": 200,
+      "milliseconds": 44981,
+      "responseModel": "qwen2.5:7b-instruct",
+      "done": true,
+      "doneReason": "stop",
+      "evalCount": 36,
+      "totalDurationNs": 44971608000,
+      "loadDurationNs": 4924200,
+      "promptEvalDurationNs": 34914072000,
+      "evalDurationNs": 10015216000,
+      "responseSha256": "a11ee6ad88b19e9ff3e1fd6383e523fc9d0ba5c6b5f1aa3d835c22739f438b24"
+    },
+    {
+      "path": "/api/chat",
+      "model": "qwen2.5:7b-instruct",
+      "http": 200,
+      "milliseconds": 69174,
+      "responseModel": "qwen2.5:7b-instruct",
+      "done": true,
+      "doneReason": "stop",
+      "evalCount": 124,
+      "totalDurationNs": 69170478000,
+      "loadDurationNs": 7612900,
+      "promptEvalDurationNs": 32978680999,
+      "evalDurationNs": 36137128000,
+      "responseSha256": "9897c732d0db3617987e3dde8212e04216eff1842f0a1eab318728739fddee88"
+    }
+  ],
+  "metrics": {
+    "nodePeakRssBytes": 123179008,
+    "sampledOllamaPeakWorkingSetBytes": 5059821568,
+    "memorySamplingFailures": 0,
+    "database": {
+      "queries": 286,
+      "milliseconds": 36429,
+      "transactions": 32,
+      "byKind": {
+        "other": {
+          "queries": 245,
+          "milliseconds": 31285
+        },
+        "transaction": {
+          "queries": 32,
+          "milliseconds": 4003
+        },
+        "embedding-cache": {
+          "queries": 2,
+          "milliseconds": 266
+        },
+        "llm-cache": {
+          "queries": 7,
+          "milliseconds": 875
+        }
+      }
+    },
+    "ollamaCpuStartSeconds": 798.296875,
+    "ollamaCpuEndSeconds": 1245.984375,
+    "respondentsPerSecond": 0.06393759690542031,
+    "sampledOllamaCpuSeconds": 447.6875,
+    "modelCalls": 3,
+    "failures": 0,
+    "embeddingVectors": 1,
+    "embeddingSeconds": 1.351,
+    "embeddingVectorsPerSecond": 0.7401924500370096
+  },
+  "stages": [
+    {
+      "stage": "embeddings",
+      "startedAt": 1797682885777,
+      "milliseconds": 3605
+    },
+    {
+      "stage": "clustering",
+      "startedAt": 1797682889382,
+      "milliseconds": 1502
+    },
+    {
+      "stage": "labels",
+      "startedAt": 1797682890884,
+      "milliseconds": 48402
+    },
+    {
+      "stage": "sentiment",
+      "startedAt": 1797682939286,
+      "milliseconds": 81197
+    },
+    {
+      "stage": "statistics",
+      "startedAt": 1797683020483,
+      "milliseconds": 12974
+    },
+    {
+      "stage": "rules_and_gaps",
+      "startedAt": 1797683033457,
+      "milliseconds": 755
+    },
+    {
+      "stage": "verification",
+      "startedAt": 1797683034212,
+      "milliseconds": 23156
+    }
+  ],
+  "csvExport": {
+    "verified": true,
+    "bytes": 12256,
+    "sha256": "cfeead492c6ad87e417734f51be8c0849930bbcd8ab4ede1ed619cf07182b40f"
+  },
+  "lowSampleControl": {
+    "analysisId": "f4c7cf65-5459-4f9b-8eb8-cf751fa635df",
+    "sampleSize": 4,
+    "recommendations": 0,
+    "status": "passed"
+  },
+  "postcheck": {
+    "target": {
+      "project": "wandering-sky-60616421",
+      "branch": "br-quiet-lab-bifm2056",
+      "database": "neondb"
+    },
+    "analysisId": "0592ee90-5095-40a4-92b0-695613afd4b7",
+    "status": "completed",
+    "stage": "completed",
+    "progress": 100,
+    "counts": {
+      "source_respondents": 12,
+      "classified_respondents": 12,
+      "theme_memberships": 12,
+      "themes": 1
+    },
+    "diagnostics": {
+      "unitCount": 12,
+      "keptLabels": 1,
+      "llmCacheHits": 0,
+      "labelAttempts": 1,
+      "overflowUnits": 0,
+      "skippedResponses": 0,
+      "suppressedThemes": 0,
+      "discardedClusters": 0,
+      "discoveredClusters": 1,
+      "embeddingCacheHits": 0,
+      "truncatedResponses": 0,
+      "uniqueEmbeddingInputs": 1,
+      "classificationReusedResponses": 11
+    },
+    "provenance": {
+      "model": "qwen2.5:7b-instruct",
+      "models": {
+        "chat": {
+          "name": "qwen2.5:7b-instruct",
+          "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+          "sizeBytes": 4683087332
+        },
+        "embedding": {
+          "name": "nomic-embed-text:latest",
+          "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+          "sizeBytes": 274302450
+        }
+      },
+      "version": "analysis-provenance-v1",
+      "provider": "ollama",
+      "evaluation": {
+        "note": "No independent evaluation is certified by this run metadata.",
+        "status": "not-certified"
+      },
+      "observedAt": "2026-12-19T12:21:25.103Z",
+      "limitations": [
+        "Execution-time model identity does not establish the origin of previously cached outputs. Historical snapshots are not backfilled."
+      ],
+      "promptVersion": "everwell-analysis-v3-classification",
+      "serverVersion": "0.40.22",
+      "embeddingModel": "nomic-embed-text:latest",
+      "identityStatus": "observed-at-execution",
+      "configurationSha256": "ad40a797dd5864167d80bed41d0a05ccc7eb68d121df02a87d193792af729168",
+      "classificationConfigVersion": "classification-config-v3-mixed-scope"
+    },
+    "configurationSha256": "ad40a797dd5864167d80bed41d0a05ccc7eb68d121df02a87d193792af729168",
+    "historicalSmallSnapshotUnchanged": true
+  },
+  "recommendation": {
+    "id": "7f89ada6-13f6-4ba4-8f82-8d940d9bd0af",
+    "status": "completed",
+    "engineVersion": "everwell-recommendations-v1",
+    "playbookVersion": "everwell-playbook-v1",
+    "questionnaireVersion": null,
+    "gaps": [
+      {
+        "id": "gap:ui_clutter:overall",
+        "kind": "unverified_context",
+        "count": 12,
+        "scope": "overall",
+        "share": 1,
+        "ruleId": "ui_clutter",
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "certainty": "hypothesis",
+        "lowSample": false,
+        "triggerId": "ui_clutter:overall",
+        "sampleSize": 12,
+        "contextRefs": [],
+        "description": "A supported survey pattern exists, but no usable company context was supplied for comparison. A company gap is not established.",
+        "questionnaireVersion": null,
+        "targetComplaintShare": null
+      },
+      {
+        "id": "gap:usability_difficulty:overall",
+        "kind": "unverified_context",
+        "count": 12,
+        "scope": "overall",
+        "share": 1,
+        "ruleId": "usability_difficulty",
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "certainty": "hypothesis",
+        "lowSample": false,
+        "triggerId": "usability_difficulty:overall",
+        "sampleSize": 12,
+        "contextRefs": [],
+        "description": "A supported survey pattern exists, but no usable company context was supplied for comparison. A company gap is not established.",
+        "questionnaireVersion": null,
+        "targetComplaintShare": null
+      }
+    ],
+    "rules": [
+      {
+        "id": "ui_clutter:overall",
+        "count": 12,
+        "scope": "overall",
+        "share": 1,
+        "ruleId": "ui_clutter",
+        "reasons": [],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "lowSample": false,
+        "triggered": true,
+        "quoteCount": 12,
+        "sampleSize": 12,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "ui_clutter:Gen Z",
+        "count": 6,
+        "scope": "Gen Z",
+        "share": 1,
+        "ruleId": "ui_clutter",
+        "reasons": [
+          "low_sample"
+        ],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 6,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "ui_clutter:Millennials",
+        "count": 6,
+        "scope": "Millennials",
+        "share": 1,
+        "ruleId": "ui_clutter",
+        "reasons": [
+          "low_sample"
+        ],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 6,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "ui_clutter:Gen X",
+        "count": 0,
+        "scope": "Gen X",
+        "share": 0,
+        "ruleId": "ui_clutter",
+        "reasons": [
+          "low_sample",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "ui_clutter:Boomers",
+        "count": 0,
+        "scope": "Boomers",
+        "share": 0,
+        "ruleId": "ui_clutter",
+        "reasons": [
+          "low_sample",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "ui_clutter:Unknown",
+        "count": 0,
+        "scope": "Unknown",
+        "share": 0,
+        "ruleId": "ui_clutter",
+        "reasons": [
+          "unknown_generation_no_segment_conclusion",
+          "low_sample",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "personalisation:overall",
+        "count": 0,
+        "scope": "overall",
+        "share": 0,
+        "ruleId": "personalisation",
+        "reasons": [
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": false,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 12,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 12
+      },
+      {
+        "id": "personalisation:Gen Z",
+        "count": 0,
+        "scope": "Gen Z",
+        "share": 0,
+        "ruleId": "personalisation",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "personalisation:Millennials",
+        "count": 0,
+        "scope": "Millennials",
+        "share": 0,
+        "ruleId": "personalisation",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "personalisation:Gen X",
+        "count": 0,
+        "scope": "Gen X",
+        "share": 0,
+        "ruleId": "personalisation",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "personalisation:Boomers",
+        "count": 0,
+        "scope": "Boomers",
+        "share": 0,
+        "ruleId": "personalisation",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "personalisation:Unknown",
+        "count": 0,
+        "scope": "Unknown",
+        "share": 0,
+        "ruleId": "personalisation",
+        "reasons": [
+          "unknown_generation_no_segment_conclusion",
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "usability_difficulty:overall",
+        "count": 12,
+        "scope": "overall",
+        "share": 1,
+        "ruleId": "usability_difficulty",
+        "reasons": [],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "lowSample": false,
+        "triggered": true,
+        "quoteCount": 12,
+        "sampleSize": 12,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "usability_difficulty:Gen Z",
+        "count": 6,
+        "scope": "Gen Z",
+        "share": 1,
+        "ruleId": "usability_difficulty",
+        "reasons": [
+          "low_sample"
+        ],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 6,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "usability_difficulty:Millennials",
+        "count": 6,
+        "scope": "Millennials",
+        "share": 1,
+        "ruleId": "usability_difficulty",
+        "reasons": [
+          "low_sample"
+        ],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 6,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "usability_difficulty:Gen X",
+        "count": 0,
+        "scope": "Gen X",
+        "share": 0,
+        "ruleId": "usability_difficulty",
+        "reasons": [
+          "low_sample",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "usability_difficulty:Boomers",
+        "count": 0,
+        "scope": "Boomers",
+        "share": 0,
+        "ruleId": "usability_difficulty",
+        "reasons": [
+          "low_sample",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "usability_difficulty:Unknown",
+        "count": 0,
+        "scope": "Unknown",
+        "share": 0,
+        "ruleId": "usability_difficulty",
+        "reasons": [
+          "unknown_generation_no_segment_conclusion",
+          "low_sample",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "trust_service:overall",
+        "count": 0,
+        "scope": "overall",
+        "share": 0,
+        "ruleId": "trust_service",
+        "reasons": [
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": false,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 12,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 12
+      },
+      {
+        "id": "trust_service:Gen Z",
+        "count": 0,
+        "scope": "Gen Z",
+        "share": 0,
+        "ruleId": "trust_service",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "trust_service:Millennials",
+        "count": 0,
+        "scope": "Millennials",
+        "share": 0,
+        "ruleId": "trust_service",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "trust_service:Gen X",
+        "count": 0,
+        "scope": "Gen X",
+        "share": 0,
+        "ruleId": "trust_service",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "trust_service:Boomers",
+        "count": 0,
+        "scope": "Boomers",
+        "share": 0,
+        "ruleId": "trust_service",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "trust_service:Unknown",
+        "count": 0,
+        "scope": "Unknown",
+        "share": 0,
+        "ruleId": "trust_service",
+        "reasons": [
+          "unknown_generation_no_segment_conclusion",
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "pricing_complaints:overall",
+        "count": 0,
+        "scope": "overall",
+        "share": 0,
+        "ruleId": "pricing_complaints",
+        "reasons": [
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes",
+          "not_unique_top_complaint"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": false,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 12,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 12
+      },
+      {
+        "id": "pricing_complaints:Gen Z",
+        "count": 0,
+        "scope": "Gen Z",
+        "share": 0,
+        "ruleId": "pricing_complaints",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes",
+          "not_unique_top_complaint"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "pricing_complaints:Millennials",
+        "count": 0,
+        "scope": "Millennials",
+        "share": 0,
+        "ruleId": "pricing_complaints",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes",
+          "not_unique_top_complaint"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "pricing_complaints:Gen X",
+        "count": 0,
+        "scope": "Gen X",
+        "share": 0,
+        "ruleId": "pricing_complaints",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes",
+          "not_unique_top_complaint"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "pricing_complaints:Boomers",
+        "count": 0,
+        "scope": "Boomers",
+        "share": 0,
+        "ruleId": "pricing_complaints",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes",
+          "not_unique_top_complaint"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "pricing_complaints:Unknown",
+        "count": 0,
+        "scope": "Unknown",
+        "share": 0,
+        "ruleId": "pricing_complaints",
+        "reasons": [
+          "unknown_generation_no_segment_conclusion",
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes",
+          "not_unique_top_complaint"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "support_response_time:overall",
+        "count": 0,
+        "scope": "overall",
+        "share": 0,
+        "ruleId": "support_response_time",
+        "reasons": [
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": false,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 12,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 12
+      },
+      {
+        "id": "support_response_time:Gen Z",
+        "count": 0,
+        "scope": "Gen Z",
+        "share": 0,
+        "ruleId": "support_response_time",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "support_response_time:Millennials",
+        "count": 0,
+        "scope": "Millennials",
+        "share": 0,
+        "ruleId": "support_response_time",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 6,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 6
+      },
+      {
+        "id": "support_response_time:Gen X",
+        "count": 0,
+        "scope": "Gen X",
+        "share": 0,
+        "ruleId": "support_response_time",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "support_response_time:Boomers",
+        "count": 0,
+        "scope": "Boomers",
+        "share": 0,
+        "ruleId": "support_response_time",
+        "reasons": [
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      },
+      {
+        "id": "support_response_time:Unknown",
+        "count": 0,
+        "scope": "Unknown",
+        "share": 0,
+        "ruleId": "support_response_time",
+        "reasons": [
+          "unknown_generation_no_segment_conclusion",
+          "low_sample",
+          "no_discovered_theme",
+          "insufficient_eligible_respondents",
+          "below_share_threshold",
+          "insufficient_source_quotes"
+        ],
+        "evidence": [],
+        "themeIds": [],
+        "lowSample": true,
+        "triggered": false,
+        "quoteCount": 0,
+        "sampleSize": 0,
+        "minimumCount": 3,
+        "minimumShare": 0.1,
+        "minimumQuotes": 2,
+        "minimumSample": 10,
+        "otherComplaintCount": 0
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec:interface_simplification",
+        "text": "Audit the steps behind the cited clutter complaints. Prototype a simpler layout and a shorter task flow, then test the changes with affected respondents before wider rollout.",
+        "label": "Hypothesis for leadership to validate",
+        "title": "Test a simpler interface and shorter task flow",
+        "gapIds": [
+          "gap:ui_clutter:overall",
+          "gap:usability_difficulty:overall"
+        ],
+        "quotes": [
+          {
+            "text": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "text": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "text": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "text": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "text": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          }
+        ],
+        "status": "hypothesis",
+        "ruleIds": [
+          "ui_clutter",
+          "usability_difficulty"
+        ],
+        "evidence": [
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "1572e53a-6c6a-4b94-a079-ab4a5911feb7"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4431d079-a94e-4d0f-bcd4-31c932526373"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "4b470eb9-0e80-42d6-bdd7-e23dfd628465"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "7216e225-ea14-4df4-97a6-04c33aebdae3"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "76d5b88b-4fba-4c55-a209-3d0c25640b48"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "78f53436-0639-4d50-b21f-8a42565573c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "8914dd7b-8f84-4e2f-af8b-844cd6363d69"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "c82138ff-4c37-47e5-85d8-89f69521aa73"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "cb2a7dd0-461c-439d-ae74-79de4c846e18"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d15d981f-eb94-480c-92e9-ff0226408365"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5"
+          },
+          {
+            "quote": "The interface is cluttered and hard to use.",
+            "themeId": "t1",
+            "sentiment": "negative",
+            "responseId": "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+          }
+        ],
+        "themeIds": [
+          "t1"
+        ],
+        "rationale": "Priority = rule weight + rounded respondent-share points + distinct support capped at fifty + explicit-context points. This is a transparent MVP ordering, not a validated business-impact estimate.",
+        "statistics": [
+          {
+            "count": 12,
+            "scope": "overall",
+            "share": 1,
+            "lowSample": false,
+            "triggerId": "ui_clutter:overall",
+            "sampleSize": 12
+          },
+          {
+            "count": 12,
+            "scope": "overall",
+            "share": 1,
+            "lowSample": false,
+            "triggerId": "usability_difficulty:overall",
+            "sampleSize": 12
+          }
+        ],
+        "triggerIds": [
+          "ui_clutter:overall",
+          "usability_difficulty:overall"
+        ],
+        "actionGroup": "interface_simplification",
+        "responseIds": [
+          "1572e53a-6c6a-4b94-a079-ab4a5911feb7",
+          "4431d079-a94e-4d0f-bcd4-31c932526373",
+          "4b470eb9-0e80-42d6-bdd7-e23dfd628465",
+          "7216e225-ea14-4df4-97a6-04c33aebdae3",
+          "76d5b88b-4fba-4c55-a209-3d0c25640b48",
+          "78f53436-0639-4d50-b21f-8a42565573c5",
+          "8914dd7b-8f84-4e2f-af8b-844cd6363d69",
+          "c82138ff-4c37-47e5-85d8-89f69521aa73",
+          "cb2a7dd0-461c-439d-ae74-79de4c846e18",
+          "d15d981f-eb94-480c-92e9-ff0226408365",
+          "d9c8e86b-5e22-47e7-ba66-c2fd9c8491c5",
+          "db7ce5c9-0991-4aba-9e20-69ed655b5383"
+        ],
+        "primaryScope": "overall",
+        "priorityScore": 132,
+        "priorityComponents": {
+          "ruleWeight": 20,
+          "sharePoints": 100,
+          "contextPoints": 0,
+          "supportPoints": 12
+        }
+      }
+    ],
+    "suppressed": []
+  },
+  "limitations": [
+    "Twelve synthetic source respondents share one exact sentence; this validates actual source persistence and unchanged trigger thresholds, not independent human opinions or language diversity.",
+    "All figures and quotes were verified by normal publication and export gates.",
+    "HTTP/worker evidence only; no browser interaction or download claim.",
+    "Execution-time digests do not attest the origin of previously cached values."
+  ]
+}

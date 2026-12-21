@@ -140,3 +140,18 @@ test('local HTTP schema-valid invented evidence is rejected before any classific
   await assert.rejects(runAnalysis({ survey: { settings: ingestionConfig({}) }, responses, questionnaire: {}, config, provider, cache }), /exact source substring/);
   assert.equal(cache.llm.size, 1); // Labels only; unverified classifications never cached.
 });
+
+test('new mixed-scope policy is explicit while historical snapshots keep their original instructions', async () => {
+  for (const version of ['classification-config-v2-split', 'classification-config-v3-mixed-scope']) {
+    const settings = { ...analysisConfig({ LLM_PROVIDER: 'ollama' }), classificationConfigVersion: version };
+    const fixture = testProvider(768), seen = [];
+    const provider = { embed: fixture.embed, json: async (purpose, schema, instructions, data) => {
+      if (purpose === 'classify') seen.push(instructions);
+      return fixture.json(purpose, schema, instructions, data);
+    } };
+    const responses = ['a','b'].map(id => ({ id, text: 'The interface feels cluttered.', generation: 'Unknown' }));
+    await runAnalysis({ survey: { settings: ingestionConfig({}) }, responses, questionnaire: {}, config: settings, provider, cache: memoryCache() });
+    assert.ok(seen.length > 0);
+    for (const instructions of seen) assert.equal(instructions.includes('OVERALL SENTIMENT IS INDEPENDENT OF CANDIDATE THEMES'), version === 'classification-config-v3-mixed-scope');
+  }
+});

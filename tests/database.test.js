@@ -8,6 +8,7 @@ import { vector } from '@electric-sql/pglite-pgvector';
 import { createPgConfig } from '@electric-sql/pglite/node-postgres';
 import { migrate } from '../scripts/migrate.js';
 import { provisionRoles } from '../scripts/roles.js';
+import { databaseTestCredentials } from './fixtures/database-credentials.js';
 import { seed } from '../scripts/seed.js';
 import { createRepositories } from '../src/repositories/index.js';
 import { withTenant, assertRuntimeRole } from '../src/db.js';
@@ -16,17 +17,29 @@ import { processNextJob } from '../src/worker/queue.js';
 import { hash, token, login } from './helpers.js';
 
 test('database integration: migrations, RLS, persistent sessions and queue', async t => {
+  const rolePasswords = databaseTestCredentials();
   // Set TEST_DATABASE_URL to a disposable superuser-owned pgvector database to
   // repeat this same suite against native PostgreSQL. Tests never drop tables.
   const embedded = process.env.TEST_DATABASE_URL ? null : new PGlite({ extensions: { vector } });
-  const pool = new pg.Pool(embedded ? { ...createPgConfig(embedded), max: 1 } : { connectionString: process.env.TEST_DATABASE_URL, max: 1 });
+  const backingPool = new pg.Pool(embedded ? { ...createPgConfig(embedded), max: 1 } : { connectionString: process.env.TEST_DATABASE_URL, max: 1 });
+  // SET ROLE is session-scoped. Pool.query discards its connection after an
+  // expected permission error, which otherwise reconnects as the setup owner.
+  // Reserve a real native session so all unchanged role/RLS assertions exercise
+  // the intended identity. The separate concurrency suite still uses two PIDs.
+  const connection = embedded ? null : await backingPool.connect();
+  const pool = connection ? {
+    query: connection.query.bind(connection),
+    connect: async () => ({ query: connection.query.bind(connection), release() {} }),
+    on: backingPool.on.bind(backingPool),
+    end: async () => { connection.release(); await backingPool.end(); },
+  } : backingPool;
   const store = new (connectPgSimple(session))({ pool, tableName: 'sessions', pruneSessionInterval: false });
   try {
     await migrate(pool);
     await migrate(pool);
     await assert.rejects(assertRuntimeRole(pool), /must not be a superuser/);
     assert.equal((await pool.query('SELECT count(*)::int AS count FROM schema_migrations')).rows[0].count, 7);
-    await provisionRoles(pool, { everwell_app: 'app-test-password-123456', everwell_worker: 'worker-test-password-123456' });
+    await provisionRoles(pool, rolePasswords);
     await t.test('repeatable seed creates all three roles in two isolated companies', async () => {
       await seed(pool, 'Seed-password-for-testing');
       const original = (await pool.query("SELECT password_hash FROM users JOIN companies ON companies.id=users.company_id WHERE companies.slug='everwell-demo' AND users.role='admin'")).rows[0].password_hash;

@@ -152,6 +152,9 @@ test('configuration validates thresholds and custom generation bands', () => {
   assert.throws(() => ingestionConfig({ GENERATION_BANDS_JSON: JSON.stringify([{ name: 'A', minYear: 1980, maxYear: null }, { name: 'B', minYear: 1990, maxYear: 2000 }]) }));
   const custom = ingestionConfig({ GENERATION_BANDS_JSON: JSON.stringify([{ name: 'Custom', minYear: 1990, maxYear: null }]) });
   assert.equal(segmentAge('', '1997', 2026, custom.generationBands).generation, 'Custom');
+  for (const name of ['overall', 'Overall', 'Unknown', 'unknown', ' Custom ']) {
+    assert.throws(() => ingestionConfig({ GENERATION_BANDS_JSON: JSON.stringify([{ name, minYear: 1900, maxYear: null }]) }));
+  }
 });
 
 test('checked-in synthetic demo validates with the documented planted segment sizes', async () => {

@@ -6,6 +6,12 @@ export function analysisRoutes(repository, service) {
   const router = Router();
   router.use(requireAuth);
   router.get('/', async (req, res) => res.render('analyses', { analyses: await repository.list(req.user.company_id) }));
+  router.get('/latest/:surveyId', async (req, res) => {
+    if (!isUuid(req.params.surveyId)) return res.status(404).render('error', { message: 'Not found' });
+    const id = await repository.latestCompleted(req.user.company_id, req.params.surveyId);
+    if (!id) return res.status(404).render('error', { message: 'No completed analysis is available for this survey.' });
+    res.redirect(`/analyses/${id}/results`);
+  });
   router.get('/:id/status', validId, async (req, res) => {
     const analysis = await repository.find(req.user.company_id, req.params.id);
     if (!analysis) return res.status(404).json({ error: 'Not found' });

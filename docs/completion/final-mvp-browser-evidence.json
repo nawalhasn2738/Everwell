@@ -1,0 +1,776 @@
+{
+  "assessmentDate": "2026-12-21",
+  "timezone": "Asia/Karachi",
+  "run": "final-mvp-20261221-utf8",
+  "rawReport": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results.json",
+  "htmlReport": "tmp/e2e-artifacts/final-mvp-20261221-utf8/report/index.html",
+  "rawReportSha256": "f15152cb6b6f2246f8c904d008588af0662ee7485202c85b0df869507ac9bad7",
+  "stats": {
+    "startTime": "2026-12-21T02:58:40.424Z",
+    "duration": 264899.261,
+    "expected": 30,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preflight": {
+    "target": {
+      "project": "wandering-sky-60616421",
+      "branch": "br-quiet-lab-bifm2056",
+      "database": "neondb"
+    },
+    "endpointHash": "e5fa34a3c2bd9163da35839b3fa0cc06d52f775ee1c7b6e9403c4dc274727035",
+    "roles": [
+      {
+        "current_user": "everwell_app",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      },
+      {
+        "current_user": "everwell_worker",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      }
+    ],
+    "pendingOrRunningJobs": 0,
+    "baseURL": "http://127.0.0.1:3107",
+    "fixtures": {
+      "positive": {
+        "analysisId": "0592ee90-5095-40a4-92b0-695613afd4b7",
+        "surveyId": "5d5ad799-4d3a-4df1-bcc2-dd7e2ac9a26f",
+        "sampleSize": 12,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "lowSample": {
+        "analysisId": "f4c7cf65-5459-4f9b-8eb8-cf751fa635df",
+        "surveyId": "c0f34114-16f4-4ff0-86eb-9b9fefcdf3b7",
+        "sampleSize": 4,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "pagination": {
+        "analysisId": "00f0fff9-9f78-49a0-b398-1bf2a238aad2",
+        "surveyId": "f406f540-f0eb-4c73-a50d-b963fc44f22e",
+        "sampleSize": 1000,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    "observedAt": "2026-12-21T02:58:50.534Z",
+    "runId": "final-mvp-20261221-utf8"
+  },
+  "cases": [
+    {
+      "file": "analyses.spec.mjs",
+      "title": "analyses navigation and persisted completed progress render",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 12622,
+      "skipReasons": []
+    },
+    {
+      "file": "analyses.spec.mjs",
+      "title": "analyses navigation and persisted completed progress render",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 10823,
+      "skipReasons": []
+    },
+    {
+      "file": "analyses.spec.mjs",
+      "title": "new queued and failed runs preserve the latest completed result",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 29069,
+      "skipReasons": []
+    },
+    {
+      "file": "analyses.spec.mjs",
+      "title": "new queued and failed runs preserve the latest completed result",
+      "project": "chromium-narrow",
+      "status": "skipped",
+      "durationMs": 67,
+      "skipReasons": [
+        "Owned queued/failure job runs once; narrow project reads persisted progress without another job."
+      ]
+    },
+    {
+      "file": "login.spec.mjs",
+      "title": "login renders with keyboard, labels, focus and responsive layout",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1089,
+      "skipReasons": []
+    },
+    {
+      "file": "login.spec.mjs",
+      "title": "login renders with keyboard, labels, focus and responsive layout",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 732,
+      "skipReasons": []
+    },
+    {
+      "file": "login.spec.mjs",
+      "title": "invalid login is rejected and unauthenticated protected navigation redirects",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 1909,
+      "skipReasons": []
+    },
+    {
+      "file": "login.spec.mjs",
+      "title": "invalid login is rejected and unauthenticated protected navigation redirects",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 2305,
+      "skipReasons": []
+    },
+    {
+      "file": "login.spec.mjs",
+      "title": "valid login persists across navigation and logout removes protected access",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 5669,
+      "skipReasons": []
+    },
+    {
+      "file": "login.spec.mjs",
+      "title": "valid login persists across navigation and logout removes protected access",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 5944,
+      "skipReasons": []
+    },
+    {
+      "file": "questionnaire.spec.mjs",
+      "title": "saved questionnaire renders and invalid required fields receive browser validation",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 5332,
+      "skipReasons": []
+    },
+    {
+      "file": "questionnaire.spec.mjs",
+      "title": "saved questionnaire renders and invalid required fields receive browser validation",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 5158,
+      "skipReasons": []
+    },
+    {
+      "file": "questionnaire.spec.mjs",
+      "title": "questionnaire submission appends a version and preserves historical analysis context",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 7198,
+      "skipReasons": []
+    },
+    {
+      "file": "questionnaire.spec.mjs",
+      "title": "questionnaire submission appends a version and preserves historical analysis context",
+      "project": "chromium-narrow",
+      "status": "skipped",
+      "durationMs": 60,
+      "skipReasons": [
+        "Persistent questionnaire edit executes once; the narrow project exercises the same form without another saved version."
+      ]
+    },
+    {
+      "file": "results.spec.mjs",
+      "title": "verified themes, sentiment, sample sizes and evidence-linked recommendations render",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 9155,
+      "skipReasons": []
+    },
+    {
+      "file": "results.spec.mjs",
+      "title": "verified themes, sentiment, sample sizes and evidence-linked recommendations render",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 8790,
+      "skipReasons": []
+    },
+    {
+      "file": "results.spec.mjs",
+      "title": "low samples suppress recommendations and Viewer cannot access write/admin actions",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 11126,
+      "skipReasons": []
+    },
+    {
+      "file": "results.spec.mjs",
+      "title": "low samples suppress recommendations and Viewer cannot access write/admin actions",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 10698,
+      "skipReasons": []
+    },
+    {
+      "file": "smoke.spec.mjs",
+      "title": "safe login smoke uses the verified QA application in a real browser",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 5361,
+      "skipReasons": []
+    },
+    {
+      "file": "smoke.spec.mjs",
+      "title": "safe login smoke uses the verified QA application in a real browser",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 4460,
+      "skipReasons": []
+    },
+    {
+      "file": "startup.spec.mjs",
+      "title": "Chromium starts and executes a real page interaction",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 259,
+      "skipReasons": []
+    },
+    {
+      "file": "startup.spec.mjs",
+      "title": "Chromium starts and executes a real page interaction",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 193,
+      "skipReasons": []
+    },
+    {
+      "file": "upload.spec.mjs",
+      "title": "CSV upload and mapping retain all respondents and show required mapping validation",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 17835,
+      "skipReasons": []
+    },
+    {
+      "file": "upload.spec.mjs",
+      "title": "CSV upload and mapping retain all respondents and show required mapping validation",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 16147,
+      "skipReasons": []
+    },
+    {
+      "file": "upload.spec.mjs",
+      "title": "malformed CSV and missing required response values are rejected in the UI",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 10913,
+      "skipReasons": []
+    },
+    {
+      "file": "upload.spec.mjs",
+      "title": "malformed CSV and missing required response values are rejected in the UI",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 10681,
+      "skipReasons": []
+    },
+    {
+      "file": "verbatims.spec.mjs",
+      "title": "verbatims support filters, pagination and keyboard/responsive navigation",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 15421,
+      "skipReasons": []
+    },
+    {
+      "file": "verbatims.spec.mjs",
+      "title": "verbatims support filters, pagination and keyboard/responsive navigation",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 13581,
+      "skipReasons": []
+    },
+    {
+      "file": "verbatims.spec.mjs",
+      "title": "HTML-like original source is escaped without executing or creating markup",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 2375,
+      "skipReasons": []
+    },
+    {
+      "file": "verbatims.spec.mjs",
+      "title": "HTML-like original source is escaped without executing or creating markup",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 2360,
+      "skipReasons": []
+    },
+    {
+      "file": "verbatims.spec.mjs",
+      "title": "JSON and CSV download in the browser and retain all expected source data",
+      "project": "chromium-desktop",
+      "status": "passed",
+      "durationMs": 10595,
+      "skipReasons": []
+    },
+    {
+      "file": "verbatims.spec.mjs",
+      "title": "JSON and CSV download in the browser and retain all expected source data",
+      "project": "chromium-narrow",
+      "status": "passed",
+      "durationMs": 9161,
+      "skipReasons": []
+    }
+  ],
+  "audits": {
+    "count": 14,
+    "violations": 0,
+    "observations": [
+      {
+        "screen": "04-analyses-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "04-analyses-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 390,
+          "documentWidth": 390
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "01-login-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "01-login-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 390,
+          "documentWidth": 390
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "02-questionnaire-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "02-questionnaire-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 390,
+          "documentWidth": 390
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "05-results-recommendations-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "05-results-recommendations-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 524,
+          "documentWidth": 524
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "03-csv-upload-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "03-csv-mapping-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "03-csv-upload-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 390,
+          "documentWidth": 390
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "03-csv-mapping-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 390,
+          "documentWidth": 390
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "06-verbatims-visual-accessibility",
+        "project": "chromium-desktop",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 1440,
+          "documentWidth": 1440
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      },
+      {
+        "screen": "06-verbatims-visual-accessibility",
+        "project": "chromium-narrow",
+        "focus": {
+          "focusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px"
+        },
+        "keyboardSkipLinkActivated": true,
+        "layout": {
+          "viewport": 390,
+          "documentWidth": 390
+        },
+        "violations": [],
+        "limitations": "Automated rules and limited keyboard/layout observations are not full accessibility compliance."
+      }
+    ]
+  },
+  "unexpected": {
+    "pageErrors": 0,
+    "consoleErrors": 0,
+    "httpErrors": 0,
+    "failedRequests": 0
+  },
+  "screenshots": [
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-desktop/04-analyses.png",
+      "sha256": "45e3104a6dc44158d4b98184cc6ea59824beec5cd245e65c4690968672b77ef9"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-narrow/04-analyses.png",
+      "sha256": "f112fc9e6f3714c5a1afff12b714c4a1e96987422679e88758e667b3db5bb1c7"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-failed.png",
+      "sha256": "298c305d22963b77dbb8c751a353b7401f88d741de69fa16df067630ac632b21"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-queued.png",
+      "sha256": "261204423572e29354c07e6061baf8bdbb9e6122f8606cbec1d41677218cb57f"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-desktop/01-login.png",
+      "sha256": "f6f75fddf6f42d81b58c54df7ea3816fc60a8faa54c903104f22cbd393a8f329"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-narrow/01-login.png",
+      "sha256": "bcb6148314961abf9af88c6a8115cc131909b2f53838d05e6baf452461b243e5"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/questionnaire-questionnair-4fcd7-historical-analysis-context-chromium-desktop/02-saved-version.png",
+      "sha256": "32333d0f5e073a0d10409667b952ca4a304a2aacb3a747500770851839d4d5b5"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-desktop/02-questionnaire.png",
+      "sha256": "20eb7d516a7d39bae605bc4117c0f2e446e4ec56369e2ca2311623a3f3c966f4"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-narrow/02-questionnaire.png",
+      "sha256": "c84fa2a8656c16b74493064f2d3786ec926b2d4224a5fd3a93b04e4c94a55ebc"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-desktop/05-results-recommendations.png",
+      "sha256": "2b507639fcc6a733d2f94cde3418e8826487856a0336ff536cfb8678d5c0189d"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-narrow/05-results-recommendations.png",
+      "sha256": "f1cdb59c08c412435cd6f90960b02a982eaab4dfa743bc112b8e9b2aefdf0fdd"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-desktop/login-smoke.png",
+      "sha256": "ba19008b0ca0ba3b41850ca89552935fa848620431ab46986ae629e1aea06dba"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-narrow/login-smoke.png",
+      "sha256": "012ec14af5a094a859fca44160c45d1e339d4cc3ce485651bad608569103896e"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-desktop/browser-startup.png",
+      "sha256": "2d69abb6a5423a1bf18b5396aa8304c44e578b1cf453e0a35242c99780ee6e61"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-narrow/browser-startup.png",
+      "sha256": "9d5934e32022293b741d3ec02df37c36ac3ca7c1bdb68dc4f65459efc2d9e483"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-mapping.png",
+      "sha256": "0ae7c189f987d7dc04ceef57657562220ade4135ac684f46d72177cf8de13b17"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-upload.png",
+      "sha256": "3e710acb22e87f11a51ecb0cbcee6e0463de0c683b9a5353a3d245b04738dbd1"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-mapping.png",
+      "sha256": "f0cb40fd4e785b636528919e88ed2952dceaf602297ec445c9c13afd4d20f406"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-upload.png",
+      "sha256": "fbd1ecacd8ea3b63bdb6a75e99bf1c0f5ee413f3b471b7cf46b356485995343e"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-desktop/06-escaped-source.png",
+      "sha256": "bf7cf7861bc2cef4e0e8e423ec05c4ebbc772b0c0183ce2ff2569693a104ca4f"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-narrow/06-escaped-source.png",
+      "sha256": "c2ed488a5fb023e0910d482003013864447e84cdfd710f16d829e0dfbde98231"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-desktop/06-verbatims.png",
+      "sha256": "dd009cc0181b6053d0ccbe97e59f06cb003fd6d2b3e23e80e165d4b45ec04fd9"
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-narrow/06-verbatims.png",
+      "sha256": "5bbf2af02d73909c742057c27a121aab7c70693e2142e548bad03a0ebe778a20"
+    }
+  ],
+  "downloads": [
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.csv",
+      "sha256": "7b65664e8dbfff0f71fe1d00141169910a9e35224b4f34e3b958e278a0d81bd5",
+      "bytes": 711247
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.json",
+      "sha256": "7e2e287efc4bf46150ec7c4a80d486c7f178f56a701214e84c3de1596013d144",
+      "bytes": 528880
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.csv",
+      "sha256": "7b65664e8dbfff0f71fe1d00141169910a9e35224b4f34e3b958e278a0d81bd5",
+      "bytes": 711247
+    },
+    {
+      "path": "tmp/e2e-artifacts/final-mvp-20261221-utf8/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.json",
+      "sha256": "7e2e287efc4bf46150ec7c4a80d486c7f178f56a701214e84c3de1596013d144",
+      "bytes": 528880
+    }
+  ],
+  "privacy": {
+    "filesScanned": 30,
+    "matchingFiles": [],
+    "credentialValuesPrinted": false
+  },
+  "limitations": [
+    "Two narrow duplicate-write cases intentionally skipped, corresponding desktop cases execute.",
+    "Chromium emulation and limited automated axe/focus checks; no full accessibility, other-engine, real-device or production certification.",
+    "Model outputs use existing completed fixtures; no new semantic-quality inference run."
+  ],
+  "softwareVerification": {
+    "tests": {
+      "command": "npm test",
+      "exit": 0,
+      "total": 436,
+      "passed": 435,
+      "failed": 0,
+      "skipped": 1,
+      "durationMs": 51041.8824,
+      "log": "tmp/final-acceptance-tests-permitted.log",
+      "sha256": "e2af9a5c1ce83b5aa9e03edbd52a74978256da7a54294fdd6dbaffc6c1a8c0dc",
+      "isolation": "Empty dotenv; inherited TEST_DATABASE_URL removed; embedded disposable fixtures"
+    },
+    "build": {
+      "command": "npm run build",
+      "exit": 0,
+      "javascriptModules": 134,
+      "ejsTemplates": 20,
+      "policyAndFunctionTypes": "passed",
+      "log": "tmp/final-acceptance-build.log",
+      "sha256": "95a6798abe0872aaac42916d61899557cfac89e2da29f5024ef175ee8fa665ae"
+    },
+    "nativeCurrent": "Not run: harness migrates/provisions roles/deletes fixtures; existing native test skipped",
+    "initialSandboxFailure": "EPERM subprocess permissions; assertions unchanged for permitted passing reruns"
+  },
+  "postflight": {
+    "target": {
+      "project": "wandering-sky-60616421",
+      "branch": "br-quiet-lab-bifm2056",
+      "database": "neondb"
+    },
+    "endpointHash": "e5fa34a3c2bd9163da35839b3fa0cc06d52f775ee1c7b6e9403c4dc274727035",
+    "roles": [
+      {
+        "current_user": "everwell_app",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      },
+      {
+        "current_user": "everwell_worker",
+        "database": "neondb",
+        "rolsuper": false,
+        "rolbypassrls": false
+      }
+    ],
+    "pendingOrRunningJobs": 0,
+    "baseURL": "http://127.0.0.1:3107",
+    "fixtures": {
+      "positive": {
+        "analysisId": "0592ee90-5095-40a4-92b0-695613afd4b7",
+        "surveyId": "5d5ad799-4d3a-4df1-bcc2-dd7e2ac9a26f",
+        "sampleSize": 12,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "lowSample": {
+        "analysisId": "f4c7cf65-5459-4f9b-8eb8-cf751fa635df",
+        "surveyId": "c0f34114-16f4-4ff0-86eb-9b9fefcdf3b7",
+        "sampleSize": 4,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "pagination": {
+        "analysisId": "00f0fff9-9f78-49a0-b398-1bf2a238aad2",
+        "surveyId": "f406f540-f0eb-4c73-a50d-b963fc44f22e",
+        "sampleSize": 1000,
+        "questionnaireVersion": null,
+        "questionnaireHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    "observedAt": "2026-12-21T03:03:17.768Z",
+    "runId": "final-mvp-postflight-20261221"
+  },
+  "checkpointReview": {
+    "files": 123,
+    "modifiedTracked": 39,
+    "new": 84,
+    "staged": 0,
+    "secretValueMatches": 0,
+    "patternFinding": "Intentional credential-shaped local URL in tests/ollama.test.js",
+    "priorNonDocumentationFilesChangedByCloseout": 0,
+    "frozenEvaluationModified": false,
+    "commit": false,
+    "push": false,
+    "deployment": false
+  }
+}

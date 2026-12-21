@@ -1,0 +1,23 @@
+{
+  "id": "heldout-sentiment-v1",
+  "assessmentDate": "2026-12-19",
+  "frozenBeforeInference": true,
+  "responses": 30,
+  "uniqueTexts": 30,
+  "responsesSha256": "56917fa4f10cd5b0cf001623d5861455964df2d8fed4898fa3e67390af72691a",
+  "truthSha256": "c339b390781f9d471b5579c512d6df43fe5d978390b4bba801145c2fee431918",
+  "minimumCategorySample": 30,
+  "sampleMinimumApproved": false,
+  "targets": {
+    "overall": 0.85,
+    "adequatelySampledCategory": 0.8
+  },
+  "labelSource": "Coding-assistant authored synthetic labels, frozen before local inference; no independent human adjudication.",
+  "limitations": [
+    "Thirty new lexical examples, ten per sentiment and topic category; insufficient per-category n under the disclosed provisional minimum of thirty.",
+    "Not representative production data or a statistically powered certification.",
+    "No post-result prompt tuning or label changes allowed while reporting held-out status."
+  ],
+  "role": "development-regression-only",
+  "reclassificationReason": "Candidate-schema constraints were changed after an observed output-validation failure. Input bytes and labels remain unchanged; later scores are not independent validation."
+}

@@ -2,6 +2,7 @@ import Ajv from 'ajv';
 import { analysisError, normalize } from './util.js';
 import { untrustedPrompt } from '../security/prompts.js';
 import { localOllamaUrl } from './config.js';
+import { captureProvenance } from './provenance.js';
 
 const ajv = new Ajv({ allErrors: true });
 const validators = new WeakMap();
@@ -27,6 +28,7 @@ export function createOllamaProvider(config, { fetchImpl = fetch } = {}) {
     return result;
   }
   return {
+    provenance: () => captureProvenance(config, { fetchImpl }),
     async embed(texts) {
       const result = await request('embed', { model: config.embeddingModel, input: texts, dimensions: config.dimensions, truncate: false });
       if (!Array.isArray(result.embeddings) || result.embeddings.length !== texts.length) throw analysisError('Incomplete Ollama embedding batch', { retryable: true });

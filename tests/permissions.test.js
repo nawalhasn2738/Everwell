@@ -7,8 +7,13 @@ for (const role of ['admin', 'analyst', 'viewer']) {
     const { app, documents, jobs } = fixture();
     const { agent } = await login(app, role);
     const csrf = token(await agent.get('/').expect(200));
-    await agent.get('/documents').expect(200);
-    await agent.get('/jobs').expect(200);
+    await agent.get('/documents').expect(role === 'viewer' ? 403 : 200);
+    await agent.get('/jobs').expect(role === 'viewer' ? 403 : 200);
+    if (role === 'viewer') {
+      await agent.get(`/documents/${documents[0].id}`).expect(403);
+      const home = await agent.get('/').expect(200);
+      assert.doesNotMatch(home.text, /Foundation tools|href="\/documents"|href="\/jobs"/);
+    }
     await agent.get('/admin/users').expect(role === 'admin' ? 200 : 403);
     const expected = role === 'viewer' ? 403 : 302;
     await agent.post('/documents').type('form').send({ _csrf: csrf, title: 'Draft', content: 'Text' }).expect(expected);

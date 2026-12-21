@@ -10,6 +10,9 @@ test('published baseline scores and generates its report without private caches,
   const root=resolve('.'),dir=await mkdtemp(join(tmpdir(),'everwell-published-evaluation-'));
   try{
     const files=[...new Set([...execFileSync('git',['ls-tree','-r','--name-only','-z','HEAD'],{cwd:root,encoding:'utf8'}).split('\0').filter(f=>/^(scripts|src|evaluation|examples|config)\//.test(f)||f==='package.json'),'scripts/lib/followup-report.js','scripts/lib/execution-report.js','scripts/lib/results-summary.js','scripts/lib/requirements-signoff.js','src/analysis/classify-responses.js','src/analysis/finalize-classifications.js'])];
+    // Include the new module in the uncommitted candidate copy; all baseline
+    // artifacts and the offline/no-private-cache assertions remain unchanged.
+    files.push('src/analysis/provenance.js');
     for(const file of files){
       await mkdir(dirname(join(dir,file)),{recursive:true});
       if(file.startsWith('evaluation/'))await writeFile(join(dir,file),execFileSync('git',['show',`HEAD:${file}`],{cwd:root,maxBuffer:20*1024*1024}));
@@ -18,6 +21,7 @@ test('published baseline scores and generates its report without private caches,
     // Use the committed source bytes, so platform Git normalization cannot be
     // hidden by copying an uncommitted local dataset into this test.
     await writeFile(join(dir,'examples/synthetic-survey.csv'),execFileSync('git',['show','HEAD:examples/synthetic-survey.csv'],{cwd:root}));
+    await writeFile(join(dir,'examples/adversarial-cases.json'),execFileSync('git',['show','HEAD:examples/adversarial-cases.json'],{cwd:root}));
     await mkdir(join(dir,'docs'));
     const manifest=JSON.parse(await readFile(join(dir,'evaluation/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-text-768d-latest.json'),'utf8'));
     const expected=JSON.parse(await readFile(join(dir,'evaluation',manifest.files.metrics),'utf8'));

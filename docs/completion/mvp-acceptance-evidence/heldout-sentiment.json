@@ -1,0 +1,720 @@
+{
+  "status": "completed",
+  "scope": "held-out-validation synthetic classification-stage evaluation; no discovery/DB persistence",
+  "dataset": {
+    "id": "heldout-sentiment-v2",
+    "assessmentDate": "2026-12-19",
+    "role": "held-out-validation",
+    "frozenBeforeInference": true,
+    "responses": 30,
+    "uniqueTexts": 30,
+    "responsesSha256": "77fb5e4b042628679ffd6e4557fc406bd510f49ae67bf6cdbcc23c2b68f9a768",
+    "truthSha256": "378258aeb4f93a13300455786d9b0ad683364e5361cd7627b0f1cb28aef96e5c",
+    "minimumCategorySample": 30,
+    "sampleMinimumApproved": false,
+    "targets": {
+      "overall": 0.85,
+      "adequatelySampledCategory": 0.8
+    },
+    "labelSource": "New coding-assistant-authored synthetic labels; no independent human adjudication.",
+    "prerequisiteFix": "candidate-ids-v1 schema, fixed before constructing or inferring this reserve set",
+    "limitations": [
+      "Ten examples per sentiment class and topic category; category samples are insufficient under the provisional minimum thirty.",
+      "Held out from task-specific tuning, not proven absent from model pretraining.",
+      "Classification with no candidate themes; no end-to-end discovery quality claim.",
+      "No prompt, configuration or label tuning is allowed from these validation results."
+    ],
+    "configurationSha256": "082a8b674515446f883c05ca16b8fccc5f4c65977541caba90b2c47ff9ad9d30",
+    "expectedModelDigests": {
+      "chat": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "embedding": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+    }
+  },
+  "configuration": {
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text:latest",
+    "dimensions": 768,
+    "ollamaBaseUrl": "http://localhost:11434",
+    "providerProtocolVersion": "ollama-json-schema-v1",
+    "ollamaOptions": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 4096
+    },
+    "verificationVersion": "verification-v1",
+    "securityVersion": "untrusted-json-v2",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "labelPromptVersion": "everwell-analysis-v2-labels",
+    "classificationPolicyVersion": "id-complete-v2-split",
+    "classificationConfigVersion": "classification-config-v3-mixed-scope",
+    "classificationMaxAttempts": 3,
+    "labelPolicyVersion": "noun-phrase-v1",
+    "labelMaxAttempts": 3,
+    "provenanceVersion": "analysis-provenance-v1",
+    "classificationSchemaVersion": "candidate-ids-v1",
+    "embeddingBatchSize": 32,
+    "classificationBatchSize": 1,
+    "similarityThreshold": 0.78,
+    "minClusterRespondents": 2,
+    "maxThemes": 20,
+    "maxUnitsPerResponse": 8,
+    "maxUnitChars": 1500,
+    "maxResponseChars": 6000,
+    "maxDiscoveryClusters": 200,
+    "sampleUnitsPerCluster": 8,
+    "requestTimeoutMs": 240000,
+    "algorithm": "sentence-centroid-cosine-v1"
+  },
+  "configurationSha256": "082a8b674515446f883c05ca16b8fccc5f4c65977541caba90b2c47ff9ad9d30",
+  "predictions": [
+    {
+      "id": "reserve-011",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-029",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-008",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-010",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-015",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-022",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-003",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-025",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-020",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-027",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-004",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-006",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-018",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-012",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-002",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-009",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-014",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-021",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-005",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-017",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-026",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-001",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-013",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-007",
+      "relevant": true,
+      "sentiment": "positive",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-024",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-030",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-019",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-028",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-016",
+      "relevant": true,
+      "sentiment": "negative",
+      "mixed": false,
+      "themes": []
+    },
+    {
+      "id": "reserve-023",
+      "relevant": true,
+      "sentiment": "neutral",
+      "mixed": false,
+      "themes": []
+    }
+  ],
+  "metrics": {
+    "sampleSize": 30,
+    "correct": 30,
+    "overallAccuracy": 1,
+    "overallAccuracyInterval": {
+      "method": "Wilson binomial 95%",
+      "lower": 0.8864866068260312,
+      "upper": 0.9999999999999999
+    },
+    "confusionMatrix": {
+      "positive": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0
+      },
+      "negative": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0
+      },
+      "neutral": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10
+      }
+    },
+    "confusionMatrixAxes": {
+      "rows": "expected",
+      "columns": "predicted"
+    },
+    "bySentiment": {
+      "positive": {
+        "support": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "accuracyInterval": {
+          "method": "Wilson binomial 95%",
+          "lower": 0.7224672001371107,
+          "upper": 0.9999999999999999
+        },
+        "adequatelySampled": false,
+        "status": "insufficient-sample",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "negative": {
+        "support": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "accuracyInterval": {
+          "method": "Wilson binomial 95%",
+          "lower": 0.7224672001371107,
+          "upper": 0.9999999999999999
+        },
+        "adequatelySampled": false,
+        "status": "insufficient-sample",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "neutral": {
+        "support": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "accuracyInterval": {
+          "method": "Wilson binomial 95%",
+          "lower": 0.7224672001371107,
+          "upper": 0.9999999999999999
+        },
+        "adequatelySampled": false,
+        "status": "insufficient-sample",
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    "byCategory": {
+      "service": {
+        "support": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "accuracyInterval": {
+          "method": "Wilson binomial 95%",
+          "lower": 0.7224672001371107,
+          "upper": 0.9999999999999999
+        },
+        "adequatelySampled": false,
+        "status": "insufficient-sample"
+      },
+      "usability": {
+        "support": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "accuracyInterval": {
+          "method": "Wilson binomial 95%",
+          "lower": 0.7224672001371107,
+          "upper": 0.9999999999999999
+        },
+        "adequatelySampled": false,
+        "status": "insufficient-sample"
+      },
+      "value": {
+        "support": 10,
+        "correct": 10,
+        "accuracy": 1,
+        "accuracyInterval": {
+          "method": "Wilson binomial 95%",
+          "lower": 0.7224672001371107,
+          "upper": 0.9999999999999999
+        },
+        "adequatelySampled": false,
+        "status": "insufficient-sample"
+      }
+    },
+    "errors": [],
+    "targets": {
+      "overall": 0.85,
+      "category": 0.8,
+      "minimumCategorySample": 30,
+      "sampleMinimumApproved": false
+    },
+    "overallStatus": "passed",
+    "categoryStatus": "insufficient-sample",
+    "predictionsSha256": "5de57cc40c6093f9075d0146db09269ed57e4746e74e90599680dad485f31368"
+  },
+  "elapsedSeconds": 1068.627,
+  "maxSeconds": 3600,
+  "provenance": {
+    "version": "analysis-provenance-v1",
+    "observedAt": "2026-12-19T13:37:43.847Z",
+    "provider": "ollama",
+    "model": "qwen2.5:7b-instruct",
+    "embeddingModel": "nomic-embed-text:latest",
+    "configurationSha256": "082a8b674515446f883c05ca16b8fccc5f4c65977541caba90b2c47ff9ad9d30",
+    "promptVersion": "everwell-analysis-v3-classification",
+    "classificationConfigVersion": "classification-config-v3-mixed-scope",
+    "evaluation": {
+      "status": "not-certified",
+      "note": "No independent evaluation is certified by this run metadata."
+    },
+    "limitations": [
+      "Execution-time model identity does not establish the origin of previously cached outputs. Historical snapshots are not backfilled."
+    ],
+    "identityStatus": "observed-at-execution",
+    "serverVersion": "0.40.22",
+    "models": {
+      "chat": {
+        "name": "qwen2.5:7b-instruct",
+        "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+        "sizeBytes": 4683087332
+      },
+      "embedding": {
+        "name": "nomic-embed-text:latest",
+        "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "sizeBytes": 274302450
+      }
+    }
+  },
+  "limitations": [
+    "New synthetic sentences frozen before first model inference; labels authored by the coding assistant, not independent human adjudicators.",
+    "Only classification is tested with no candidate themes; this does not certify theme discovery or end-to-end quality.",
+    "No tuning on these labels is permitted while calling this independent validation."
+  ],
+  "calls": [
+    {
+      "milliseconds": 88158,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15949290000,
+      "promptEvalDurationNs": 50752076000,
+      "loadDurationNs": 21410580200,
+      "responseSha256": "385d45956077230d3bbe6662106c778a3a3e294cacd0dcc783670716bf8aedb6"
+    },
+    {
+      "milliseconds": 35878,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 15294534000,
+      "promptEvalDurationNs": 20527929000,
+      "loadDurationNs": 20573800,
+      "responseSha256": "8721b2777761a888c4b7443d8cc342ffdddd2ad448f8d4efb5a064bbf646c7f8"
+    },
+    {
+      "milliseconds": 32129,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14766431000,
+      "promptEvalDurationNs": 17321447000,
+      "loadDurationNs": 13647400,
+      "responseSha256": "3ee401c060d5f9b0481a6e2bd2ee365cdf01b661f38b3d6fc0dbc92150e0b994"
+    },
+    {
+      "milliseconds": 38890,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 17187581000,
+      "promptEvalDurationNs": 21672315000,
+      "loadDurationNs": 10335900,
+      "responseSha256": "2e8730a2fd281b5365df1ba392e96b1fff18b77a0450e5357ae563f3314385ac"
+    },
+    {
+      "milliseconds": 40774,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 18738833000,
+      "promptEvalDurationNs": 21988189000,
+      "loadDurationNs": 15522700,
+      "responseSha256": "54b62daf1748e7e0d2fe538fcd3fd3e631d2bc7a3cf695be606087c2f7edfbe2"
+    },
+    {
+      "milliseconds": 39514,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 16638366999,
+      "promptEvalDurationNs": 22804927000,
+      "loadDurationNs": 32900400,
+      "responseSha256": "13ca4295246f063978752a18515c151a4ed143a1919d279ca488a34576f5afa9"
+    },
+    {
+      "milliseconds": 41539,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 17757987000,
+      "promptEvalDurationNs": 23731496000,
+      "loadDurationNs": 18586300,
+      "responseSha256": "d035146251f1ab512b799d0ea66464a8cf675e6340fcc02efec96a748eec57b5"
+    },
+    {
+      "milliseconds": 34518,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 14976460000,
+      "promptEvalDurationNs": 19410218000,
+      "loadDurationNs": 107548100,
+      "responseSha256": "4e0e6f5bacfc141bfc67ba20065a7d47e0e73057026e9848cd34451c2ddae851"
+    },
+    {
+      "milliseconds": 34896,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15016153000,
+      "promptEvalDurationNs": 19844194000,
+      "loadDurationNs": 14537900,
+      "responseSha256": "15753f918c32c5b1c47f8d3b0b1f48ffc4ed530d7f18fbe1d7862c4bb958b852"
+    },
+    {
+      "milliseconds": 29903,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13130619000,
+      "promptEvalDurationNs": 16733387999,
+      "loadDurationNs": 17794400,
+      "responseSha256": "456bd9d2fc65b967b5ce444552baff27bff7dec6f45e49d4f0358af664c4751f"
+    },
+    {
+      "milliseconds": 34263,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15582044000,
+      "promptEvalDurationNs": 18653881000,
+      "loadDurationNs": 7892100,
+      "responseSha256": "4069c0178ec9b38d1f6468019c5907077404a45ed9aa31f2ecdcac48599a0ace"
+    },
+    {
+      "milliseconds": 32959,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15402678000,
+      "promptEvalDurationNs": 17527278000,
+      "loadDurationNs": 7822600,
+      "responseSha256": "391094df4d3d2748fd5b737962ffc3adb4e3eb08917eb6fd37d0dc9732ea32a3"
+    },
+    {
+      "milliseconds": 32245,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14166103000,
+      "promptEvalDurationNs": 18047439000,
+      "loadDurationNs": 13722300,
+      "responseSha256": "3723bf68cfd47264bea7d5a7fb51f06b52bd7d2a61701df513c04895ebfc2292"
+    },
+    {
+      "milliseconds": 32140,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14485170000,
+      "promptEvalDurationNs": 17616088000,
+      "loadDurationNs": 12090400,
+      "responseSha256": "404dc57ba76fdfda0f52b235067253e0111290fae1696298398526c8fd236067"
+    },
+    {
+      "milliseconds": 30665,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14882983000,
+      "promptEvalDurationNs": 15756282000,
+      "loadDurationNs": 8901000,
+      "responseSha256": "228632eef883b9cb63e2120302e7c6f38e80f29dd1f248ca05408c0e5e4a00d1"
+    },
+    {
+      "milliseconds": 33493,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15061527000,
+      "promptEvalDurationNs": 18393542000,
+      "loadDurationNs": 16736900,
+      "responseSha256": "528f8c851733daf20948c3196031c242f8ac2d675b37124bb69da5555625a1be"
+    },
+    {
+      "milliseconds": 33917,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14649990000,
+      "promptEvalDurationNs": 19241054000,
+      "loadDurationNs": 8286500,
+      "responseSha256": "a2461375dfe953b6d847d3aea7e3dd9684d17dfae561263ccdbf56363e126073"
+    },
+    {
+      "milliseconds": 31680,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13344442000,
+      "promptEvalDurationNs": 18305378000,
+      "loadDurationNs": 9757700,
+      "responseSha256": "350cbfb11c9460843fb87fb2ad8d9ce2d1d69191a237919921fbd754acc73ecd"
+    },
+    {
+      "milliseconds": 32778,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 13935424000,
+      "promptEvalDurationNs": 18808695000,
+      "loadDurationNs": 10868700,
+      "responseSha256": "47d600e05976d08d2f968e90d5ab2d9a34fae9a3ebe6a4326f3ee099d0543a77"
+    },
+    {
+      "milliseconds": 33536,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15494987000,
+      "promptEvalDurationNs": 18013400000,
+      "loadDurationNs": 9109700,
+      "responseSha256": "23423dc2d09fa8c1ee0370c87fcd4a7b62cc6b293a814127c88a0a6f32b34511"
+    },
+    {
+      "milliseconds": 32973,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13195718000,
+      "promptEvalDurationNs": 19733359000,
+      "loadDurationNs": 23109000,
+      "responseSha256": "829b088ef43787468c2198874aeabd2141923ba73219481f2ec36403ea11cd52"
+    },
+    {
+      "milliseconds": 32622,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14011114000,
+      "promptEvalDurationNs": 18581187000,
+      "loadDurationNs": 9315100,
+      "responseSha256": "14c10030530f9f516f2d8d41789284a93cb3927d76ba69ee34480f6589f5c5fd"
+    },
+    {
+      "milliseconds": 34368,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15038251000,
+      "promptEvalDurationNs": 19297045000,
+      "loadDurationNs": 14139900,
+      "responseSha256": "6c0e091421bea3d14451dd4cea1cf0b81a1cc89163682bb5485bdbe0029c2c57"
+    },
+    {
+      "milliseconds": 32591,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 14547646000,
+      "promptEvalDurationNs": 18013792000,
+      "loadDurationNs": 10111200,
+      "responseSha256": "ce7a1112f6e82949fc785724227166cafd1cc588bc318297f3221fbf2914c757"
+    },
+    {
+      "milliseconds": 29570,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13325900000,
+      "promptEvalDurationNs": 16212696000,
+      "loadDurationNs": 10992500,
+      "responseSha256": "77fa56adf98617b67890ed4341c92d1195556dc81ba5b9caa3861882c2c67652"
+    },
+    {
+      "milliseconds": 31140,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13488820000,
+      "promptEvalDurationNs": 17618927000,
+      "loadDurationNs": 12065500,
+      "responseSha256": "1b11e92644ee43842a13cee6d9c0cd0043d26e7d842f76a0e4bf2543080356f2"
+    },
+    {
+      "milliseconds": 35072,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15853628000,
+      "promptEvalDurationNs": 19187012000,
+      "loadDurationNs": 7485000,
+      "responseSha256": "96c9ef916baa43459efbaf0ec643c94da119770bbc0be686015fbf884c730c2a"
+    },
+    {
+      "milliseconds": 33128,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13974970000,
+      "promptEvalDurationNs": 19117676000,
+      "loadDurationNs": 9991800,
+      "responseSha256": "c25ff4cdc12aad9c3257c95a540c2125136646ef81bee98dcb06532148fca3d2"
+    },
+    {
+      "milliseconds": 33823,
+      "http": 200,
+      "evalCount": 54,
+      "evalDurationNs": 15162384000,
+      "promptEvalDurationNs": 18625812000,
+      "loadDurationNs": 12127100,
+      "responseSha256": "9f99b6b05163bc8b0b9d8f7a9da80b0dcce714a444acd05f49056a2d707e6dff"
+    },
+    {
+      "milliseconds": 28771,
+      "http": 200,
+      "evalCount": 50,
+      "evalDurationNs": 13425561000,
+      "promptEvalDurationNs": 15321626000,
+      "loadDurationNs": 7582800,
+      "responseSha256": "57b9409a4e0a82c4f0d166d44707ec444e63aff76768f69cc4192c16746962d8"
+    }
+  ],
+  "acceptanceBoundary": "Overall point target passed on this frozen classifier probe only. All sentiment/topic categories remain insufficient-sample under the disclosed provisional minimum thirty. Historical 72.67% failure and domain/label-review limitations remain open."
+}
