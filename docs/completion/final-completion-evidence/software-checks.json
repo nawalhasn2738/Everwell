@@ -1,0 +1,60 @@
+{
+  "tests": {
+    "tests": 487,
+    "pass": 486,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 1,
+    "duration_ms": 86520.328
+  },
+  "build": {
+    "javascriptModules": 157,
+    "ejsTemplates": 20,
+    "policyFunctionTypes": "passed"
+  },
+  "browser": {
+    "configured": 34,
+    "passed": 32,
+    "skipped": 2,
+    "failed": 0,
+    "flaky": 0,
+    "evidence": "browser-local.json"
+  },
+  "audit": {
+    "vulnerabilities": 0,
+    "evidence": "dependency-audit.json"
+  },
+  "hostedDatabaseOperationsThisPass": 0,
+  "native": {
+    "historicalChecks": 10,
+    "baselineMigrations": 7,
+    "currentMigrations": 9,
+    "currentNativeExecuted": false
+  },
+  "earlierFailures": [
+    {
+      "log": "tmp/final-completion-full-a.log",
+      "tests": 484,
+      "passed": 482,
+      "failed": 1,
+      "skipped": 1,
+      "reason": "New protected routes missing from security inventory; inventory expanded without weakening assertions."
+    },
+    {
+      "log": "tmp/final-completion-full-reviewed.log",
+      "tests": 486,
+      "passed": 482,
+      "failed": 3,
+      "skipped": 1,
+      "reason": "New module absent from isolated published-baseline copy and new review purpose absent from two offline HTTP fixtures; fixtures/package copy corrected."
+    }
+  ],
+  "logs": {
+    "tmp/final-completion-full-sealed.log": "d8d8798b97af9bd7ab16c91e2440077425760e2a91612d1fcf2f8e45bae9b864",
+    "tmp/final-completion-build-sealed.log": "0852576881d15dc69af02853264857d5fd19698f6ba87797adad3060b6fe8ec5",
+    "tmp/final-completion-browser-final.log": "8441a1ebbe09eebcf99fc5146c46e95a65bbe7ca2faf38ab5dcc599b2ffde914",
+    "tmp/final-completion-package-sealed.log": "7b0c31b19f7870f153e3469cd0d30df95b28a8a5ae6e63476a6c25cfb01f4f64",
+    "tmp/final-completion-audit.json": "febb7931addaaf6837144bd18e5424022eccb3c63202842c48f05c72296b8563",
+    "tmp/final-completion-review-regressions.log": "49eb066c6531af8522d92c78d0dd3bb11c81eac14e80c1ee2667ac305a3846a0"
+  }
+}

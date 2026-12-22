@@ -3,20 +3,25 @@ import { analysisError, normalize } from './util.js';
 import { untrustedPrompt } from '../security/prompts.js';
 import { localOllamaUrl } from './config.js';
 import { captureProvenance } from './provenance.js';
+import { embeddingTexts } from './embedding-task.js';
 
 const ajv = new Ajv({ allErrors: true });
 const validators = new WeakMap();
-export function createOllamaProvider(config, { fetchImpl = fetch } = {}) {
+export function createOllamaProvider(config, { fetchImpl = fetch, signal } = {}) {
   const baseUrl = localOllamaUrl(config.ollamaBaseUrl || 'http://localhost:11434');
   const options = { ...config.ollamaOptions, temperature: 0, seed: 42 };
   async function request(path, body) {
+    if (signal?.aborted) throw analysisError('Analysis processing interrupted', { status: 503 });
     let response;
     try {
       response = await fetchImpl(`${baseUrl}/api/${path}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, redirect: 'error',
-        body: JSON.stringify(body), signal: AbortSignal.timeout(config.requestTimeoutMs),
+        body: JSON.stringify(body), signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(config.requestTimeoutMs)]) : AbortSignal.timeout(config.requestTimeoutMs),
       });
-    } catch { throw analysisError('Ollama is unavailable or timed out; start Ollama locally and check OLLAMA_BASE_URL', { status: 503, retryable: true }); }
+    } catch {
+      if (signal?.aborted) throw analysisError('Analysis processing interrupted', { status: 503 });
+      throw analysisError('Ollama is unavailable or timed out; start Ollama locally and check OLLAMA_BASE_URL', { status: 503, retryable: true });
+    }
     if (!response.ok) {
       // Do not reflect raw local-server bodies, source data or prompts in errors.
       if (response.status === 404) throw analysisError('Ollama HTTP 404: configured model not found; pull the configured model locally', { status: 503 });
@@ -30,7 +35,7 @@ export function createOllamaProvider(config, { fetchImpl = fetch } = {}) {
   return {
     provenance: () => captureProvenance(config, { fetchImpl }),
     async embed(texts) {
-      const result = await request('embed', { model: config.embeddingModel, input: texts, dimensions: config.dimensions, truncate: false });
+      const result = await request('embed', { model: config.embeddingModel, input: embeddingTexts(texts, config), dimensions: config.dimensions, truncate: false });
       if (!Array.isArray(result.embeddings) || result.embeddings.length !== texts.length) throw analysisError('Incomplete Ollama embedding batch', { retryable: true });
       return result.embeddings.map(vector => normalize(vector, config.dimensions));
     },

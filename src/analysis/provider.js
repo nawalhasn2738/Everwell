@@ -14,14 +14,14 @@ export function createAnalysisProvider(config, options) {
 }
 
 export function createOpenAIProvider(config, { apiKey = process.env.OPENAI_API_KEY, fetchImpl = fetch,
-  baseUrl = 'https://api.openai.com/v1', embeddingBaseUrl = baseUrl, providerName = 'OpenAI', credentialName = 'OPENAI_API_KEY' } = {}) {
+  baseUrl = 'https://api.openai.com/v1', embeddingBaseUrl = baseUrl, providerName = 'OpenAI', credentialName = 'OPENAI_API_KEY', signal } = {}) {
   async function request(path, body) {
     if (!apiKey) throw analysisError(`${credentialName} is not configured on the worker`, { status: 503 });
     let response;
     try {
       response = await fetchImpl(`${path === 'embeddings' ? embeddingBaseUrl : baseUrl}/${path}`, {
         method: 'POST', headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify(body), signal: AbortSignal.timeout(config.requestTimeoutMs),
+        body: JSON.stringify(body), signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(config.requestTimeoutMs)]) : AbortSignal.timeout(config.requestTimeoutMs),
       });
     } catch { throw analysisError(`${providerName} network error or request timeout`, { retryable: true }); }
     if (!response.ok) {

@@ -1,0 +1,139 @@
+{
+  "scope": "Final actual Chromium with disposable PGlite restricted SQL roles and software AI fixtures; not native PostgreSQL or live AI",
+  "run": "product-local-20261222-final",
+  "stats": {
+    "startTime": "2026-12-21T22:01:50.381Z",
+    "duration": 165809.00600000002,
+    "expected": 30,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "accessibilityAudits": 14,
+  "accessibilityViolations": [],
+  "unexpectedBrowserEvents": [],
+  "screenshots": 23,
+  "downloads": 4,
+  "files": [
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/.last-run.json",
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-desktop/04-analyses.png",
+      "sha256": "49708527fef72fda1eca98edf38a3022ef31ec3fbaa4755a3a309fd41716dc78"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-narrow/04-analyses.png",
+      "sha256": "8819945eac83c67c7536c8b7b32a862d0eed9813b737455c7efd371eb45a842b"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-failed.png",
+      "sha256": "7fe6a06465701ade8e9247b8aaac1976d38b549ffc60bf6501b84c9897efe0da"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-queued.png",
+      "sha256": "526c29d7c5ebab55e8aef8c1f6f09135a55ea0c5699fa4a3bd8b8fe2501101bf"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-desktop/01-login.png",
+      "sha256": "f6f75fddf6f42d81b58c54df7ea3816fc60a8faa54c903104f22cbd393a8f329"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-narrow/01-login.png",
+      "sha256": "bcb6148314961abf9af88c6a8115cc131909b2f53838d05e6baf452461b243e5"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/questionnaire-questionnair-4fcd7-historical-analysis-context-chromium-desktop/02-saved-version.png",
+      "sha256": "02a13cc69b6aec19be72963d14070eb2dfdc40bbd625c4435f680e375ec59866"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-desktop/02-questionnaire.png",
+      "sha256": "0fe74b5c8bd6194eeec7b7df4b5db30fa833244e43bcd9ef9930ccd169631086"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-narrow/02-questionnaire.png",
+      "sha256": "074b28aa3045d810e535168b838eb1eff6f25093a4bc427f8c419028e4873d20"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-desktop/05-results-recommendations.png",
+      "sha256": "3d25f118ca60f2132a61163d7a09121459bd23b15a330a640e34e307df3455a2"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-narrow/05-results-recommendations.png",
+      "sha256": "6033c4920440265258269417ba490de0fb343096435d5a269a3cd30d461c6ba9"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-desktop/login-smoke.png",
+      "sha256": "ba19008b0ca0ba3b41850ca89552935fa848620431ab46986ae629e1aea06dba"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-narrow/login-smoke.png",
+      "sha256": "012ec14af5a094a859fca44160c45d1e339d4cc3ce485651bad608569103896e"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-desktop/browser-startup.png",
+      "sha256": "2d69abb6a5423a1bf18b5396aa8304c44e578b1cf453e0a35242c99780ee6e61"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-narrow/browser-startup.png",
+      "sha256": "9d5934e32022293b741d3ec02df37c36ac3ca7c1bdb68dc4f65459efc2d9e483"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-mapping.png",
+      "sha256": "2ebfca2c629c4adaafa03a2cb5da1cb41400769b95412e6f4e5f02f29f2eaa73"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-upload.png",
+      "sha256": "01a4ead4e755bd63cc4a4fddbbb8684298c8e6c22ce00deea3b8ab22a9259cfb"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-mapping.png",
+      "sha256": "855136df108995af9df89d979a6c7fdf0bd5ca68e360f298b408628345191217"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-upload.png",
+      "sha256": "ff9859b49799530e6e43a5ef6d0e80bc787f15c2a5fd80ea9395785b66861b42"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-desktop/06-escaped-source.png",
+      "sha256": "534af2d45c96e5ba474caaf8b9203d3d2bd97ca1d45bcc22345c5a0a1afb2155"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-narrow/06-escaped-source.png",
+      "sha256": "7339c1a07395764d8b5385493a00e7c769b2b6d486936558c2a8f7bcdf5aee4f"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.csv",
+      "sha256": "3e7ced014b1e9a66ef87cfb04cc54edb9fa4e9f992ed993c06f37574c1d71a47"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.json",
+      "sha256": "e5862fb7d07b481fd38946e8d439f0d272c8944f9706f42a291726b523e79fff"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.csv",
+      "sha256": "3e7ced014b1e9a66ef87cfb04cc54edb9fa4e9f992ed993c06f37574c1d71a47"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.json",
+      "sha256": "e5862fb7d07b481fd38946e8d439f0d272c8944f9706f42a291726b523e79fff"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-desktop/06-verbatims.png",
+      "sha256": "d8654ca2dde043709c139f31e8c177f24d568141fd795c06e1b84b6ee896badb"
+    },
+    {
+      "path": "tmp/e2e-artifacts/product-local-20261222-final/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-narrow/06-verbatims.png",
+      "sha256": "3e31cccba34daa20063b86e99f4ca9a9aae73c14c4e0a575a2c4eabd9f6a8227"
+    }
+  ],
+  "privateBrowserConfigurationUsed": false,
+  "hostedConnections": 0,
+  "rawTraces": "disabled",
+  "limitations": [
+    "Two existing duplicate-write skips on narrow viewport; corresponding desktop scenarios passed.",
+    "Single-backend serialized PGlite is not native concurrency/authentication evidence.",
+    "Limited axe/focus/layout checks do not establish full accessibility or usability."
+  ]
+}

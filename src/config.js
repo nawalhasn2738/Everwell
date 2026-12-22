@@ -2,9 +2,11 @@ import 'dotenv/config';
 import { ingestionConfig } from './ingestion/config.js';
 import { analysisConfig } from './analysis/config.js';
 import { loadPlaybook } from './recommendations/playbook.js';
+import { productionConfiguration, directHost } from './production.js';
 
 export function readConfig(env = process.env) {
-  if (!env.DATABASE_URL) throw new Error('DATABASE_URL is required');
+  const production = env.NODE_ENV === 'production' ? productionConfiguration(env) : null;
+  if (!production && !env.DATABASE_URL) throw new Error('DATABASE_URL is required');
   if (!env.SESSION_SECRET || env.SESSION_SECRET.length < 32) {
     throw new Error('SESSION_SECRET must contain at least 32 characters');
   }
@@ -12,11 +14,12 @@ export function readConfig(env = process.env) {
     const target = new URL(env.DATABASE_URL_UNPOOLED);
     for (const key of ['APP_DATABASE_URL', 'WORKER_DATABASE_URL']) if (env[key]) {
       const runtime = new URL(env[key]);
-      if (runtime.hostname !== target.hostname || runtime.pathname !== target.pathname || runtime.port !== target.port) throw new Error(`${key} does not match the active Neon branch/database. Reconfigure restricted runtime connections before starting.`);
+      if (directHost(runtime.hostname) !== directHost(target.hostname) || runtime.pathname !== target.pathname || runtime.port !== target.port) throw new Error(`${key} does not match the active Neon branch/database. Reconfigure restricted runtime connections before starting.`);
     }
   }
   return {
-    databaseUrl: env.APP_DATABASE_URL || env.DATABASE_URL,
+    databaseUrl: production?.databaseUrl || env.APP_DATABASE_URL || env.DATABASE_URL,
+    productionIdentity: production,
     sessionSecret: env.SESSION_SECRET,
     production: env.NODE_ENV === 'production',
     cookieSecure: env.COOKIE_SECURE ? env.COOKIE_SECURE === 'true' : env.NODE_ENV === 'production',

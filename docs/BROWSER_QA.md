@@ -1,3 +1,7 @@
+## Current completion verification ? 22 December 2026
+
+Run `final-completion-topic-final` passed 32 browser tests, with two unchanged intentional narrow-project duplicate-write skips (34 configured; zero failures/flaky tests; 160.992 seconds). It used disposable local PGlite, a software inference fixture and a loopback private-storage emulator. The two added desktop/narrow tests each upload, verify and map a full 10 MiB source without sending file bytes through the application's multipart route. No hosted database, deployed application or live AI was exercised by this browser run. Sanitized results: `docs/completion/final-completion-evidence/browser-local.json`. Earlier results below are preserved historical evidence.
+
 # Permanent browser QA
 
 Everwell uses Playwright Test with Chromium. These are repository E2E tests of the existing Express/EJS app, independent of the host application's in-app browser. Do not change or repair that runtime for this workflow.
@@ -13,6 +17,22 @@ npx playwright --version
 ```
 
 `test:e2e:install` installs Chromium only, including Playwright's full/headless Chromium distributions, and disables browser-cache garbage collection. No Firefox/WebKit, Docker or WSL is needed. Browser binaries use Playwright's normal OS cache (`%LOCALAPPDATA%/ms-playwright` on this host). Setup follows the [official installation](https://playwright.dev/docs/intro) and [browser installation documentation](https://playwright.dev/docs/browsers).
+
+## Disposable local browser lane (no hosted database)
+
+For regression without hosted writes, use the existing in-memory PGlite adapter:
+
+```powershell
+$env:DOTENV_CONFIG_PATH = Join-Path $PWD 'tmp/browser-no-dotenv.env' # absent/empty file
+Remove-Item Env:TEST_DATABASE_URL -ErrorAction SilentlyContinue
+$env:E2E_LOCAL_QA = '1'
+npm run test:e2e
+Remove-Item Env:E2E_LOCAL_QA
+```
+
+The runner generates independent process-local SQL-role, browser-login and bridge credentials. The server migrates/seeds only a fresh in-memory embedded database, uses real restricted SQL roles and PostgreSQL-backed sessions, and seeds synthetic results through the actual HTTP/worker/publication path with the existing software test provider. The original browser assertions and both viewports are unchanged. This lane does not read hosted QA credentials or connect to Neon. Generated uploads, browser reports and canary state use isolated ignored run directories; private hosted fixtures are retained.
+
+PGlite serializes a single backend. SQL checkouts reset roles and transaction state; the authenticated loopback-only bridge is test infrastructure, never a production route. Its owner inspection capability must never be exposed outside this disposable test wrapper. This is real browser/embedded SQL evidence, **not native PostgreSQL concurrency or live model quality evidence**. Run live Ollama diagnostics separately. The native/hosted lane below remains explicitly gated; local mode never falls back to it after a failure.
 
 ## Explicit disposable QA configuration
 

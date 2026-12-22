@@ -56,6 +56,9 @@ export async function provisionRoles(pool, passwords) {
       GRANT SELECT,UPDATE ON recommendation_runs TO everwell_worker;
       GRANT SELECT ON rule_evaluations,gaps,recommendations,recommendation_triggers,recommendation_gaps,recommendation_evidence TO everwell_app;
       GRANT SELECT,INSERT,DELETE ON rule_evaluations,gaps,recommendations,recommendation_triggers,recommendation_gaps,recommendation_evidence TO everwell_worker;
+      GRANT EXECUTE ON FUNCTION consume_rate_limit(text,integer) TO everwell_app;
+      GRANT SELECT,INSERT,UPDATE ON upload_intents TO everwell_app;
+      GRANT EXECUTE ON FUNCTION claim_upload_cleanup(integer),finish_upload_cleanup(uuid,uuid) TO everwell_worker;
     `);
     await client.query('COMMIT');
   } catch (error) { await client.query('ROLLBACK'); throw error; }

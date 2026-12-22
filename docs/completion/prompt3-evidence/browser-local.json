@@ -1,0 +1,131 @@
+{
+  "scope": "Final local Chromium, actual PGlite roles/sessions and software fixture provider; no native/live-AI/deployed evidence",
+  "stats": {
+    "startTime": "2026-12-21T23:06:06.757Z",
+    "duration": 85028.681,
+    "expected": 30,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "auditCount": 14,
+  "violations": [],
+  "unexpected": [],
+  "screenshots": 23,
+  "downloads": 4,
+  "files": [
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/.last-run.json",
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-desktop/04-analyses.png",
+      "sha256": "5cb2ae8b5876b8db250d4ebb2fb1f4be4c88df26592ae30eebbb88cd3358f760"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/analyses-analyses-navigati-54338-d-completed-progress-render-chromium-narrow/04-analyses.png",
+      "sha256": "67f2572d4832b78683c24b991bd2954f28eacdec99bd6cee745232be956a9ce4"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-failed.png",
+      "sha256": "7fe6a06465701ade8e9247b8aaac1976d38b549ffc60bf6501b84c9897efe0da"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/analyses-new-queued-and-fa-fa8b9-the-latest-completed-result-chromium-desktop/04-owned-queued.png",
+      "sha256": "526c29d7c5ebab55e8aef8c1f6f09135a55ea0c5699fa4a3bd8b8fe2501101bf"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-desktop/01-login.png",
+      "sha256": "f6f75fddf6f42d81b58c54df7ea3816fc60a8faa54c903104f22cbd393a8f329"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/login-login-renders-with-k-c3c41-focus-and-responsive-layout-chromium-narrow/01-login.png",
+      "sha256": "bcb6148314961abf9af88c6a8115cc131909b2f53838d05e6baf452461b243e5"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/questionnaire-questionnair-4fcd7-historical-analysis-context-chromium-desktop/02-saved-version.png",
+      "sha256": "137635e190b39ba0ab458ecc9218e7f54b658c16059411ccbd6b9927bc8336dd"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-desktop/02-questionnaire.png",
+      "sha256": "364063b8e900fa12b3c6a175b598e54d475aeaab779a05f04c866a4a7fe26129"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/questionnaire-saved-questi-433c0--receive-browser-validation-chromium-narrow/02-questionnaire.png",
+      "sha256": "97f7b2a09ba0f59ad47c0fef5dda9c0ff9f4aef795df2aa8f24bc5462cc98198"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-desktop/05-results-recommendations.png",
+      "sha256": "c5831e9b705ceb67eaf33eebe70046a773700c1bab6d633ba2b1b8298856fc6c"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/results-verified-themes-se-fb401-nked-recommendations-render-chromium-narrow/05-results-recommendations.png",
+      "sha256": "82314f99a141997963bb1f007034fc054d591f5f3fe03e1f8a16693b11a57c4e"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-desktop/login-smoke.png",
+      "sha256": "ba19008b0ca0ba3b41850ca89552935fa848620431ab46986ae629e1aea06dba"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/smoke-safe-login-smoke-use-79ff1-plication-in-a-real-browser-chromium-narrow/login-smoke.png",
+      "sha256": "012ec14af5a094a859fca44160c45d1e339d4cc3ce485651bad608569103896e"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-desktop/browser-startup.png",
+      "sha256": "2d69abb6a5423a1bf18b5396aa8304c44e578b1cf453e0a35242c99780ee6e61"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/startup-Chromium-starts-and-executes-a-real-page-interaction-chromium-narrow/browser-startup.png",
+      "sha256": "9d5934e32022293b741d3ec02df37c36ac3ca7c1bdb68dc4f65459efc2d9e483"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-mapping.png",
+      "sha256": "ff34f5907fa21adee4dd2692c4ee0135fc001d25d99a2fa0fc51293913ae3b16"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-desktop/03-csv-upload.png",
+      "sha256": "be800d7985d4d17fc5616afd571413af0a30393381bd464ecd449b5f15932d2e"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-mapping.png",
+      "sha256": "7b12e54363b31616d77df31a8389f94e3a513f0a38e986fd178dc891873fe698"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/upload-CSV-upload-and-mapp-aeb37-required-mapping-validation-chromium-narrow/03-csv-upload.png",
+      "sha256": "623bacdfa6da7925f781ac2940ec25cc07e7041d0fffc5c4e4a4430c75803d4b"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-desktop/06-escaped-source.png",
+      "sha256": "e45865b8d0e017795110bdf725652649ae3118a196c6eec8e6406c1c304cf0b8"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-HTML-like-origin-26403-xecuting-or-creating-markup-chromium-narrow/06-escaped-source.png",
+      "sha256": "3017a3648a7c3217e6ce8f6b9d579c4073da685d8dbb1eeb74b4682c9858c927"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.csv",
+      "sha256": "246e6017426671fc2beacc0874f491d617bd285e2ac7dbec4f6d57c92ca431b7"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-desktop/verified-export.json",
+      "sha256": "d6a8a0235cfd59dbef8175e81392f4afa7f3f961124888905fa7e681e45f994b"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.csv",
+      "sha256": "246e6017426671fc2beacc0874f491d617bd285e2ac7dbec4f6d57c92ca431b7"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-JSON-and-CSV-dow-bc58c-in-all-expected-source-data-chromium-narrow/verified-export.json",
+      "sha256": "d6a8a0235cfd59dbef8175e81392f4afa7f3f961124888905fa7e681e45f994b"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-desktop/06-verbatims.png",
+      "sha256": "22f8f2d84c46ee81de34d83fbdeae3f40045937c1eb35e6d3aeaed01e097acdd"
+    },
+    {
+      "path": "tmp/e2e-artifacts/prompt3-final-browser-v5/results/verbatims-verbatims-suppor-f98cd-board-responsive-navigation-chromium-narrow/06-verbatims.png",
+      "sha256": "4a9cf7759fba5954b522e40878532b13dd7845ac28ebea9f9efe230624991151"
+    }
+  ],
+  "traces": "off"
+}

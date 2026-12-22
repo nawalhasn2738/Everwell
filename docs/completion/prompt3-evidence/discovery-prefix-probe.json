@@ -1,0 +1,572 @@
+{
+  "rows": 14,
+  "units": 14,
+  "threshold": 0.78,
+  "variants": [
+    {
+      "prefix": "",
+      "clusters": [],
+      "nearest": [
+        {
+          "id": "D01",
+          "text": "The tailored recommendations have helped me find useful reports.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.6444680200920273
+            },
+            {
+              "id": "D02",
+              "score": 0.5796049155322602
+            },
+            {
+              "id": "D14",
+              "score": 0.5641105436673823
+            }
+          ]
+        },
+        {
+          "id": "D02",
+          "text": "Suggestions rarely match my interests, so I keep looking elsewhere.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.650020552865464
+            },
+            {
+              "id": "D01",
+              "score": 0.5796049155322602
+            },
+            {
+              "id": "D06",
+              "score": 0.5288223686888489
+            }
+          ]
+        },
+        {
+          "id": "D03",
+          "text": "I would like a way to tailor my dashboard.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.7314979255852531
+            },
+            {
+              "id": "D01",
+              "score": 0.5312241373894889
+            },
+            {
+              "id": "D06",
+              "score": 0.5027025582090597
+            }
+          ]
+        },
+        {
+          "id": "D04",
+          "text": "The tailored suggestions are useful, but the dashboard cannot remember my preferences.",
+          "neighbors": [
+            {
+              "id": "D03",
+              "score": 0.7314979255852531
+            },
+            {
+              "id": "D02",
+              "score": 0.650020552865464
+            },
+            {
+              "id": "D01",
+              "score": 0.6444680200920273
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "text": "The menu is clear and getting around feels effortless.",
+          "neighbors": [
+            {
+              "id": "D06",
+              "score": 0.5534562320088451
+            },
+            {
+              "id": "D08",
+              "score": 0.5417233437014236
+            },
+            {
+              "id": "D07",
+              "score": 0.45415822960105706
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "text": "I open several menus before I can locate the settings.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.6309397422437214
+            },
+            {
+              "id": "D05",
+              "score": 0.5534562320088451
+            },
+            {
+              "id": "D08",
+              "score": 0.5342149982294576
+            }
+          ]
+        },
+        {
+          "id": "D07",
+          "text": "An offline mode would fit my workflow.",
+          "neighbors": [
+            {
+              "id": "D03",
+              "score": 0.474397630203997
+            },
+            {
+              "id": "D05",
+              "score": 0.45415822960105706
+            },
+            {
+              "id": "D06",
+              "score": 0.44862042252276735
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "text": "Navigation is confusing, although the support staff are patient.",
+          "neighbors": [
+            {
+              "id": "D09",
+              "score": 0.663014407315449
+            },
+            {
+              "id": "D12",
+              "score": 0.6133077972508673
+            },
+            {
+              "id": "D11",
+              "score": 0.5501192300252052
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "text": "Support answered quickly and resolved my problem.",
+          "neighbors": [
+            {
+              "id": "D12",
+              "score": 0.7100082056946813
+            },
+            {
+              "id": "D08",
+              "score": 0.663014407315449
+            },
+            {
+              "id": "D10",
+              "score": 0.6344517769973829
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "text": "I am still waiting for an answer after several days.",
+          "neighbors": [
+            {
+              "id": "D09",
+              "score": 0.6344517769973829
+            },
+            {
+              "id": "D12",
+              "score": 0.6287953659703536
+            },
+            {
+              "id": "D08",
+              "score": 0.5112633463531526
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "text": "My ticket has been forwarded to the billing team.",
+          "neighbors": [
+            {
+              "id": "D09",
+              "score": 0.5582682067805137
+            },
+            {
+              "id": "D08",
+              "score": 0.5501192300252052
+            },
+            {
+              "id": "D14",
+              "score": 0.5331336530015434
+            }
+          ]
+        },
+        {
+          "id": "D12",
+          "text": "The price is reasonable, but support responses take far too long.",
+          "neighbors": [
+            {
+              "id": "D09",
+              "score": 0.7100082056946813
+            },
+            {
+              "id": "D10",
+              "score": 0.6287953659703536
+            },
+            {
+              "id": "D08",
+              "score": 0.6133077972508673
+            }
+          ]
+        },
+        {
+          "id": "D13",
+          "text": "The account was opened on Tuesday.",
+          "neighbors": [
+            {
+              "id": "D14",
+              "score": 0.5779346670874039
+            },
+            {
+              "id": "D09",
+              "score": 0.5317353618469391
+            },
+            {
+              "id": "D11",
+              "score": 0.5147286784900503
+            }
+          ]
+        },
+        {
+          "id": "D14",
+          "text": "My report was downloaded this morning.",
+          "neighbors": [
+            {
+              "id": "D13",
+              "score": 0.5779346670874039
+            },
+            {
+              "id": "D09",
+              "score": 0.5724141857588587
+            },
+            {
+              "id": "D01",
+              "score": 0.5641105436673823
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "prefix": "clustering: ",
+      "clusters": [
+        {
+          "id": "t1",
+          "respondents": [
+            "D05",
+            "D06",
+            "D08"
+          ],
+          "texts": [
+            "The menu is clear and getting around feels effortless.",
+            "I open several menus before I can locate the settings.",
+            "Navigation is confusing, although the support staff are patient."
+          ]
+        },
+        {
+          "id": "t2",
+          "respondents": [
+            "D09",
+            "D10",
+            "D12"
+          ],
+          "texts": [
+            "Support answered quickly and resolved my problem.",
+            "I am still waiting for an answer after several days.",
+            "The price is reasonable, but support responses take far too long."
+          ]
+        },
+        {
+          "id": "t3",
+          "respondents": [
+            "D01",
+            "D14"
+          ],
+          "texts": [
+            "The tailored recommendations have helped me find useful reports.",
+            "My report was downloaded this morning."
+          ]
+        },
+        {
+          "id": "t4",
+          "respondents": [
+            "D03",
+            "D04"
+          ],
+          "texts": [
+            "I would like a way to tailor my dashboard.",
+            "The tailored suggestions are useful, but the dashboard cannot remember my preferences."
+          ]
+        }
+      ],
+      "nearest": [
+        {
+          "id": "D01",
+          "text": "The tailored recommendations have helped me find useful reports.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.7996887155351808
+            },
+            {
+              "id": "D14",
+              "score": 0.7926797844186582
+            },
+            {
+              "id": "D02",
+              "score": 0.7508977521848745
+            }
+          ]
+        },
+        {
+          "id": "D02",
+          "text": "Suggestions rarely match my interests, so I keep looking elsewhere.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.8034197548576986
+            },
+            {
+              "id": "D01",
+              "score": 0.7508977521848745
+            },
+            {
+              "id": "D03",
+              "score": 0.6877148514164313
+            }
+          ]
+        },
+        {
+          "id": "D03",
+          "text": "I would like a way to tailor my dashboard.",
+          "neighbors": [
+            {
+              "id": "D04",
+              "score": 0.8627376466731194
+            },
+            {
+              "id": "D06",
+              "score": 0.7285153543490611
+            },
+            {
+              "id": "D08",
+              "score": 0.7142823441736278
+            }
+          ]
+        },
+        {
+          "id": "D04",
+          "text": "The tailored suggestions are useful, but the dashboard cannot remember my preferences.",
+          "neighbors": [
+            {
+              "id": "D03",
+              "score": 0.8627376466731194
+            },
+            {
+              "id": "D02",
+              "score": 0.8034197548576986
+            },
+            {
+              "id": "D01",
+              "score": 0.7996887155351808
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "text": "The menu is clear and getting around feels effortless.",
+          "neighbors": [
+            {
+              "id": "D06",
+              "score": 0.7998440769804892
+            },
+            {
+              "id": "D08",
+              "score": 0.7928767881092644
+            },
+            {
+              "id": "D04",
+              "score": 0.7121319269797625
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "text": "I open several menus before I can locate the settings.",
+          "neighbors": [
+            {
+              "id": "D05",
+              "score": 0.7998440769804892
+            },
+            {
+              "id": "D04",
+              "score": 0.7771310899703524
+            },
+            {
+              "id": "D08",
+              "score": 0.7651921232854805
+            }
+          ]
+        },
+        {
+          "id": "D07",
+          "text": "An offline mode would fit my workflow.",
+          "neighbors": [
+            {
+              "id": "D03",
+              "score": 0.7135056226990178
+            },
+            {
+              "id": "D06",
+              "score": 0.6968678346827942
+            },
+            {
+              "id": "D05",
+              "score": 0.6916264293484676
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "text": "Navigation is confusing, although the support staff are patient.",
+          "neighbors": [
+            {
+              "id": "D05",
+              "score": 0.7928767881092644
+            },
+            {
+              "id": "D09",
+              "score": 0.7801098968384188
+            },
+            {
+              "id": "D06",
+              "score": 0.7651921232854805
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "text": "Support answered quickly and resolved my problem.",
+          "neighbors": [
+            {
+              "id": "D12",
+              "score": 0.8282800851274932
+            },
+            {
+              "id": "D10",
+              "score": 0.7852888577270617
+            },
+            {
+              "id": "D08",
+              "score": 0.7801098968384188
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "text": "I am still waiting for an answer after several days.",
+          "neighbors": [
+            {
+              "id": "D09",
+              "score": 0.7852888577270617
+            },
+            {
+              "id": "D12",
+              "score": 0.7449871276995905
+            },
+            {
+              "id": "D13",
+              "score": 0.7143269049079559
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "text": "My ticket has been forwarded to the billing team.",
+          "neighbors": [
+            {
+              "id": "D14",
+              "score": 0.7267668941233484
+            },
+            {
+              "id": "D09",
+              "score": 0.7222879244217018
+            },
+            {
+              "id": "D13",
+              "score": 0.7180507787951801
+            }
+          ]
+        },
+        {
+          "id": "D12",
+          "text": "The price is reasonable, but support responses take far too long.",
+          "neighbors": [
+            {
+              "id": "D09",
+              "score": 0.8282800851274932
+            },
+            {
+              "id": "D10",
+              "score": 0.7449871276995905
+            },
+            {
+              "id": "D08",
+              "score": 0.7197911739593648
+            }
+          ]
+        },
+        {
+          "id": "D13",
+          "text": "The account was opened on Tuesday.",
+          "neighbors": [
+            {
+              "id": "D14",
+              "score": 0.7672938090052926
+            },
+            {
+              "id": "D11",
+              "score": 0.7180507787951801
+            },
+            {
+              "id": "D09",
+              "score": 0.7164241945832333
+            }
+          ]
+        },
+        {
+          "id": "D14",
+          "text": "My report was downloaded this morning.",
+          "neighbors": [
+            {
+              "id": "D01",
+              "score": 0.7926797844186582
+            },
+            {
+              "id": "D13",
+              "score": 0.7672938090052926
+            },
+            {
+              "id": "D09",
+              "score": 0.7378753497696768
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

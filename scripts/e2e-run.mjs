@@ -1,6 +1,13 @@
 import { spawn } from 'node:child_process';
 import { resolve } from 'node:path';
 import { sanitizeRun } from './lib/e2e-report-privacy.mjs';
+import { randomBytes } from 'node:crypto';
+
+if (process.env.E2E_LOCAL_QA === '1') {
+  // Process-local synthetic credentials; never inherit hosted test credentials.
+  process.env.E2E_LOCAL_TOKEN = randomBytes(32).toString('hex');
+  process.env.E2E_LOCAL_PASSWORD = randomBytes(32).toString('base64url');
+}
 
 process.env.E2E_RUN_ID ||= `${new Date().toISOString().replace(/[:.]/g, '-')}-${process.pid}`;
 if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,119}$/.test(process.env.E2E_RUN_ID)) throw Error('E2E_RUN_ID must be a unique filename-safe run name');

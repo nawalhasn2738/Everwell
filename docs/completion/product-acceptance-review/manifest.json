@@ -1,0 +1,19 @@
+{
+  "role": "new-development-review-packet-not-heldout-reserve",
+  "sourceSha256": "503058f54fa17579ca8455cbd3d5a57110c2344732537108c576e7a54fed1747",
+  "rows": 17,
+  "reviewStatus": "PENDING",
+  "reviewers": [],
+  "independentAdjudicationCompleted": false,
+  "expectedLabelsIncluded": false,
+  "modelPredictionsIncluded": false,
+  "acceptanceTargetsUnchanged": {
+    "overall": 0.85,
+    "category": 0.8
+  },
+  "limitations": [
+    "Assistant-selected English diagnostic wording, not representative production sampling.",
+    "Small groups cannot establish topic-level acceptance.",
+    "Existing frozen reserve fixtures and historical evidence unchanged."
+  ]
+}

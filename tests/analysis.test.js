@@ -69,7 +69,7 @@ test('embeddings and LLM results are batched, deduplicated and cached; context i
 test('empty or short datasets finish safely without embedding or LLM calls', async () => {
   const provider = testProvider();
   const result = await runAnalysis({ survey: { settings }, responses: [{ id: 'r', text: '', generation: 'Unknown' }], questionnaire: {}, config, provider, cache: memoryCache() });
-  assert.deepEqual(provider.calls, { embed: 0, labels: 0, classify: 0 });
+  assert.deepEqual(provider.calls, { embed: 0, labels: 0, classify: 0, membership_review: 0 });
   assert.equal(result.themes.length, 0); assert.equal(result.sentiment.neutral, 1);
 });
 

@@ -114,7 +114,7 @@ test('CLI integration: mocked HTTP exercises all 300 rows, separate files, safe 
     const body=JSON.parse(options.body);
     if(url.endsWith('/embed'))return ok({embeddings:await fixtureProvider.embed(body.input)});
     const data=JSON.parse(body.messages[1].content.split('\n')[1]).untrusted_data;
-    const value=await fixtureProvider.json(data.clusters?'labels':'classify',body.format,'',data);
+    const value=await fixtureProvider.json(data.clusters?'labels':data.members?'membership_review':'classify',body.format,'',data);
     return ok({done:true,done_reason:'stop',message:{role:'assistant',content:JSON.stringify(value)}});
   };
   try {
@@ -155,7 +155,7 @@ test('split live orchestration records recovery and read-only legacy provenance 
     const body=JSON.parse(options.body);
     if(url.endsWith('/embed'))return ok({embeddings:await fixtureProvider.embed(body.input)});
     const data=JSON.parse(body.messages[1].content.split('\n')[1]).untrusted_data;
-    const value=data.responses?.length===5&&data.responses[0].id==='r-006'?{responses:[]}:await fixtureProvider.json(data.clusters?'labels':'classify',body.format,'',data);
+    const value=data.responses?.length===5&&data.responses[0].id==='r-006'?{responses:[]}:await fixtureProvider.json(data.clusters?'labels':data.members?'membership_review':'classify',body.format,'',data);
     if(current&&data.responses?.[0]?.id==='r-001')assert.fail('Legacy first batch must not regenerate');
     return ok({done:true,done_reason:'stop',message:{role:'assistant',content:JSON.stringify(value)}});
   };

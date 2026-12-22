@@ -1,4 +1,44 @@
+# Current completion checkpoint ? deployment excluded, 22 December 2026
+
+The implemented direct private upload, worker lease/shutdown recovery, migration safety and source-checked topic-review changes are locally verified. Final tests: 486 passed, zero failed, one existing native skip; browser: 32 passed, two intentional skips. Current 32-row local AI diagnostic: 30/32 provisional polarity matches, 32/32 mixed flags, two polarity disagreements awaiting independent adjudication. The final topic review removes unsupported associations, but no independent semantic certification or current full cold workload-capacity claim is made. Hosted migrations, infrastructure and deployment were not executed.
+
+This is suitable for an explicitly approved implementation checkpoint, not a claim that every product acceptance blocker is closed. See `docs/completion/completion-review-20261222.md` and its exact inventory/evidence. Previous acceptance and blocker records below remain intact.
+
+---
+
 # Final MVP acceptance and checkpoint review
+
+## Final implementation closeout — Prompt 3, 22 December 2026
+
+**Status: BLOCKED.** See the [executed final product/Vercel closeout](final-product-closeout-20261222.md). The zero-theme root cause was missing Nomic clustering-task input, not ingestion loss: versioned task inputs/cache keys now yield meaningful supported themes without lowering cosine/support or publication requirements. Duplicate-membership and spurious candidate-attachment failures were reproduced, preserved and corrected with versioned request/prompt guards. Final live development output contains **four themes**, no hostile evidence and no forced factual/home-screen attachments; an under-supported theme is suppressed.
+
+Final local regression is **471 passed, zero failed, one legacy native-only skip (472 total)**. Build checks **151 JS modules, 20 EJS templates and policy/function types**. Final Playwright is **30 passed, zero failed, two existing skips**. Current v5 paired live regression retains the legitimate grounded recommendation and excludes nine repeated hostile rows across three forms. All dependency auditing reports zero advisories after patched build-tool overrides. Frozen fixtures, historical evidence and private configuration are preserved.
+
+Current provisional sentiment is **17/20 feedback/control rows**, or 21/24 including deterministic hostile/short controls; mixed flags match 23/24. Three polarity disagreements and one mixed disagreement remain visible. This is assistant-labelled development evidence, not independent acceptance. The twenty-four-row human packet remains unreviewed. Historical 300-row failures and the limited frozen reserve remain separate; no representative or broader semantic pass is claimed.
+
+Vercel entry, explicit source-pinned production configuration, pool lifecycle, persistent secure sessions, shared SQL throttling, private-storage requirements and UTF-8 streamed downloads are implemented. Official local Node 24 packaging and compiled unconfigured health/login 503 checks pass. No linked project or successful production workflow is claimed. The production endpoint pin is intentionally unset; credentials/storage/project/domain and an external worker/Ollama arrangement are not approved/configured. New limiter migration 008 has only local SQL evidence and requires separate hosted approval; prior 10/10 native checks cover the previous seven-migration baseline.
+
+Current cold/diverse-text 1,000-row performance remains unverified. The preserved 53m46.5s warm-cache benchmark predates the new policies; fresh browser/fixture exports are functional evidence only. No 10,000-row or production readiness is inferred. A required 10 MiB production transport is not accepted by the conservative 3 MiB multipart configuration without an explicit product decision or direct-private-upload implementation.
+
+No deployment, hosted database operation, credential rotation, staging, commit or push occurred. HEAD and read-only observed `origin/main` remain `9a79677727491e3c9aaad5f04c4c69e24270062f`; the fixes are uncommitted and that old SHA is not a deployment candidate. The [production contract](../PRODUCTION.md) and final closeout identify the exact remaining gates. Deployment approval is not requested while those critical gates remain unresolved.
+
+## Preserved Prompt 2 and earlier acceptance records
+
+## Current product validation — 22 December 2026
+
+**Disposition: BLOCKED.** The [executed product/AI/security report](product-acceptance-20261222.md) supersedes the historical closeout below for current results. Existing criteria, historical failures, frozen fixtures and prior evidence remain preserved.
+
+The final complete local test suite passed **461 tests, zero failures, one native-only skip (462 total)**. The complete local Chromium suite passed **30/32 configured cases, zero failures, two existing narrow duplicate-write skips**, with real disposable PGlite roles/sessions and software-provider fixtures. It verified all 1,000 source rows in actual JSON/CSV downloads. This is embedded/browser evidence, not a native PostgreSQL or live-model result. Build passed **143 JavaScript modules, 20 EJS templates and policy/function types**. Exact results and initial failures are recorded in the linked report.
+
+A genuine semantic defect was reproduced through the whole local Ollama pipeline: instruction-only sources entered themes and recommendation evidence despite passing exact-source and structural verification. A narrow, versioned source-policy correction now excludes recognized explicit model-output directives before discovery/classification and rejects reintroduction at publication. Final cache-assisted paired pipeline regression excluded **9/9 repeated hostile rows across three attack forms**, retained legitimate evidence and a recommendation, and preserved empty/insufficient-evidence suppression. This is a bounded pass; broader semantic resistance remains unestablished.
+
+New varied-language diagnostics scored **12/14 sentiment judgments**, **4/4 personalisation**, and **14/14 mixed flags** against provisional assistant labels. Two polarity disagreements and **zero discovered themes** are retained. No topic group is adequately sampled or independently adjudicated. These diagnostic inferences precede the narrow source-policy fix and are not relabelled as final-version inference. The [17-row independent review packet](product-acceptance-review/README.md) is prepared with blank judgments; human acceptance remains **PENDING/BLOCKED**. Historical 218/300 sentiment and 15/97 personalisation failures and the limited frozen 30/30 reserve result remain separate.
+
+The separately approved prior [native execution](qa-rotation-execution-evidence.json) retains **10/10 actual PostgreSQL 18.7/pgvector checks**, including RLS, restricted authentication, transaction/concurrency, retries/leases/fencing and session/CSRF boundaries. This phase made **no hosted connection/write or credential change** and did not run the legacy migrating/provisioning/deleting native setup. Current browser SQL is explicitly embedded.
+
+The preserved 1,000-row real-inference benchmark remains **3,226.542 seconds**, warm cache and forty unique repeated texts, with its original harness failure and later authenticated export recovery disclosed. It was not expensively rerun; fresh browser exports are software-only evidence. No cold/diverse-text pass, representative semantic pass, 10,000-row readiness or deployment acceptance is claimed. No staging, commit, push or deployment occurred.
+
+## Preserved closeout — 21 December 2026 (historical)
 
 21 December 2026, Asia/Karachi. Branch `main`. This is the current acceptance record; dated earlier reports remain historical evidence.
 

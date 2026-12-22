@@ -65,9 +65,14 @@ test('provenance survives JSON and CSV exports while historical runs remain expl
   const historical = exportBundle(bundle()); assert.equal(historical.provenance.status, 'not-captured');
   const source = bundle(); source.result.provenance = { version: 'analysis-provenance-v1', configurationSha256: 'a'.repeat(64), evaluation: { status: 'not-certified' } };
   source.analysis.params.classificationReuseVersion = 'exact-source-candidates-v1';
+  source.analysis.params.embeddingTaskVersion = 'nomic-clustering-v1';
+  source.analysis.params.sourcePolicyVersion = 'explicit-instruction-only-v1';
   const exported = exportBundle(source);
   assert.deepEqual(exported.provenance, source.result.provenance);
   assert.equal(exported.analysis.parameters.classificationReuseVersion, 'exact-source-candidates-v1');
+  assert.equal(exported.analysis.parameters.embeddingTaskVersion, 'nomic-clustering-v1');
+  assert.equal(exported.analysis.parameters.sourcePolicyVersion, 'explicit-instruction-only-v1');
+  assert.equal(historical.analysis.parameters.embeddingTaskVersion, undefined);
   const rows = parse(exportCsv(exported), { columns: true });
   assert.deepEqual(JSON.parse(rows.find(r => r.record_type === 'method').references).provenance, source.result.provenance);
 });

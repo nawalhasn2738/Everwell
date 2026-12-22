@@ -21,7 +21,7 @@ export function filterVerbatims(bundle, query) {
     filters: { theme, segment, sentiment, response }, generations };
 }
 
-const parameterKeys = ['provider','apiBackend','gatewayBaseUrl','providerProtocolVersion','ollamaOptions','labelPromptVersion','labelPolicyVersion','labelMaxAttempts','classificationPolicyVersion','classificationConfigVersion','classificationSchemaVersion','classificationReuseVersion','provenanceVersion','classificationMaxAttempts','algorithm','dimensions','similarityThreshold','minClusterRespondents','maxThemes','maxUnitsPerResponse','maxUnitChars','maxResponseChars','embeddingBatchSize','classificationBatchSize','maxDiscoveryClusters','sampleUnitsPerCluster','requestTimeoutMs','verificationVersion','securityVersion'];
+const parameterKeys = ['provider','apiBackend','gatewayBaseUrl','providerProtocolVersion','embeddingTaskVersion','sourcePolicyVersion','ollamaOptions','labelPromptVersion','labelPolicyVersion','labelMaxAttempts','classificationPolicyVersion','classificationConfigVersion','classificationSchemaVersion','classificationReuseVersion','membershipReviewVersion','provenanceVersion','classificationMaxAttempts','algorithm','dimensions','similarityThreshold','minClusterRespondents','maxThemes','maxUnitsPerResponse','maxUnitChars','maxResponseChars','embeddingBatchSize','classificationBatchSize','maxDiscoveryClusters','sampleUnitsPerCluster','requestTimeoutMs','verificationVersion','securityVersion'];
 export function exportBundle(bundle) {
   const { analysis, result, recommendation } = bundle;
   return {

@@ -1,0 +1,13 @@
+{
+  "role": "coverage-oriented-development-not-population-reserve",
+  "rows": 32,
+  "uniqueTexts": 31,
+  "sourceSha256": "dc5ce727c9f128456a7edfe8b8b0995cc7715760e0db5f5d1a18db4a6049907a",
+  "labelsSha256": "da1da44147f87593a3d278ed15d5a50b9c302ac955f7f4eab6f2ef961cbc5b80",
+  "createdBeforeInference": true,
+  "independentHumanReview": "PENDING",
+  "targets": {
+    "overall": 0.85,
+    "category": 0.8
+  }
+}

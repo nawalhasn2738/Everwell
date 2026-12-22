@@ -1,0 +1,95 @@
+{
+  "assessmentDate": "2026-12-22",
+  "timezone": "Asia/Karachi",
+  "branch": "main",
+  "head": "9a79677727491e3c9aaad5f04c4c69e24270062f",
+  "disposition": "BLOCKED: representative AI quality, independent review and cold/diverse performance remain unverified",
+  "tests": {
+    "final": {
+      "command": "npm test",
+      "total": 462,
+      "passed": 461,
+      "failed": 0,
+      "cancelled": 0,
+      "skipped": 1,
+      "durationMs": 86580.6585,
+      "log": "tmp/product-full-local-20261222-final2.log"
+    },
+    "initialDuringInference": {
+      "total": 459,
+      "passed": 457,
+      "failed": 0,
+      "cancelled": 1,
+      "skipped": 1,
+      "reason": "Existing 90-second DPAPI timeout; test and timeout not weakened",
+      "log": "tmp/product-full-local-20261222-a.log"
+    },
+    "firstIdleRerun": {
+      "total": 462,
+      "passed": 460,
+      "failed": 1,
+      "skipped": 1,
+      "reason": "Isolated candidate copy omitted newly added source-policy module; dependency added and unchanged assertions rerun",
+      "log": "tmp/product-full-local-20261222-final.log"
+    },
+    "focusedAnalysis": {
+      "passed": 27,
+      "failed": 0,
+      "log": "tmp/product-analysis-focused-final.log"
+    },
+    "localBridge": {
+      "passed": 2,
+      "failed": 0,
+      "log": "tmp/product-local-browser-helper-tests.log"
+    },
+    "publishedEvaluation": {
+      "passed": 1,
+      "failed": 0,
+      "log": "tmp/product-published-evaluation-fixed.log"
+    }
+  },
+  "build": {
+    "javascriptModules": 143,
+    "ejsTemplates": 20,
+    "policyFunctionTypes": "passed",
+    "mjsSyntax": "passed",
+    "log": "tmp/product-build-20261222-final.log"
+  },
+  "browser": {
+    "configured": 32,
+    "passed": 30,
+    "failed": 0,
+    "skipped": 2,
+    "flaky": 0,
+    "evidence": "browser-local.json"
+  },
+  "preservation": {
+    "protectedBaselineFiles": 38,
+    "unchangedHistoricalFilesExceptCurrentAcceptance": 37,
+    "unexpectedProtectedChanges": [],
+    "historicalAcceptanceBodyPreserved": true,
+    "frozenFixtureDiff": false,
+    "packageLockDiff": false,
+    "stagedFiles": 0
+  },
+  "safety": {
+    "filesScanned": 412,
+    "actualSecretFindings": 0,
+    "historicalRoleLiteralFindings": 0,
+    "reviewedTemplateUrlOccurrences": 6,
+    "result": "PASS: final file bytes scanned locally against actual private secrets and historical role literals; no values printed",
+    "hostedConnections": 0,
+    "hostedWrites": 0,
+    "credentialChanges": 0,
+    "externalInference": 0,
+    "stagedCommittedPushedDeployed": false,
+    "privateConfigurationProposed": false
+  },
+  "logs": {
+    "tmp/product-full-local-20261222-a.log": "48b12684caf172d87bb76d14344cad9587db167dd4a1b90de6c233379fbbc9af",
+    "tmp/product-full-local-20261222-final.log": "43c4130b1397082cc76668eadf7887cd962a771ffecba57ed7b0b6620be50e58",
+    "tmp/product-full-local-20261222-final2.log": "d56a02b143365fc68463e63903a211f9c21f441c904faf7f604b482b7866c595",
+    "tmp/product-build-20261222-final.log": "3bddcb2d4265736e85f94bb9ebd799564d154aa0b9a2a08b0f17962c56d83219",
+    "tmp/product-local-playwright-20261222-final.log": "4d7bf20518c74ae2a172ad61b7ca2f05aeb541216acb436d6cce28a25b67d534"
+  }
+}

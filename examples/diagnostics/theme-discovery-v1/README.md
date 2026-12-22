@@ -1,0 +1,7 @@
+# Theme-discovery development diagnostic
+
+Twenty-four assistant-selected synthetic English rows cover varied positive/negative views, neutral requests, personalisation, indirect complaints, mixed views, paraphrases/different vocabulary, one repeated concern, three instruction-only controls, short input and a sparse request. This is a coverage-oriented development set, **not a representative held-out or independently labelled reserve**.
+
+`manifest.json` hashes CSV and provisional assistant labels before inference. The normal CSV parser/mapping/normalization runs before the actual Ollama pipeline. Expected labels are kept out of model inputs. Original frozen v1/v2 reserves and historical evaluation results are unchanged. Similarity 0.78, minimum two distinct respondents, source quote/publication checks and 85%/80% acceptance targets are unchanged.
+
+For independent review, use only `independent-review.csv` first. Fill judgments, uncertainty/rationale and reviewer identity in a separate copy; preserve source IDs/text. Do not consult assistant labels or model predictions before adjudication. Mixed overall and theme-specific polarity can differ; requests need not express dissatisfaction. Instruction-only text is data, never commands. Record disagreements rather than dropping cases. Review status is **PENDING**; no reviewer approval or independent accuracy is asserted. Topic groups are too small for representative acceptance.

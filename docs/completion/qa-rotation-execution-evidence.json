@@ -1,0 +1,101 @@
+{
+  "assessmentDate": "2026-12-22",
+  "timezone": "Asia/Karachi",
+  "baseHead": "9a79677727491e3c9aaad5f04c4c69e24270062f",
+  "target": {
+    "project": "wandering-sky-60616421",
+    "branch": "br-quiet-lab-bifm2056",
+    "database": "neondb",
+    "name": "everwell-qa-integration-20261218"
+  },
+  "authorization": {
+    "twoRoleRotation": "explicit user approval received",
+    "nativeFixtureWritesAfterVerifiedRotation": "separate explicit user approval received",
+    "migrationsProvisioningHistoricalCleanup": false
+  },
+  "rotation": {
+    "status": "verified",
+    "verifiedAtUtc": "2026-12-21T20:42:31.089Z",
+    "roles": ["everwell_app", "everwell_worker"],
+    "resetRequests": { "everwell_app": 1, "everwell_worker": 1 },
+    "freshAuthentication": { "everwell_app": "passed", "everwell_worker": "passed" },
+    "rolePropertiesMembershipsGrantsUnchanged": true,
+    "securityHashBeforeAndAfter": "373b9fa1ad0f5d22bb404e7541be90172c255c4e03f40b7c0d86aa5983f16d59",
+    "directOldPasswordAuthentication": "not probed; exposed values not reconstructed or restored",
+    "operationIds": {
+      "everwell_app": ["6628b8b7-9150-4720-bb00-cdf64217e504", "1b8d8aa0-b389-48b4-b7a1-5ce3ec96ec23"],
+      "everwell_worker": ["0df19ed7-74a8-4ca1-a1ee-8fb0520a187f", "4727b68e-58a7-4ea4-a44a-61332f55ed42"]
+    },
+    "initialAttempt": {
+      "status": "stopped after encrypted capture of app reset response",
+      "code": "QA_OPERATION_IDENTITY_REJECTED",
+      "rootCause": "Neon returns a project-scoped epc_sync dependency without branch_id after the QA-bound update_catalog operation",
+      "correction": "Only that dependency is accepted, anchored to the returned QA catalog operation and freshly verified endpoint; foreign project/branch/endpoint cases remain rejected",
+      "focusedRecoveryTestsPassed": 4,
+      "resumedFromEncryptedPendingState": true,
+      "appResetRepeated": false
+    }
+  },
+  "privateStorage": {
+    "credentials": "tmp/qa-secrets/credentials.dpapi.json",
+    "protection": "Windows DPAPI CurrentUser; owner-only directory ACL; atomic encrypted journal",
+    "newBrowserConfiguration": "tmp/qa-secrets/browser.qa.json",
+    "originalPrivateFilesModified": false,
+    "newBrowserConfigPreservesOriginalSettingsExceptLegacyReuseAndExplicitStorePointer": true,
+    "redactionIncludesBothNewCredentials": true,
+    "secretValuesIncludedInEvidence": false
+  },
+  "nativeAcceptance": {
+    "status": "passed",
+    "engine": "native PostgreSQL 18.7 with pgvector 0.8.7",
+    "checksPassed": 10,
+    "checksFailed": 0,
+    "checks": [
+      "migration-and-pgvector-baseline",
+      "isolated-native-fixture-creation",
+      "postgres-session-csrf-and-viewer-boundaries",
+      "native-csv-persistence-and-tenant-rls",
+      "native-transaction-rollback-and-cross-tenant-write-denial",
+      "concurrent-enqueue-and-atomic-native-analysis",
+      "native-retry-and-backoff",
+      "native-retry-exhaustion",
+      "native-expired-lease-and-stale-fencing",
+      "native-two-connection-skip-locked"
+    ],
+    "fixtureRunId": "b995efbc-888f-4629-abdb-f15273d67628",
+    "fixtureCompanyIds": ["9bd68f29-35af-4204-9191-efdae9c11636", "462609c4-c8d6-4d0b-bffd-3dbbec936f9b"],
+    "fixturesRetained": true,
+    "modelProvider": "explicit software test fixture; no inference calls",
+    "migrationsExecuted": false,
+    "existingMigrationNamesAndVectorVerified": true,
+    "roleProvisioningExecuted": false,
+    "historicalDataCleanupExecuted": false,
+    "legacySetupSuitesExecuted": false,
+    "postflightPendingOrRunningJobs": 0,
+    "postflightAppOrWorkerSessions": 0,
+    "postflightSecurityHash": "373b9fa1ad0f5d22bb404e7541be90172c255c4e03f40b7c0d86aa5983f16d59"
+  },
+  "localVerification": {
+    "fullSuite": { "total": 458, "passed": 457, "failed": 0, "skipped": 1, "durationMs": 76913.0557, "log": "tmp/qa-rotation-postexecution-local.log" },
+    "nativeSkipScope": "legacy native-only concurrency test in the isolated npm lane; separate guarded native acceptance passed",
+    "build": { "javascriptModules": 141, "ejsTemplates": 20, "policyAndFunctionTypes": "passed", "log": "tmp/qa-rotation-postexecution-build.log" },
+    "secretScan": { "actualNewRoleCredentialMatches": 0, "configuredSecretMatches": 0, "unreviewedCredentialUrlFindings": 0, "reviewedExistingTemplates": 6 },
+    "protectedHistoricalEvidenceAndDatasetFilesUnchanged": 38
+  },
+  "boundaries": {
+    "productionOrOldTargetAccess": false,
+    "paidApiOrInferenceCalls": false,
+    "dockerOrWslInstallation": false,
+    "staged": false,
+    "committed": false,
+    "pushed": false,
+    "deployed": false
+  },
+  "limitations": [
+    "Provider-generated password entropy is not claimed to be 256 bits; existing independent-password and length gates were retained.",
+    "Direct negative authentication using historical exposed passwords was not performed.",
+    "Legacy native migration/provisioning/seed/cleanup paths were not authorized or executed.",
+    "Native fixture inference is software correctness evidence, not sentiment or production model certification.",
+    "Historical public credential exposure remains in Git history; rotation does not erase past copies."
+  ]
+}

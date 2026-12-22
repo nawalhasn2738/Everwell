@@ -1,6 +1,7 @@
 import { batches, hash, analysisError } from './util.js';
 import { classificationSchema, validateClassifications } from './schemas.js';
-import { classifyWithSplits, classificationInstructions, mixedScopeInstructions } from './classification.js';
+import { classifyWithSplits, classificationInstructions, mixedScopeInstructions, uniqueThemeInstructions, candidateRelevanceInstructions, sentimentPolicyInstructions } from './classification.js';
+import { instructionOnly } from './source-policy.js';
 
 // Shared verbatim classification stage for both discovery approaches.
 export async function classifyResponseInputs({inputs,responses,labels,questionnaire,config,provider,cache,safety,model,checkpoint=async()=>{},classificationAttempt=async()=>{},classificationSplit=async()=>{},classificationReplay=async()=>null}) {
@@ -17,7 +18,7 @@ export async function classifyResponseInputs({inputs,responses,labels,questionna
     if (!reuse || progress !== lastProgress || Date.now() - checkpointAt >= 30000) {
       await checkpoint('sentiment', progress); lastProgress = progress; checkpointAt = Date.now();
     }
-    const substantive = batch.filter(r => (r.text.match(/\p{L}+/gu) || []).length >= 3 && r.text.trim().length >= 12);
+    const substantive = batch.filter(r => !instructionOnly(r.text, config) && (r.text.match(/\p{L}+/gu) || []).length >= 3 && r.text.trim().length >= 12);
     const short = batch.filter(r => !substantive.includes(r));
     classifications.push(...short.map(r => ({ id: r.id, relevant: false, sentiment: 'neutral', mixed: false, themes: [] })));
     const pending = [], aliases = [];
@@ -32,7 +33,7 @@ export async function classifyResponseInputs({inputs,responses,labels,questionna
       const classificationInputs = pending.map(r => ({ ...r, source: sourceById.get(r.id) }));
       const result = ['everwell-analysis-v3-classification','everwell-analysis-v4-label-merge'].includes(config.promptVersion)
         ? await (async () => {
-          const instructions = config.classificationConfigVersion === 'classification-config-v3-mixed-scope' ? mixedScopeInstructions : classificationInstructions;
+          const instructions = config.classificationConfigVersion === 'classification-config-v6-sentiment-policy' ? sentimentPolicyInstructions : config.classificationConfigVersion === 'classification-config-v5-candidate-relevance' ? candidateRelevanceInstructions : config.classificationConfigVersion === 'classification-config-v4-theme-uniqueness' ? uniqueThemeInstructions : config.classificationConfigVersion === 'classification-config-v3-mixed-scope' ? mixedScopeInstructions : classificationInstructions;
           const args={ config, provider, cache, instructions: `${safety} ${instructions}`, data: classificationData, inputs: classificationInputs, onAttempt: classificationAttempt, onSplit: classificationSplit };
           const generated = await classificationReplay(args) || await classifyWithSplits(args);
           if (generated.cacheHit) llmHits++;

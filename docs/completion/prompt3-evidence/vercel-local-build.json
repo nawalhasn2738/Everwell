@@ -1,0 +1,32 @@
+{
+  "builder": "@vercel/node 43.0.0",
+  "runtime": "nodejs24.x",
+  "handler": "api\\index.js",
+  "functionFiles": 1112,
+  "requiredAssets": [
+    "src/views/login.ejs",
+    "src/views/results.ejs",
+    "config/playbook.v1.json",
+    "config/deployment-targets.json",
+    "public/app.css"
+  ],
+  "missing": [],
+  "privateFiles": [],
+  "compiledEntryRouteChecks": {
+    "healthWithoutConfiguration": 503,
+    "loginWithoutConfiguration": 503,
+    "passed": true
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index.js"
+    }
+  ],
+  "maxDuration": 60,
+  "stage": "D:\\Documents\\Projects\\Everwell\\tmp\\vercel-build\\5512e6ee-59b8-4ccf-9e1e-3f7d033e0469\\app",
+  "deployed": false,
+  "linked": false,
+  "hostedOperations": 0,
+  "boundary": "Official Node function build and fail-closed compiled routes only; configured production workflow/deployment remain gated."
+}

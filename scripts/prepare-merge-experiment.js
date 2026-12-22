@@ -1,3 +1,4 @@
+import { embeddingCacheKey } from '../src/analysis/embedding-task.js';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {sourceDataset,artifactPrefix} from './lib/live-local-evaluation.js';
 import {buildUnits} from '../src/analysis/units.js';
@@ -10,7 +11,7 @@ const l=await j('evaluation/live-local-ollama-qwen2.5_7b-instruct-nomic-embed-te
 if(s.scoring!=='scored'||a.reviewed!==true||a.analysisHash!==hash(o.result)||m.analysisHash!==a.analysisHash||d.sourceHash!==o.sourceHash)throw Error('Exact confirmed and scored baseline is required');
 const current=await j(`tmp/${artifactPrefix(o.config)}-${hash({config:o.config,sourceHash:o.sourceHash})}-cache.json`),legacy=s.legacyCache?await j(s.legacyCache.file):{embeddings:{},llm:{}};
 const embeddings={...legacy.embeddings,...current.embeddings};
-const units=buildUnits(d.responses,o.config).units.map(u=>({...u,vector:normalize(embeddings[hash({provider:o.config.provider,model:o.config.embeddingModel,dimensions:o.config.dimensions,digest:hash(u.text)})],o.config.dimensions)}));
+const units=buildUnits(d.responses,o.config).units.map(u=>({...u,vector:normalize(embeddings[embeddingCacheKey(o.config, hash(u.text))],o.config.dimensions)}));
 const clusters=(await discoverClusters(units,o.config)).clusters;
 const labelled=Object.values({...legacy.llm,...current.llm}).filter(v=>Array.isArray(v?.themes)).find(v=>{try{validateLabels(v,clusters,{promptVersion:o.config.labelPromptVersion});return true;}catch{return false;}});
 if(!labelled)throw Error('Verified baseline labels missing');

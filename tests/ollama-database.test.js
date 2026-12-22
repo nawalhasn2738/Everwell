@@ -56,7 +56,7 @@ test('Ollama HTTP adapter works through the actual persisted worker pipeline', a
     requests++; const body = JSON.parse(options.body);
     if (url.endsWith('/embed')) return { ok: true, json: async () => ({ embeddings: await fixture.embed(body.input) }) };
     const data = JSON.parse(body.messages[1].content.split('\n')[1]).untrusted_data;
-    const value = await fixture.json(data.clusters ? 'labels' : 'classify', body.format, '', data);
+    const value = await fixture.json(data.clusters ? 'labels' : data.members ? 'membership_review' : 'classify', body.format, '', data);
     return { ok: true, json: async () => ({ done: true, done_reason: 'stop', message: { role: 'assistant', content: JSON.stringify(value) } }) };
   };
   try {
@@ -100,7 +100,7 @@ test('Ollama HTTP adapter works through the actual persisted worker pipeline', a
       await role('everwell_app');
     });
     await t.test('missing local model fails clearly without partial normalized results or paid fallback', async () => {
-      const failed = await analyses.enqueue(user, surveyId, { ...config, embeddingModel: 'missing-local-model' });
+      const failed = await analyses.enqueue(user, surveyId, { ...config, embeddingModel: 'missing-local-model', embeddingTaskVersion: undefined });
       await role('everwell_worker');
       await processNextJob(pool, { providerFactory: saved => createAnalysisProvider(saved, { fetchImpl: async () => ({ ok: false, status: 404 }) }) });
       await role('everwell_app');
@@ -109,7 +109,7 @@ test('Ollama HTTP adapter works through the actual persisted worker pipeline', a
       assert.equal((await withTenant(pool, company, client => client.query('SELECT * FROM themes WHERE analysis_id=$1', [failed]))).rowCount, 0);
     });
     await t.test('transient local-server failure retries through the existing queue and recovers atomically', async () => {
-      const recovering = await analyses.enqueue(user, surveyId, { ...config, embeddingModel: 'uncached-local-model' });
+      const recovering = await analyses.enqueue(user, surveyId, { ...config, embeddingModel: 'uncached-local-model', embeddingTaskVersion: undefined });
       await role('everwell_worker');
       await processNextJob(pool, { providerFactory: saved => createAnalysisProvider(saved, { fetchImpl: async () => { throw Error('ECONNREFUSED with private details'); } }) });
       await role('everwell_app');

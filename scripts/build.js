@@ -11,7 +11,7 @@ async function files(directory) {
   }
   return output;
 }
-const sourceFiles = (await Promise.all(['src', 'public', 'scripts'].map(files))).flat();
+const sourceFiles = (await Promise.all(['src', 'public', 'scripts', 'api'].map(files))).flat();
 let javascript = 0, templates = 0;
 for (const file of sourceFiles.sort()) {
   if (file.endsWith('.js')) {

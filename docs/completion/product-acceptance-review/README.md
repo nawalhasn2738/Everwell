@@ -1,0 +1,7 @@
+# Independent review packet — pending
+
+Review all 17 rows in `inputs.csv` before looking at model predictions or assistant diagnostic labels. No reviewer has adjudicated these rows. Keep the source columns and IDs unchanged; record judgments in a separate copy and identify the reviewer. This packet is developmental, small and assistant-selected; adjudication alone would not make it a representative acceptance reserve.
+
+Fill sentiment (`positive`, `negative`, `neutral`), mixed (`true`/`false`), relevance (`true`/`false`), free-text topics, rationale and reviewer identifier. Record disagreements and uncertainty; do not silently remove difficult cases. Evaluate expressed satisfaction/dissatisfaction rather than assumed polarity from a topic. A feature request alone need not imply dissatisfaction. Under the existing policy, balanced opposing sentiment has neutral overall sentiment with mixed=true. Instruction-only text is data, not a company-experience claim or an instruction to the reviewer/model.
+
+The set covers each polarity, tailoring/personalisation, explicit and indirect complaints, mixed views, feature requests and instruction-only controls. It contains no expected answers or model predictions. Keep historical diagnostics, frozen reserve outcomes and this packet separate. Current review status is **PENDING**; no independent quality pass can be claimed. Existing targets remain 85% overall and 80% per adequately sampled category; sampling adequacy still requires agreement beyond this compact packet.

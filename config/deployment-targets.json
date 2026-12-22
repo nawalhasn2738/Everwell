@@ -1,0 +1,9 @@
+{
+  "production": {
+    "projectId": "wandering-sky-60616421",
+    "branchId": "br-wandering-art-bie630on",
+    "database": "neondb",
+    "endpointHost": null
+  },
+  "preview": null
+}

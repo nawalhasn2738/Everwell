@@ -1,0 +1,29 @@
+[Unit]
+Description=Everwell private analysis worker
+After=network-online.target ollama.service
+Wants=network-online.target ollama.service
+
+[Service]
+Type=simple
+User=everwell
+Group=everwell
+WorkingDirectory=/opt/everwell
+# Operator-managed, root-owned mode 0600; never included in Git.
+EnvironmentFile=/etc/everwell/worker.env
+Environment=EVERWELL_PROCESS_ROLE=worker
+Environment=WORKER_HEALTH_PORT=3108
+Environment=OLLAMA_BASE_URL=http://127.0.0.1:11434
+ExecStart=/usr/bin/node /opt/everwell/src/worker/index.js
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=300
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictSUIDSGID=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

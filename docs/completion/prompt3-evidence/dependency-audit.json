@@ -1,0 +1,26 @@
+{
+  "scope": "npm audit, all dependencies including build tools",
+  "vulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "initialDevFindings": {
+    "moderate": 2,
+    "high": 5,
+    "critical": 0
+  },
+  "initialRuntimeFindings": 0,
+  "remediation": "Explicit patched overrides for newly introduced build-only dependencies; no original locked dependency version changed",
+  "overrides": {
+    "@vercel/node": {
+      "path-to-regexp": "6.3.0",
+      "undici": "6.29.2"
+    },
+    "ajv": "$ajv",
+    "tar": "8.1.12"
+  }
+}

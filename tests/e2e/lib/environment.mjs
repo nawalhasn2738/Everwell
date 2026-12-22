@@ -7,10 +7,12 @@ import { hash } from '../../../src/analysis/util.js';
 import { existingQaEnvironment } from '../../../scripts/lib/existing-qa.js';
 import { withTenant } from '../../../src/db.js';
 import { createAnalysisRepository } from '../../../src/repositories/analyses.js';
+import { localBrowserEnvironment } from './local-database.mjs';
 
 let cached;
 export async function qaEnvironment() {
   if (cached) return cached;
+  if (process.env.E2E_LOCAL_QA === '1') { cached = await localBrowserEnvironment(); return cached; }
   try {
     const file = resolve(process.env.E2E_QA_CONFIG || 'tmp/e2e/qa.local.json');
     const settings = JSON.parse((await readFile(file, 'utf8')).replace(/^\uFEFF/, ''));
@@ -20,7 +22,8 @@ export async function qaEnvironment() {
     assert.equal(settings.target.branch, 'br-quiet-lab-bifm2056');
     assert.equal(settings.target.database, 'neondb');
     assert.notEqual(settings.reuseExistingTestCredentials, true, 'Test-source credential reuse was removed; supply private QA credentials and disable the obsolete option.');
-    const env = await existingQaEnvironment(process.env);
+    if (settings.credentialFile && process.env.OLLAMA_QA_CREDENTIAL_FILE && settings.credentialFile !== process.env.OLLAMA_QA_CREDENTIAL_FILE) throw Error('Conflicting explicit QA credential files');
+    const env = await existingQaEnvironment({ ...process.env, ...(settings.credentialFile ? { OLLAMA_QA_CREDENTIAL_FILE: settings.credentialFile } : {}) });
     assert.equal(env.LLM_PROVIDER, 'ollama'); assert.equal(env.OLLAMA_BASE_URL, 'http://localhost:11434');
     const qa = new URL(env[settings.databaseEnv || 'TEST_DATABASE_URL']);
     const production = new URL(env.DATABASE_URL_UNPOOLED);
@@ -47,6 +50,10 @@ export async function qaEnvironment() {
 
 export async function assertQueueExclusive(ownedJobId = null) {
   const qa = await qaEnvironment();
+  if (qa.mode === 'local-pglite') {
+    const rows = (await qa.inspectionPool.query("SELECT id,status FROM jobs WHERE status IN ('pending','running')")).rows;
+    assert.ok(rows.every(row => row.id === ownedJobId), 'Unrelated local fixture job present'); return rows.length;
+  }
   const client = new pg.Client({ connectionString: qa.qa.href, connectionTimeoutMillis: 10000 });
   try {
     await client.connect();
@@ -58,6 +65,7 @@ export async function assertQueueExclusive(ownedJobId = null) {
 
 export async function preflight() {
   const qa = await qaEnvironment(), roles = [];
+  if (qa.mode === 'local-pglite') return qa.identity;
   for (const [pool, expected] of [[qa.appPool, 'everwell_app'], [qa.workerPool, 'everwell_worker']]) {
     const role = (await pool.query('SELECT current_user,current_database() AS database,rolsuper,rolbypassrls FROM pg_roles WHERE rolname=current_user')).rows[0];
     assert.equal(role.current_user, expected); assert.equal(role.database, qa.settings.target.database);

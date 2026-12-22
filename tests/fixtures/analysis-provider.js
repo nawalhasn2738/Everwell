@@ -1,7 +1,7 @@
 // Deliberately simple, semantic fixtures for software tests only. Never used by
 // the app, worker or live evaluator and never reported as OpenAI quality.
 export function testProvider(dimensions = 1536) {
-  const calls = { embed: 0, labels: 0, classify: 0 };
+  const calls = { embed: 0, labels: 0, classify: 0, membership_review: 0 };
   return {
     calls,
     async embed(texts) {
@@ -14,6 +14,7 @@ export function testProvider(dimensions = 1536) {
     },
     async json(purpose, schema, instructions, data) {
       calls[purpose]++;
+      if (purpose === 'membership_review') return { members: data.members.map(m => ({ id:m.id, reason:'Software fixture decision; not live semantic validation.', on_topic:true })) };
       if (purpose === 'labels') return { themes: data.clusters.map(c => ({ id: c.id, label: /support|staff/i.test(c.samples[0]) ? 'Support quality' : /price|expensive/i.test(c.samples[0]) ? 'Pricing' : 'Interface usability', description: 'A source-backed test topic.', keep: true })) };
       return { responses: data.responses.map(r => {
         const positive = /helpful|great/i.test(r.text), negative = /clutter|slow|expensive/i.test(r.text);

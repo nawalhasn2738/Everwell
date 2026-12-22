@@ -1,3 +1,4 @@
+import { embeddingCacheKey } from '../../src/analysis/embedding-task.js';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { performance } from 'node:perf_hooks';
 import { sourceDataset, artifactPrefix, scoreOutput, trackedFetch, localMetadata, hardware } from './live-local-evaluation.js';
@@ -93,7 +94,7 @@ export async function loadExperimentContext() {
   const current = await json(`tmp/${artifactPrefix(output.config)}-${hash({ config: output.config, sourceHash: output.sourceHash })}-cache.json`);
   const legacy = status.legacyCache ? await json(status.legacyCache.file) : { embeddings: {}, llm: {} };
   const embeddings = { ...legacy.embeddings, ...current.embeddings };
-  const units = buildUnits(dataset.responses, output.config).units.map(u => ({ ...u, vector: normalize(embeddings[hash({ provider: output.config.provider, model: output.config.embeddingModel, dimensions: output.config.dimensions, digest: hash(u.text) })], output.config.dimensions) }));
+  const units = buildUnits(dataset.responses, output.config).units.map(u => ({ ...u, vector: normalize(embeddings[embeddingCacheKey(output.config, hash(u.text))], output.config.dimensions) }));
   const clusters = (await discoverClusters(units, output.config)).clusters;
   const labelled = Object.values({ ...legacy.llm, ...current.llm }).find(v => {
     try { validateLabels(v, clusters, { promptVersion: output.config.labelPromptVersion }); return true; } catch { return false; }

@@ -1,3 +1,4 @@
+import { embeddingCacheKey } from '../../src/analysis/embedding-task.js';
 import { readFile, writeFile, mkdir, rename } from 'node:fs/promises';
 import { join } from 'node:path';
 import os from 'node:os';
@@ -70,7 +71,7 @@ export async function sourceDataset(file = 'examples/synthetic-survey.csv') {
 export async function discoveryReview(result, sources, config, cacheData) {
   const { units } = buildUnits(sources, config);
   const input = units.map(unit => {
-    const key = hash({ provider: config.provider, model: config.embeddingModel, dimensions: config.dimensions, digest: hash(unit.text) });
+    const key = embeddingCacheKey(config, hash(unit.text));
     return { ...unit, vector: normalize(cacheData.embeddings[key], config.dimensions) };
   });
   const discovery = await discoverClusters(input, config);

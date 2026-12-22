@@ -1,5 +1,6 @@
 export const protectedWrites=[
   ['POST','/documents'],['POST','/jobs'],['POST','/surveys'],['POST','/surveys/{survey}/mapping'],
+  ['POST','/surveys/direct'],['POST','/surveys/direct/{survey}/complete'],
   ['POST','/analyses'],['POST','/analyses/{analysis}/retry'],['POST','/analyses/{analysis}/recommendations'],
   ['POST','/recommendations/{recommendation}/retry'],['POST','/questionnaire'],['PUT','/questionnaire']
 ];

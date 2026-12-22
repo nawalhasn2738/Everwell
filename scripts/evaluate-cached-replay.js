@@ -1,3 +1,4 @@
+import { embeddingCacheKey } from '../src/analysis/embedding-task.js';
 // Backend reproducibility/scale only: no model calls, no fresh inference claim.
 import {readFile,writeFile} from 'node:fs/promises';
 import {performance} from 'node:perf_hooks';
@@ -19,7 +20,7 @@ for(const n of [300,1000]){
   const sources=Array.from({length:n},(_,i)=>({...c.dataset.responses[i%300],id:n===300?c.dataset.responses[i].id:`scale-${i+1}`}));
   for(let repetition=1;repetition<=3;repetition++){
     const start=performance.now();
-    const units=buildUnits(sources,c.output.config).units.map(u=>({...u,vector:vectors.get(u.text)||embeddings[hash({provider:c.output.config.provider,model:c.output.config.embeddingModel,dimensions:c.output.config.dimensions,digest:hash(u.text)})]}));
+    const units=buildUnits(sources,c.output.config).units.map(u=>({...u,vector:vectors.get(u.text)||embeddings[embeddingCacheKey(c.output.config, hash(u.text))]}));
     const result=await discoverClusters(units,c.output.config);
     measured.push({n,repetition,elapsedSeconds:(performance.now()-start)/1000,units:units.length,clusters:result.clusters.length,clusterFingerprint:hash(result.clusters.map(cluster=>({id:cluster.id,ids:cluster.units.map(u=>u.id)})))});
   }

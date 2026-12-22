@@ -1,0 +1,113 @@
+{
+  "assessmentDate": "2026-12-22",
+  "timezone": "Asia/Karachi",
+  "branch": "main",
+  "head": "9a79677727491e3c9aaad5f04c4c69e24270062f",
+  "remoteMain": "9a79677727491e3c9aaad5f04c4c69e24270062f",
+  "disposition": "BLOCKED",
+  "tests": {
+    "total": 472,
+    "passed": 471,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 1,
+    "durationMs": 85516.0174,
+    "log": "tmp/prompt3-full-tests-final.log",
+    "initialFailure": {
+      "total": 472,
+      "passed": 468,
+      "failed": 3,
+      "skipped": 1,
+      "reason": "Two non-Nomic transport fixtures retained Nomic-only task metadata; unchanged assertions pass after metadata correction"
+    }
+  },
+  "build": {
+    "javascriptModules": 151,
+    "ejsTemplates": 20,
+    "policyFunctionTypes": "passed",
+    "log": "tmp/prompt3-build-closeout.log"
+  },
+  "browser": {
+    "configured": 32,
+    "passed": 30,
+    "failed": 0,
+    "skipped": 2,
+    "flaky": 0,
+    "evidence": "browser-local.json"
+  },
+  "vercel": {
+    "runtime": "nodejs24.x",
+    "officialBuilder": "passed",
+    "compiledUnconfiguredRoutes": {
+      "health": 503,
+      "login": 503
+    },
+    "configuredProductionWorkflow": "not executed",
+    "deployed": false
+  },
+  "audit": {
+    "runtime": 0,
+    "allDependencies": 0,
+    "initialBuildTools": {
+      "high": 5,
+      "moderate": 2,
+      "critical": 0
+    },
+    "existingLockedPackageVersionsChanged": 0
+  },
+  "native": {
+    "priorChecksPassed": 10,
+    "postgres": "18.7",
+    "pgvector": "0.8.7",
+    "baselineMigrations": 7,
+    "hostedConnectionsThisPhase": 0,
+    "newMigration": "008_shared_rate_limits.sql, local-only tested; hosted approval required"
+  },
+  "preservation": {
+    "protectedBaselineFiles": 38,
+    "unchangedHistoricalFilesExceptCurrentAcceptance": 37,
+    "unexpectedProtectedChanges": [],
+    "historicalAcceptanceBodyPreserved": true,
+    "frozenFixtureDiff": false,
+    "packageChanges": "authorized Vercel additions/overrides and Node 24 pin",
+    "stagedFiles": 0
+  },
+  "safety": {
+    "filesScanned": 448,
+    "findings": 0,
+    "reviewedTemplateUrlOccurrences": 6,
+    "result": "PASS after local final-byte scan against actual environment/DPAPI secrets, historical role literals, credential patterns, private artifacts and frozen hashes",
+    "hostedWrites": 0,
+    "credentialChanges": 0,
+    "externalInference": 0,
+    "stagedCommittedPushedDeployed": false
+  },
+  "ai": {
+    "scope": "24-row assistant-labelled development, not independent",
+    "publishedThemes": 4,
+    "feedbackSentiment": {
+      "correct": 17,
+      "total": 20
+    },
+    "allSentiment": {
+      "correct": 21,
+      "total": 24
+    },
+    "mixedCorrect": 23,
+    "retainedDisagreementIds": [
+      "D03",
+      "D08",
+      "D12"
+    ],
+    "independentReview": "PENDING",
+    "coldDiverse1000": "not verified"
+  },
+  "logs": {
+    "tmp/prompt3-full-tests-a.log": "6e77f017711969f17a697db345487f26ce89eff14c19ff8a3a3ac3b78b5d5398",
+    "tmp/prompt3-full-tests-final.log": "b6a12c87f38e3eb162e84d900749ec045ec8212779c0f983f5e017607a57b2f4",
+    "tmp/prompt3-build-closeout.log": "77fe7464fb4348c4976bc5830032639a4ddb963b188ffa850348896aa4141507",
+    "tmp/prompt3-browser-final.log": "8929eb763d16e33442e16d47371eb3281995c2cf5c7a223c99077c852a3b3c86",
+    "tmp/prompt3-vercel-secure-final.log": "de285babf8149f7a8d896b8e94f4505ce353cdd571089963fd966d9b782fa74c",
+    "tmp/prompt3-audit-final.json": "e442846bfc39139629c6a44ade9a281733e87b265c8011220274aa6d4e26fa9b"
+  }
+}

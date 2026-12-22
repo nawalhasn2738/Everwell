@@ -1,0 +1,27 @@
+{
+  "independentReview": "PENDING; all labels and investigations are assistant development work",
+  "frozenEvaluationModified": false,
+  "attempts": [
+    {
+      "run": "completion-v6-cold-a",
+      "file": "ai-cold-precursor.json",
+      "recordedStatus": "completed-with-disclosed-development-results",
+      "disposition": "completed development diagnostic; unsupported navigation associations discovered; not final semantic acceptance",
+      "sha256": "1ec09b160d39c302d0a96d63c713d7a390717fd181e3bdcdecfdc3c8b53bd21c"
+    },
+    {
+      "run": "completion-membership-reviewed-b",
+      "file": "ai-review-v1-aborted.json",
+      "recordedStatus": "running",
+      "disposition": "stopped superseded local diagnostic: rejected valid topics and exposed mutation of cached classifications; no acceptance claim",
+      "sha256": "3c7e4d96fa77d546105ea1a9cb0fe9c03a0b3a1f4668b86bb85cb28e6d0913dd"
+    },
+    {
+      "run": "completion-membership-reasoned-c",
+      "file": "ai-review-v2-aborted.json",
+      "recordedStatus": "running",
+      "disposition": "stopped superseded local diagnostic: treated a slow support complaint as contradicting a descriptive topic; no acceptance claim",
+      "sha256": "7d4e51efea98fdd43ee68291e2d7919fac11ab91d688d9fffb2a9700c60de65d"
+    }
+  ]
+}

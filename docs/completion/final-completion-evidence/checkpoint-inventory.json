@@ -1,0 +1,574 @@
+{
+  "branch": "main",
+  "head": "9a79677727491e3c9aaad5f04c4c69e24270062f",
+  "localOriginMain": "9a79677727491e3c9aaad5f04c4c69e24270062f",
+  "liveRemoteQueried": false,
+  "modified": 49,
+  "new": 89,
+  "total": 138,
+  "staged": 0,
+  "deletions": 0,
+  "renames": 0,
+  "original123": {
+    "count": 123,
+    "missing": []
+  },
+  "headCheckpoint": {
+    "count": 131,
+    "missing": []
+  },
+  "files": [
+    {
+      "status": "new",
+      "path": ".vercelignore"
+    },
+    {
+      "status": "new",
+      "path": "api/index.js"
+    },
+    {
+      "status": "new",
+      "path": "config/deployment-targets.json"
+    },
+    {
+      "status": "modified",
+      "path": "docs/BROWSER_QA.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/completion-review-20261222.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/ai-attempt-history.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/ai-cold-precursor.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/ai-review-v1-aborted.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/ai-review-v2-aborted.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/ai-reviewed-pipeline.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/browser-local.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/checkpoint-inventory.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/dependency-audit.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/packaging-local.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/safety.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-completion-evidence/software-checks.json"
+    },
+    {
+      "status": "modified",
+      "path": "docs/completion/final-mvp-acceptance.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/final-product-closeout-20261222.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/hosted-qa-credential-rotation-plan.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-20261222.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-evidence/browser-local.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-evidence/diagnostic-after-fix.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-evidence/diagnostic-before-fix.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-evidence/software-safety.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-review/inputs.csv"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-review/manifest.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/product-acceptance-review/README.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/browser-local.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/current-v5-development.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/current-v5-paired.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/dependency-audit.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/dependency-delta.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/discovery-prefix-probe.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/failed-duplicate-theme-attempt.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/git-remote-final.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/git-remote-state.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/README.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/software-safety.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/superseded-v4-development.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/prompt3-evidence/vercel-local-build.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/qa-rotation-execution-evidence.json"
+    },
+    {
+      "status": "new",
+      "path": "docs/completion/qa-rotation-implementation.md"
+    },
+    {
+      "status": "new",
+      "path": "docs/PRODUCTION.md"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/completion-v1/assistant-labels.json"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/completion-v1/independent-review.csv"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/completion-v1/manifest.json"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/completion-v1/README.md"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/completion-v1/survey.csv"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/theme-discovery-v1/assistant-labels.json"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/theme-discovery-v1/independent-review.csv"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/theme-discovery-v1/manifest.json"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/theme-discovery-v1/README.md"
+    },
+    {
+      "status": "new",
+      "path": "examples/diagnostics/theme-discovery-v1/survey.csv"
+    },
+    {
+      "status": "new",
+      "path": "migrations/008_shared_rate_limits.sql"
+    },
+    {
+      "status": "new",
+      "path": "migrations/009_direct_upload_intents.sql"
+    },
+    {
+      "status": "new",
+      "path": "ops/everwell-worker.service"
+    },
+    {
+      "status": "new",
+      "path": "ops/ollama-private.conf"
+    },
+    {
+      "status": "modified",
+      "path": "package-lock.json"
+    },
+    {
+      "status": "modified",
+      "path": "package.json"
+    },
+    {
+      "status": "new",
+      "path": "public/direct-upload.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/analyse-scored-errors.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/build-vercel-local.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/build.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/e2e-run.mjs"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/e2e-server.mjs"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/evaluate-cached-replay.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/evaluate-product-acceptance.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/evaluate-theme-discovery.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/lib/e2e-report-privacy.mjs"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/lib/existing-qa.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/lib/live-abuse-plan.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/lib/live-local-evaluation.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/lib/qa-identity.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/lib/qa-native-checks.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/lib/qa-neon.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/lib/qa-private-store.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/lib/qa-rotation.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/lib/targeted-experiments.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/prepare-merge-experiment.js"
+    },
+    {
+      "status": "modified",
+      "path": "scripts/roles.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/rotate-qa-credentials.js"
+    },
+    {
+      "status": "new",
+      "path": "scripts/verify-qa-native.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/classification.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/classify-responses.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/config.js"
+    },
+    {
+      "status": "new",
+      "path": "src/analysis/embedding-task.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/engine.js"
+    },
+    {
+      "status": "new",
+      "path": "src/analysis/membership-review.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/ollama.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/provenance.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/provider.js"
+    },
+    {
+      "status": "new",
+      "path": "src/analysis/source-policy.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/analysis/units.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/app.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/config.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/db.js"
+    },
+    {
+      "status": "new",
+      "path": "src/http/download.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/neon/storage.js"
+    },
+    {
+      "status": "new",
+      "path": "src/production.js"
+    },
+    {
+      "status": "new",
+      "path": "src/repositories/uploads.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/routes/auth.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/routes/results.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/routes/surveys.js"
+    },
+    {
+      "status": "new",
+      "path": "src/security/rate-limit-store.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/server.js"
+    },
+    {
+      "status": "new",
+      "path": "src/services/direct-uploads.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/services/results.js"
+    },
+    {
+      "status": "new",
+      "path": "src/vercel-runtime.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/verification/analysis.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/views/analysis.ejs"
+    },
+    {
+      "status": "modified",
+      "path": "src/views/surveys.ejs"
+    },
+    {
+      "status": "modified",
+      "path": "src/worker/analysis.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/worker/index.js"
+    },
+    {
+      "status": "new",
+      "path": "src/worker/lease.js"
+    },
+    {
+      "status": "modified",
+      "path": "src/worker/recommendations.js"
+    },
+    {
+      "status": "new",
+      "path": "src/worker/runtime.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/analysis.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/completion.test.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/database.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/e2e/direct-upload.spec.mjs"
+    },
+    {
+      "status": "modified",
+      "path": "tests/e2e/lib/canary.mjs"
+    },
+    {
+      "status": "modified",
+      "path": "tests/e2e/lib/environment.mjs"
+    },
+    {
+      "status": "new",
+      "path": "tests/e2e/lib/local-database.mjs"
+    },
+    {
+      "status": "new",
+      "path": "tests/embedding-task.test.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/fixtures/analysis-provider.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/fixtures/nomic-task-vectors.json"
+    },
+    {
+      "status": "modified",
+      "path": "tests/frontend.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/instruction-only.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/local-browser.test.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/local-evaluation.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/membership-review.test.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/ollama-database.test.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/ollama.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/production.test.js"
+    },
+    {
+      "status": "modified",
+      "path": "tests/published-evaluation.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/qa-rotation.test.js"
+    },
+    {
+      "status": "new",
+      "path": "tests/theme-uniqueness.test.js"
+    },
+    {
+      "status": "new",
+      "path": "vercel.json"
+    }
+  ]
+}

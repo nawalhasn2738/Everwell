@@ -7,7 +7,7 @@ import { processNextJob } from '../../../src/worker/queue.js';
 import { createAnalysisProvider } from '../../../src/analysis/provider.js';
 import { analysisError } from '../../../src/analysis/util.js';
 
-const stateFile = 'tmp/e2e/html-canary.json';
+const statePath = qa => qa.mode === 'local-pglite' ? `${qa.localRoot}/html-canary.json` : 'tmp/e2e/html-canary.json';
 export const canaryTexts = ['<script/>', '<b>x</b>', '<img/>', '&lt;x&gt;'];
 export async function processOwnedCanary(analysisId, fail = false) {
   const qa = await qaEnvironment();
@@ -27,6 +27,7 @@ export async function processOwnedCanary(analysisId, fail = false) {
 
 export async function ensureCanary(page) {
   const qa = await qaEnvironment();
+  const stateFile = statePath(qa);
   let state;
   try { state = JSON.parse(await readFile(stateFile, 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
   if (state) {

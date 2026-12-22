@@ -3,6 +3,8 @@ import { safeThemeText } from '../security/prompts.js';
 import { quoteExists } from './quotes.js';
 import { buildUnits } from '../analysis/units.js';
 import { ANALYSIS_METHOD, ANALYSIS_LIMITATIONS } from '../analysis/statistics.js';
+import { instructionOnly } from '../analysis/source-policy.js';
+import { MEMBERSHIP_REVIEW_VERSION } from '../analysis/membership-review.js';
 
 const fail = () => { throw analysisError('Analysis verification failed: source, statistics or evidence mismatch', { status: 409 }); };
 const tally = rows => {
@@ -19,11 +21,31 @@ export function verifyAnalysisResult(result, sources, settings, config) {
   const number = (actual, expected) => { numericalChecks++; if (typeof actual !== 'number' || !Number.isFinite(actual) || Math.abs(actual - expected) > 1e-12) fail(); };
   if (!result || !Array.isArray(result.responses) || !Array.isArray(result.themes) || !sources.length) fail();
   const byId = new Map(sources.map(r => [r.id, r]));
+  if(config?.membershipReviewVersion) {
+    if(config.membershipReviewVersion!==MEMBERSHIP_REVIEW_VERSION || result.membershipReview?.version!==config.membershipReviewVersion || !Array.isArray(result.membershipReview.decisions)) fail();
+    const decisions=new Map();
+    for(const decision of result.membershipReview.decisions) {
+      if(!decision||typeof decision.themeId!=='string'||typeof decision.reason!=='string'||!decision.reason.trim()||decision.reason.length>240)fail();
+      const key=JSON.stringify([decision.responseId,decision.themeId]);
+      if(decisions.has(key)||!byId.has(decision.responseId)||typeof decision.supported!=='boolean'||!quoteExists(decision.evidence,byId.get(decision.responseId)))fail();
+      decisions.set(key,decision);
+    }
+    for(const row of result.responses) {
+      if(!row||!Array.isArray(row.themes))fail();
+      for(const theme of row.themes) {
+        const decision=decisions.get(JSON.stringify([row.id,theme.id]));
+        if(!decision?.supported||decision.evidence!==theme.evidence)fail();
+      }
+    }
+    number(result.diagnostics?.membershipsReviewed,result.membershipReview.decisions.length);
+    number(result.diagnostics?.membershipsRejected,result.membershipReview.decisions.filter(d=>!d.supported).length);
+  }
   equal(result.method, ANALYSIS_METHOD); equal(result.limitations, ANALYSIS_LIMITATIONS);
   if (byId.size !== sources.length || result.responses.length !== sources.length) fail();
   const classified = new Map();
   for (const row of result.responses) {
     if (!byId.has(row.id) || classified.has(row.id) || typeof row.relevant !== 'boolean' || !Array.isArray(row.themes) || (!row.relevant && row.themes.length)) fail();
+    if (instructionOnly(byId.get(row.id).text, config) && (row.relevant || row.sentiment !== 'neutral' || row.mixed || row.themes.length)) fail();
     if (new Set(row.themes.map(t => t.id)).size !== row.themes.length) fail();
     classified.set(row.id, row);
   }

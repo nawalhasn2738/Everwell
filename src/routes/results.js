@@ -2,6 +2,7 @@ import { Router } from 'express';
 import { requireAuth, validId } from '../middleware/security.js';
 import { analysisError } from '../analysis/util.js';
 import { filterVerbatims, exportBundle, exportCsv } from '../services/results.js';
+import { streamDownload } from '../http/download.js';
 
 export function resultsRoutes(repository) {
   const router = Router();
@@ -21,8 +22,8 @@ export function resultsRoutes(repository) {
     if (!['json','csv'].includes(format)) throw analysisError('Choose JSON or CSV export.');
     const data = exportBundle(await repository.bundle(req.user.company_id, req.params.id));
     res.attachment(`everwell-analysis-${req.params.id}.${format}`);
-    if (format === 'json') return res.json(data);
-    res.type('text/csv; charset=utf-8').send(exportCsv(data));
+    if (format === 'json') return streamDownload(res, JSON.stringify(data), 'application/json; charset=utf-8');
+    return streamDownload(res, exportCsv(data), 'text/csv; charset=utf-8');
   });
   return router;
 }

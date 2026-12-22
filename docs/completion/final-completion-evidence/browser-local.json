@@ -1,0 +1,459 @@
+{
+  "mode": "disposable-local-PGlite; software inference fixture; local private storage emulator",
+  "run": "final-completion-topic-final",
+  "statistics": {
+    "startTime": "2026-12-22T15:41:17.052Z",
+    "duration": 160991.775,
+    "expected": 32,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "title": "analyses navigation and persisted completed progress render",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 7104,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "analyses navigation and persisted completed progress render",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 3249,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "new queued and failed runs preserve the latest completed result",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 7423,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "new queued and failed runs preserve the latest completed result",
+      "project": "chromium-narrow",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "attempts": [
+        {
+          "status": "skipped",
+          "duration": 121,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "private direct 10 MiB CSV upload verifies and maps through the real browser without proxying file bytes",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 11981,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "private direct 10 MiB CSV upload verifies and maps through the real browser without proxying file bytes",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 6812,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "login renders with keyboard, labels, focus and responsive layout",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1476,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "login renders with keyboard, labels, focus and responsive layout",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1661,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "invalid login is rejected and unauthenticated protected navigation redirects",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1715,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "invalid login is rejected and unauthenticated protected navigation redirects",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1694,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "valid login persists across navigation and logout removes protected access",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1717,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "valid login persists across navigation and logout removes protected access",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1901,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "saved questionnaire renders and invalid required fields receive browser validation",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 2016,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "saved questionnaire renders and invalid required fields receive browser validation",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 2818,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "questionnaire submission appends a version and preserves historical analysis context",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 896,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "questionnaire submission appends a version and preserves historical analysis context",
+      "project": "chromium-narrow",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "attempts": [
+        {
+          "status": "skipped",
+          "duration": 154,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "verified themes, sentiment, sample sizes and evidence-linked recommendations render",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 3837,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "verified themes, sentiment, sample sizes and evidence-linked recommendations render",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 3019,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "low samples suppress recommendations and Viewer cannot access write/admin actions",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 4070,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "low samples suppress recommendations and Viewer cannot access write/admin actions",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 2281,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "safe login smoke uses the verified QA application in a real browser",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1747,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "safe login smoke uses the verified QA application in a real browser",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 885,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "Chromium starts and executes a real page interaction",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 532,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "Chromium starts and executes a real page interaction",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 245,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "CSV upload and mapping retain all respondents and show required mapping validation",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 3604,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "CSV upload and mapping retain all respondents and show required mapping validation",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1953,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "malformed CSV and missing required response values are rejected in the UI",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1100,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "malformed CSV and missing required response values are rejected in the UI",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 702,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "verbatims support filters, pagination and keyboard/responsive navigation",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 4898,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "verbatims support filters, pagination and keyboard/responsive navigation",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 2824,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "HTML-like original source is escaped without executing or creating markup",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 691,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "HTML-like original source is escaped without executing or creating markup",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 420,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "JSON and CSV download in the browser and retain all expected source data",
+      "project": "chromium-desktop",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 3129,
+          "errorCount": 0
+        }
+      ]
+    },
+    {
+      "title": "JSON and CSV download in the browser and retain all expected source data",
+      "project": "chromium-narrow",
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        {
+          "status": "passed",
+          "duration": 1616,
+          "errorCount": 0
+        }
+      ]
+    }
+  ],
+  "hostedDatabaseOperations": 0,
+  "liveAIInBrowserSuite": false,
+  "notes": "The two narrow-project duplicate-write skips are unchanged. New desktop and narrow tests each upload, verify and map a full 10 MiB source without proxying file bytes."
+}

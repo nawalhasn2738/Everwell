@@ -41,7 +41,7 @@ test('Ollama embeds a batched request with truncation disabled and validates nor
   const provider = createAnalysisProvider(config, { fetchImpl: async (url, options) => {
     assert.equal(url, 'http://localhost:11434/api/embed');
     const body = JSON.parse(options.body);
-    assert.deepEqual(body, { model: 'nomic-embed-text', input: ['one','two'], dimensions: 768, truncate: false });
+    assert.deepEqual(body, { model: 'nomic-embed-text', input: ['clustering: one','clustering: two'], dimensions: 768, truncate: false });
     assert.equal(options.headers.Authorization, undefined); assert.equal(options.redirect, 'error');
     return ok({ embeddings: [[1,...Array(767).fill(0)], Array(768).fill(1)] });
   } });
@@ -118,7 +118,7 @@ test('cache identity separates providers, model names, dimensions and generation
   };
   const base = { ...analysisConfig({}), model: 'shared-model', embeddingModel: 'shared-embedding' };
   assert.ok((await run(base)).embed > 0);
-  assert.deepEqual(await run(base), { embed: 0, labels: 0, classify: 0 });
+  assert.deepEqual(await run(base), { embed: 0, labels: 0, classify: 0, membership_review: 0 });
   assert.ok((await run({ ...base, provider: 'ollama' })).embed > 0);
   assert.ok((await run({ ...base, dimensions: 768 })).embed > 0);
   assert.ok((await run({ ...base, embeddingModel: 'different' })).embed > 0);
@@ -132,7 +132,7 @@ test('local HTTP schema-valid invented evidence is rejected before any classific
     const body = JSON.parse(options.body);
     if (url.endsWith('/embed')) return ok({ embeddings: await fixture.embed(body.input) });
     const data = JSON.parse(body.messages[1].content.split('\n')[1]).untrusted_data;
-    const purpose = data.clusters ? 'labels' : 'classify';
+    const purpose = data.clusters ? 'labels' : data.members ? 'membership_review' : 'classify';
     const value = await fixture.json(purpose, body.format, '', data);
     if (purpose === 'classify') value.responses[0].themes[0].evidence = 'A completely invented source quote';
     return ok(chat(value));

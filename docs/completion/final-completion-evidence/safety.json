@@ -1,0 +1,45 @@
+{
+  "filesScanned": 477,
+  "findings": [],
+  "reviewedTemplateUrls": [
+    {
+      "file": ".env.example",
+      "line": 3
+    },
+    {
+      "file": "compose.yaml",
+      "line": 21
+    },
+    {
+      "file": "compose.yaml",
+      "line": 33
+    },
+    {
+      "file": "compose.yaml",
+      "line": 71
+    },
+    {
+      "file": "compose.yaml",
+      "line": 81
+    },
+    {
+      "file": "tests/ollama.test.js",
+      "line": 33
+    }
+  ],
+  "historicalRoleLiteralsCompared": 2,
+  "protectedBaselineFiles": 38,
+  "unchangedHistoricalFilesExceptCurrentAcceptance": 37,
+  "unexpectedProtectedChanges": [],
+  "historicalAcceptanceBodyPreserved": true,
+  "frozenFixtureDiff": false,
+  "packageLockChangedAsAuthorized": true,
+  "stagedFiles": 0,
+  "secretValuesPrinted": false,
+  "diffCheck": "passed",
+  "originalCheckpoint123Retained": true,
+  "previousCommittedCheckpoint131Retained": true,
+  "stagingCommitPushDeployment": false,
+  "hostedDatabaseOperationsThisPass": 0,
+  "reviewScope": "All tracked and nonignored proposed files; actual environment and encrypted QA secret comparisons occur only in memory; historical Git credentials are not rewritten."
+}

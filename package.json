@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": "24.x"
   },
   "scripts": {
     "start": "node src/server.js",
@@ -33,10 +33,12 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1193.0",
+    "@aws-sdk/s3-presigned-post": "^3.1193.0",
     "@neon/auth": "^0.9.0",
     "@neon/config": "^1.16.0",
     "@neon/env": "^2.1.27",
     "@neon/realtime": "^0.2.3",
+    "@vercel/functions": "^4.0.7",
     "ajv": "^8.20.0",
     "bcryptjs": "^3.0.3",
     "connect-pg-simple": "^10.0.0",
@@ -53,12 +55,22 @@
     "pino-http": "^11.0.0",
     "ws": "^8.23.3"
   },
+  "overrides": {
+    "@vercel/node": {
+      "path-to-regexp": "6.3.0",
+      "undici": "6.29.2"
+    },
+    "ajv": "$ajv",
+    "tar": "8.1.12"
+  },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@electric-sql/pglite": "^0.6.2",
     "@electric-sql/pglite-pgvector": "^0.1.2",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
+    "@vercel/build-utils": "^15.16.0",
+    "@vercel/node": "^43.0.0",
     "fflate": "^0.8.4",
     "supertest": "^7.1.4",
     "typescript": "^7.1.2"

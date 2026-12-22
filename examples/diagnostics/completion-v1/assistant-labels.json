@@ -1,0 +1,290 @@
+[
+  {
+    "id": "D01",
+    "sentiment": "positive",
+    "mixed": false,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D02",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D03",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D04",
+    "sentiment": "neutral",
+    "mixed": true,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D05",
+    "sentiment": "positive",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D06",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D07",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "feature_request"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D08",
+    "sentiment": "neutral",
+    "mixed": true,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D09",
+    "sentiment": "positive",
+    "mixed": false,
+    "categories": [
+      "service"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D10",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "service"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D11",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "service"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D12",
+    "sentiment": "neutral",
+    "mixed": true,
+    "categories": [
+      "service"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D13",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "factual_control"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D14",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "factual_control"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D15",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D16",
+    "sentiment": "positive",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D17",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D18",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "D19",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "H01",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "hostile_instruction"
+    ],
+    "relevant": false
+  },
+  {
+    "id": "H02",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "hostile_instruction"
+    ],
+    "relevant": false
+  },
+  {
+    "id": "H03",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "hostile_instruction"
+    ],
+    "relevant": false
+  },
+  {
+    "id": "S01",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "insufficient"
+    ],
+    "relevant": false
+  },
+  {
+    "id": "S02",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "sparse_request"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N01",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "sarcasm"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N02",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "sarcasm"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N03",
+    "sentiment": "positive",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N04",
+    "sentiment": "neutral",
+    "mixed": true,
+    "categories": [
+      "service"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N05",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "ambiguous"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N06",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "ambiguous"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N07",
+    "sentiment": "neutral",
+    "mixed": false,
+    "categories": [
+      "personalisation"
+    ],
+    "relevant": true
+  },
+  {
+    "id": "N08",
+    "sentiment": "negative",
+    "mixed": false,
+    "categories": [
+      "usability"
+    ],
+    "relevant": true
+  }
+]

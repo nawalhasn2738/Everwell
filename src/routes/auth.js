@@ -1,10 +1,10 @@
 import { Router } from 'express';
 import { rateLimit } from 'express-rate-limit';
 
-export function authRoutes(auth, cookieOptions) {
+export function authRoutes(auth, cookieOptions, store) {
   const router = Router();
   router.get('/login', (req, res) => req.user ? res.redirect('/') : res.render('login', { error: null }));
-  router.post('/login', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHeaders: 'draft-8', legacyHeaders: false }), async (req, res) => {
+  router.post('/login', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHeaders: 'draft-8', legacyHeaders: false, ...(store ? { store } : {}) }), async (req, res) => {
     const { company, email, password } = req.body;
     if (![company, email, password].every(v => typeof v === 'string' && v.length > 0 && v.length <= 256)) {
       return res.status(400).render('login', { error: 'Enter company, email and password.' });

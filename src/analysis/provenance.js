@@ -8,6 +8,7 @@ export async function captureProvenance(config, { fetchImpl = fetch } = {}) {
     provider: config.provider || 'openai', model: config.model, embeddingModel: config.embeddingModel,
     configurationSha256: hash(config), promptVersion: config.promptVersion,
     classificationConfigVersion: config.classificationConfigVersion,
+    ...(config.membershipReviewVersion ? { membershipReviewVersion:config.membershipReviewVersion } : {}),
     evaluation: { status: 'not-certified', note: 'No independent evaluation is certified by this run metadata.' },
     limitations: ['Execution-time model identity does not establish the origin of previously cached outputs. Historical snapshots are not backfilled.'],
   };

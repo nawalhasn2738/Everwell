@@ -1,0 +1,13 @@
+{
+  "role": "development-diagnostic-not-heldout",
+  "rows": 24,
+  "sourceSha256": "f02f866655101adbae8eb18f2e190a0380af43b2c1ec3acaa747063d2b726ba5",
+  "labelsSha256": "9497e95efe683a4e81d0bbf7ea11cb49b79139c8441f2580761833e9bb55332f",
+  "createdBeforeInference": true,
+  "independentHumanReview": "PENDING",
+  "labels": "assistant provisional, kept out of model input",
+  "acceptanceTargetsUnchanged": {
+    "overall": 0.85,
+    "category": 0.8
+  }
+}

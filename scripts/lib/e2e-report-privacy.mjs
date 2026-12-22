@@ -2,6 +2,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { resolve, sep } from 'node:path';
 import { parse } from 'dotenv';
 import { unzipSync, zipSync, strFromU8, strToU8 } from 'fflate';
+import { existingQaEnvironment } from './existing-qa.js';
 
 export function artifactDirectory(value) {
   const path = resolve(value), parent = resolve('tmp/e2e-artifacts') + sep;
@@ -9,11 +10,24 @@ export function artifactDirectory(value) {
   return path;
 }
 
-export async function privateValues({ env = process.env, readFileImpl = readFile } = {}) {
+export async function privateValues({ env = process.env, readFileImpl = readFile, loadQa = existingQaEnvironment } = {}) {
   let file = {};
   try { file = parse(await readFileImpl(env.DOTENV_CONFIG_PATH || '.env')); }
   catch (error) { if (error.code !== 'ENOENT') throw Error('Could not load private QA report redaction configuration'); }
   const configuration = { ...file, ...env };
+  if (configuration.E2E_QA_CONFIG) {
+    let config;
+    try { config = JSON.parse((await readFileImpl(configuration.E2E_QA_CONFIG)).toString().replace(/^\uFEFF/, '')); }
+    catch { throw new Error('Private browser redaction configuration is unavailable'); }
+    if (config.credentialFile) {
+      if (configuration.OLLAMA_QA_CREDENTIAL_FILE && configuration.OLLAMA_QA_CREDENTIAL_FILE !== config.credentialFile) throw new Error('Conflicting private redaction credential sources');
+      configuration.OLLAMA_QA_CREDENTIAL_FILE = config.credentialFile;
+    }
+  }
+  if (configuration.OLLAMA_QA_CREDENTIAL_FILE) {
+    try { Object.assign(configuration, await loadQa(configuration)); }
+    catch { throw new Error('Private QA credential redaction is unavailable'); }
+  }
   const values = Object.entries(configuration)
     .filter(([key, value]) => /PASSWORD|SECRET|TOKEN|API_KEY|ACCESS_KEY|DATABASE_URL/.test(key) && typeof value === 'string' && value.length >= 8)
     .map(([, value]) => value);

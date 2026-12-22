@@ -16,6 +16,7 @@ export async function withTenant(pool, companyId, operation) {
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
+    if (pool.tenantTimeouts) await client.query("SELECT set_config('statement_timeout','30000',true),set_config('lock_timeout','5000',true),set_config('idle_in_transaction_session_timeout','60000',true)");
     await client.query("SELECT set_config('app.company_id', $1, true)", [companyId]);
     const result = await operation(client);
     await client.query('COMMIT');

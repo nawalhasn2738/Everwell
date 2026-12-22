@@ -10,9 +10,9 @@ test('published baseline scores and generates its report without private caches,
   const root=resolve('.'),dir=await mkdtemp(join(tmpdir(),'everwell-published-evaluation-'));
   try{
     const files=[...new Set([...execFileSync('git',['ls-tree','-r','--name-only','-z','HEAD'],{cwd:root,encoding:'utf8'}).split('\0').filter(f=>/^(scripts|src|evaluation|examples|config)\//.test(f)||f==='package.json'),'scripts/lib/followup-report.js','scripts/lib/execution-report.js','scripts/lib/results-summary.js','scripts/lib/requirements-signoff.js','src/analysis/classify-responses.js','src/analysis/finalize-classifications.js'])];
-    // Include the new module in the uncommitted candidate copy; all baseline
+    // Include new modules in the uncommitted candidate copy; all baseline
     // artifacts and the offline/no-private-cache assertions remain unchanged.
-    files.push('src/analysis/provenance.js');
+    files.push('src/analysis/provenance.js', 'src/analysis/source-policy.js','src/analysis/membership-review.js', 'src/analysis/embedding-task.js');
     for(const file of files){
       await mkdir(dirname(join(dir,file)),{recursive:true});
       if(file.startsWith('evaluation/'))await writeFile(join(dir,file),execFileSync('git',['show',`HEAD:${file}`],{cwd:root,maxBuffer:20*1024*1024}));
